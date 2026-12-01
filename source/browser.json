@@ -331,6 +331,10 @@
         "message": "Agent Password Manager",
         "description": "Location: Browser. Phi & AI settings - Agent Password Manager section title"
     },
+    "agent_profiles": {
+        "message": "Agent Profiles",
+        "description": "Location: Browser. Profiles settings - header of the list section with the profiles agents use, shown after the user's own profiles"
+    },
     "agent_transcript": {
         "message": "Agent Transcript",
         "description": "Location: Browser. Agent console panel - window title"
@@ -4111,6 +4115,10 @@
         "message": "Hide",
         "description": "Location: Browser. Phi Link - Hide token plaintext button"
     },
+    "hide_agent_profiles": {
+        "message": "Hide agent profiles",
+        "description": "Location: Browser. Profiles settings - tooltip of the toolbar button that hides the agent profiles section"
+    },
     "hide_other_applications": {
         "message": "Hide other applications.",
         "description": "Location: Browser. Shortcuts settings - Description of the hideOthers command"
@@ -7719,6 +7727,10 @@
         "message": "Show Active Tab",
         "description": "Location: Browser. Sidebar tab list - Arrow button at the top or bottom edge of the list, shown while the active tab is scrolled out of view; clicking scrolls back to it"
     },
+    "show_agent_profiles": {
+        "message": "Show agent profiles",
+        "description": "Location: Browser. Profiles settings - tooltip of the toolbar button that shows the profiles agents created for their own work"
+    },
     "show_all_visits": {
         "message": "Show All %lld Visits",
         "description": "Location: Browser. History - Expand a page's repeated visits"
@@ -7884,7 +7896,7 @@
         "description": "Location: Browser. General settings - Side of the window containing vertical tabs"
     },
     "sidebar_space_switcher": {
-        "message": "Sidebar Space switcher",
+        "message": "Sidebar Space switcher position",
         "description": "Location: Browser. Appearance setting for the placement of the Space switcher in the sidebar"
     },
     "sign_in": {
@@ -9354,6 +9366,10 @@
     "use_your_account_s_data": {
         "message": "Use your account’s data",
         "description": "Location: Browser. Sync setup method step - title of the option that replaces this Mac's data with the account's"
+    },
+    "used_by_agents_for_their_own_browsing": {
+        "message": "Used by agents for their own browsing. Hidden from your profile lists.",
+        "description": "Location: Browser. Profiles settings - explanation under the Agent Profiles section header"
     },
     "using_telegram_to_send_and_receive_messages": {
         "message": "Using Telegram to send and receive messages with %@",
