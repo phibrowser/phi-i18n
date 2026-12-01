@@ -23,6 +23,10 @@
         "message": "A new version of Phi is ready to install",
         "description": "Location: Browser. Update window - Ready to install title"
     },
+    "a_partial_restore_must_finish_in_its": {
+        "message": "A partial restore must finish in its original destination Space.",
+        "description": "Location: Browser. History - Retrying an archived split restore"
+    },
     "a_profile_is_not_set_up_for": {
         "message": "A profile is not set up for sync yet",
         "description": "Location: Browser. Sync settings - line under Sync paused when the browser profile that is not set up for sync has no name to show"
@@ -399,6 +403,10 @@
         "message": "All",
         "description": "Location: Browser. All downloads window - Filter including all regular profiles"
     },
+    "all_8b8934": {
+        "message": "All",
+        "description": "Location: Browser. History - Archived Tabs filter menu: show archives from every source"
+    },
     "all_agents": {
         "message": "All agents",
         "description": "Location: Browser. Developer settings - name of the blocked-agents entry that covers every agent"
@@ -423,6 +431,10 @@
         "message": "All shortcuts will be reset to their defaults. This action cannot be undone.",
         "description": "Location: Browser. Shortcuts settings - Warning that resetting all shortcuts is irreversible"
     },
+    "all_dates": {
+        "message": "All Dates",
+        "description": "Location: Browser. History - Date chip that removes the date filter"
+    },
     "all_downloads": {
         "message": "All Downloads",
         "description": "Location: Browser. Downloads list - Button to open full downloads page"
@@ -442,6 +454,10 @@
     "all_tasks_d43b80": {
         "message": "All tasks",
         "description": "Location: Browser. Agent transcript - Menu option that shows every task"
+    },
+    "all_time": {
+        "message": "All time",
+        "description": "Location: Browser. History - Clear History time range"
     },
     "allow_access_to_all_passwords": {
         "message": "Allow access to all passwords",
@@ -498,6 +514,10 @@
     "also": {
         "message": "Also: %@",
         "description": "Location: Browser. Shortcuts settings - Additional effective key combinations for the same command"
+    },
+    "also_clear_cookies_and_cached_files": {
+        "message": "Also clear cookies and cached files",
+        "description": "Location: Browser. History - Clear History option to clear site data and cache"
     },
     "also_include_and_all_its_subdomains": {
         "message": "Also include %@ and all its subdomains",
@@ -591,6 +611,10 @@
         "message": "Any agent may use this approval, not just “%@”.",
         "description": "Location: Browser. Credential approval - all-agents row explanation"
     },
+    "any_time": {
+        "message": "Any Time",
+        "description": "Location: Browser. History - Date filter covering every date"
+    },
     "any_unsaved_changes_may_be_lost": {
         "message": "Any unsaved changes may be lost.",
         "description": "Location: Browser. Quit confirmation message"
@@ -614,6 +638,10 @@
     "apply": {
         "message": "Apply",
         "description": "Location: Browser. Sync setup review - button that accepts the listed changes and starts sync"
+    },
+    "apply_dates": {
+        "message": "Apply dates",
+        "description": "Location: Browser. History - Calendar button applying the chosen dates"
     },
     "apply_theme_to_text_selection_on_web": {
         "message": "Apply theme to text selection on web pages",
@@ -642,6 +670,34 @@
     "aqua": {
         "message": "Aqua",
         "description": "Location: Browser. Aqua theme color name"
+    },
+    "archive_date": {
+        "message": "Archive date",
+        "description": "Location: Browser. History - Accessibility label of the calendar chip on the Archived tab"
+    },
+    "archive_dates": {
+        "message": "Archive dates",
+        "description": "Location: Browser. History - Calendar title on the Archived tab"
+    },
+    "archive_inactive_kiosk_windows_after": {
+        "message": "Archive inactive Kiosk windows after",
+        "description": "Location: Browser. Navigations settings - Row title for choosing how long an unused Kiosk window stays open before it is archived"
+    },
+    "archive_inactive_tabs_after": {
+        "message": "Archive inactive tabs after",
+        "description": "Location: Browser. Profile settings - Idle time before automatic tab archiving"
+    },
+    "archive_tabs_after": {
+        "message": "Archive tabs after",
+        "description": "Location: Browser. Profile settings - Automatic idle tab archiving"
+    },
+    "archived": {
+        "message": "Archived",
+        "description": "Location: Browser. History - Tab listing archived tabs"
+    },
+    "archived_tabs_changed_refresh_to_see_the": {
+        "message": "Archived tabs changed. Refresh to see the current list.",
+        "description": "Location: Browser. History - Archived tabs were added or removed elsewhere"
     },
     "are_you_sure_you_want_to_quit": {
         "message": "Are you sure you want to quit Phi?",
@@ -983,6 +1039,10 @@
         "message": "Bot Token",
         "description": "Location: Browser. Phi Link - Custom bot token label"
     },
+    "bottom": {
+        "message": "Bottom",
+        "description": "Location: Browser. Appearance option: place the Space switcher at the bottom of the sidebar"
+    },
     "bottom_buttons": {
         "message": "Bottom Buttons",
         "description": "Location: Browser. Tab area context menu - Submenu to choose which buttons the sidebar bottom bar shows"
@@ -1095,13 +1155,25 @@
         "message": "Cancel",
         "description": "Location: Browser. Screenshot editor - Leave crop mode without changing the image"
     },
+    "cancel_33817f": {
+        "message": "Cancel",
+        "description": "Location: Browser. History - Close a confirmation sheet without confirming"
+    },
     "cancel_3d2cd0": {
         "message": "Cancel",
         "description": "Location: Browser. Account deletion - Button dismissing the deletion warning without deleting anything"
     },
+    "cancel_477698": {
+        "message": "Cancel",
+        "description": "Location: Browser. History - Cancel deletion"
+    },
     "cancel_50775d": {
         "message": "Cancel",
         "description": "Location: Browser. New folder dialog cancel button title"
+    },
+    "cancel_561bc5": {
+        "message": "Cancel",
+        "description": "Location: Browser. History - Cancel Clear History"
     },
     "cancel_58e73c": {
         "message": "Cancel",
@@ -1239,9 +1311,17 @@
         "message": "Cancel",
         "description": "Location: Browser. Developer settings - Skill overwrite cancel button"
     },
+    "cancel_f68ec8": {
+        "message": "Cancel",
+        "description": "Location: Browser. History - Calendar button closing without changing dates"
+    },
     "cancel_f7f2fa": {
         "message": "Cancel",
         "description": "Location: Browser. Account data export - Button dismissing the confirmation"
+    },
+    "cancel_f86af4": {
+        "message": "Cancel",
+        "description": "Location: Browser. History - Close the restore destination sheet without restoring"
     },
     "canceled": {
         "message": "Canceled",
@@ -1371,6 +1451,10 @@
         "message": "Chat",
         "description": "Location: Browser. Sidebar bottom chat button title"
     },
+    "chat_2ec8": {
+        "message": "Chat",
+        "description": "Location: Browser. Tab area context menu - Bottom Buttons submenu item that shows or hides the AI chat button"
+    },
     "check_document_now": {
         "message": "Check Document Now",
         "description": "Location: Browser. Shortcuts settings - Command title for checking spelling in the current document"
@@ -1415,6 +1499,10 @@
         "message": "Choose",
         "description": "Location: Browser. Profiles settings - Folio folder picker confirm button"
     },
+    "choose_a_day_or_date_range": {
+        "message": "Choose a day or date range",
+        "description": "Location: Browser. History - Tooltip of the calendar date chip"
+    },
     "choose_a_download_location_for_this_profile": {
         "message": "Choose a download location for this profile.",
         "description": "Location: Browser. Profiles settings - download folder picker message"
@@ -1434,6 +1522,14 @@
     "choose_a_running_app": {
         "message": "Choose a running app",
         "description": "Location: Browser. Tooltip for the button beside an App URL rule's value field that lists running Mac apps to pick a bundle ID from"
+    },
+    "choose_a_space": {
+        "message": "Choose a Space",
+        "description": "Location: Browser. History - Title of the sheet restoring archived tabs whose source Space was deleted"
+    },
+    "choose_a_space_154b6b": {
+        "message": "Choose a Space",
+        "description": "Location: Browser. History - Placeholder of the restore destination picker"
     },
     "choose_a_space_for_the_current_peek": {
         "message": "Choose a Space for the current Peek or Kiosk page.",
@@ -1520,7 +1616,7 @@
         "description": "Location: Browser. Tab cleanup command - Close ordinary tabs that are not currently displayed"
     },
     "clear_browsing_data": {
-        "message": "Clear Browsing Data",
+        "message": "Clear browsing data",
         "description": "Location: Browser. Profiles settings - data link to clear browsing data"
     },
     "clear_browsing_data_2cc309": {
@@ -1543,6 +1639,26 @@
         "message": "Clear Cookie",
         "description": "Location: Browser. Extension list - Website settings item to clear cookies"
     },
+    "clear_dates": {
+        "message": "Clear dates",
+        "description": "Location: Browser. History - Calendar button removing the date filter"
+    },
+    "clear_dates_e1abf9": {
+        "message": "Clear dates",
+        "description": "Location: Browser. History - Button removing a custom date range"
+    },
+    "clear_history": {
+        "message": "Clear History",
+        "description": "Location: Browser. History - Confirm Clear History"
+    },
+    "clear_history_65339b": {
+        "message": "Clear History…",
+        "description": "Location: Browser. History - Button next to the search field that opens Clear History"
+    },
+    "clear_history_ba3c9e": {
+        "message": "Clear History",
+        "description": "Location: Browser. History - Clear History sheet title"
+    },
     "clear_search": {
         "message": "Clear search",
         "description": "Location: Browser. Icon picker - Accessibility label for clearing search"
@@ -1550,6 +1666,10 @@
     "clear_unselected_tabs": {
         "message": "Clear unselected tabs",
         "description": "Location: Browser. Sidebar separator - Close background ordinary tabs, keeping the currently displayed tab or split"
+    },
+    "clear_website_filter": {
+        "message": "Clear Website Filter",
+        "description": "Location: Browser. History - Remove the website token from search"
     },
     "cleared_tabs_use_to_undo": {
         "message": "Cleared Tabs. Use %@ to undo.",
@@ -1758,6 +1878,10 @@
     "collapse_group": {
         "message": "Collapse Group",
         "description": "Location: Browser. Tab group context menu - Collapse an expanded group"
+    },
+    "collapse_visits": {
+        "message": "Collapse %lld visits",
+        "description": "Location: Browser. History - Collapse a page's visits"
     },
     "collapsed": {
         "message": "Collapsed",
@@ -2019,6 +2143,10 @@
         "message": "Copy Link",
         "description": "Location: Browser. Download item - Tooltip for copying the link of an interrupted download"
     },
+    "copy_link_ef1c4f": {
+        "message": "Copy Link",
+        "description": "Location: Browser. History - Copy a page URL"
+    },
     "copy_links": {
         "message": "Copy Links",
         "description": "Location: Browser. Tab multi-selection context menu - copy links of all selected tabs"
@@ -2147,6 +2275,10 @@
         "message": "Couldn’t Change Memory Collection",
         "description": "Location: Browser. Website menus - Error title when saving the website memory collection setting fails"
     },
+    "couldn_t_clear_history": {
+        "message": "Couldn't clear history: %@",
+        "description": "Location: Browser. History - Clear History failed"
+    },
     "couldn_t_connect_to_sync_check_your": {
         "message": "Couldn’t connect to sync. Check your connection and try again.",
         "description": "Location: Browser. Sync setup request failed"
@@ -2154,6 +2286,10 @@
     "couldn_t_create_a_profile_named_on": {
         "message": "Couldn’t create a profile named “%@” on this Mac.",
         "description": "Location: Browser. Profile matching - error shown when a profile could not be created on this Mac; %@ is the profile name"
+    },
+    "couldn_t_delete": {
+        "message": "Couldn't delete: %@",
+        "description": "Location: Browser. History - Deletion request failed"
     },
     "couldn_t_delete_profile_571082": {
         "message": "Couldn't delete profile",
@@ -2190,6 +2326,10 @@
     "couldn_t_load_all_of_your_account": {
         "message": "Couldn’t load all of your account’s Spaces. Check your connection and retry.",
         "description": "Location: Browser. Sync setup - error shown when only part of the account's Spaces could be loaded"
+    },
+    "couldn_t_load_history": {
+        "message": "Couldn't Load History",
+        "description": "Location: Browser. History - Title when results fail to load"
     },
     "couldn_t_load_sync_information_check_your": {
         "message": "Couldn’t load sync information. Check your connection and retry.",
@@ -2331,6 +2471,10 @@
         "message": "Custom color",
         "description": "Location: Browser. Screenshot editor - Open the system color picker for the selected annotations"
     },
+    "custom_f2f0": {
+        "message": "Custom",
+        "description": "Location: Browser. History - Date filter with a custom range"
+    },
     "custom_filter": {
         "message": "Custom filter",
         "description": "Location: Browser. Custom filter sheet - Title"
@@ -2374,6 +2518,10 @@
     "date_joined": {
         "message": "Member Since",
         "description": "Location: Browser. Profile membership card - Label above the account creation date"
+    },
+    "date_range": {
+        "message": "Date range",
+        "description": "Location: Browser. History - Calendar mode choosing a date range"
     },
     "days_ago": {
         "message": "%d days ago",
@@ -2419,6 +2567,10 @@
         "message": "Delete",
         "description": "Location: Browser. Destructive button"
     },
+    "delete_7c28e6": {
+        "message": "Delete",
+        "description": "Location: Browser. History - Confirm deletion"
+    },
     "delete_9a5fd4": {
         "message": "Delete",
         "description": "Location: Browser. Destructive menu item"
@@ -2434,6 +2586,10 @@
     "delete_all_sync_data_for_this_account": {
         "message": "Delete all sync data for this account?",
         "description": "Location: Browser. Delete all sync data - confirmation dialog title, shown before the last device removes itself and deletes the account's sync data"
+    },
+    "delete_archived_tabs": {
+        "message": "Delete %lld archived tabs?",
+        "description": "Location: Browser. History - Delete confirmation title for archives"
     },
     "delete_b48c24": {
         "message": "Delete",
@@ -2467,6 +2623,10 @@
         "message": "Delete %d Bookmarks",
         "description": "Location: Browser. Tab multi-selection context menu - delete selected bookmarks"
     },
+    "delete_fcc18a": {
+        "message": "Delete…",
+        "description": "Location: Browser. History - Delete the selected record"
+    },
     "delete_folder": {
         "message": "Delete %d Folder?",
         "description": "Location: Browser. Bookmark multi-selection delete confirmation title"
@@ -2494,6 +2654,10 @@
     "delete_items_b8dd88": {
         "message": "Delete %d Items",
         "description": "Location: Browser. Tab multi-selection context menu - delete selected bookmark items"
+    },
+    "delete_items_from_history": {
+        "message": "Delete %lld items from History?",
+        "description": "Location: Browser. History - Delete confirmation title"
     },
     "delete_phi_account": {
         "message": "Delete Phi Account",
@@ -2554,6 +2718,18 @@
     "deleted": {
         "message": "Deleted",
         "description": "Location: Browser. Download item row - Status label when downloaded file was deleted"
+    },
+    "deleted_4b8260": {
+        "message": "Deleted %lld",
+        "description": "Location: Browser. History - Number of deleted records"
+    },
+    "deleted_9669a1": {
+        "message": "%@ (Deleted)",
+        "description": "Location: Browser. History - Source Space of an archived tab that no longer exists; the argument is its name when archived"
+    },
+    "deleting": {
+        "message": "Deleting…",
+        "description": "Location: Browser. History - Selection bar status while records are deleted"
     },
     "deleting_backup": {
         "message": "Deleting Backup",
@@ -2651,6 +2827,10 @@
         "message": "Dismiss",
         "description": "Location: Browser. Shortcuts settings - Dismiss a shortcut recording message"
     },
+    "dismiss_fdb5c6": {
+        "message": "Dismiss",
+        "description": "Location: Browser. History - Close the status message"
+    },
     "dismiss_media_player": {
         "message": "Dismiss media player",
         "description": "Location: Browser. Sidebar media player - Hide this media source without changing playback"
@@ -2712,7 +2892,7 @@
         "description": "Location: Browser. Profile menu - Download List action"
     },
     "download_location": {
-        "message": "Download Location",
+        "message": "Download location",
         "description": "Location: Browser. Profiles settings - download location row label"
     },
     "download_this_list": {
@@ -3007,6 +3187,10 @@
         "message": "Encrypted",
         "description": "Location: Browser. Short status - encrypted file blocked (Chromium: IDS_DOWNLOAD_BUBBLE_STATUS_ENCRYPTED)"
     },
+    "end_date": {
+        "message": "End date",
+        "description": "Location: Browser. History - Accessibility value of the last day of the chosen range"
+    },
     "ended": {
         "message": " · ended",
         "description": "Location: Browser. Agent console - filter label suffix for a finished task"
@@ -3046,6 +3230,10 @@
     "enter_a_valid_self_hosted_server_url_4e1f52": {
         "message": "Enter a valid self-hosted server URL.",
         "description": "Location: Browser. Bitwarden login sheet - Invalid self-hosted URL error during login submission"
+    },
+    "enter_an_exact_website_hostname_or_an": {
+        "message": "Enter an exact website hostname or an HTTP(S) URL. Wildcards are not supported.",
+        "description": "Location: Browser. History - Website filter is not a usable host"
     },
     "enter_at_least_one_filter_rule": {
         "message": "Enter at least one filter rule.",
@@ -3114,6 +3302,10 @@
     "expand_group": {
         "message": "Expand Group",
         "description": "Location: Browser. Tab group context menu - Expand a collapsed group"
+    },
+    "expand_visits": {
+        "message": "Expand %lld visits",
+        "description": "Location: Browser. History - Expand a page's visits"
     },
     "expanded": {
         "message": "Expanded",
@@ -3231,9 +3423,17 @@
         "message": "External Data Connectors help to provide additional context for better AI experience",
         "description": "Location: Browser. AI settings - Description explaining external data connectors purpose"
     },
+    "f1_f20_cannot_be_assigned_to_new": {
+        "message": "F1–F20 cannot be assigned to New Kiosk Window. Press a different shortcut.",
+        "description": "Location: Browser. Shortcuts settings - Shown while recording a function key for New Kiosk Window"
+    },
     "failed": {
         "message": "Failed",
         "description": "Location: Browser. Download item row - Status label when download failed"
+    },
+    "failed_024d50": {
+        "message": "%lld failed",
+        "description": "Location: Browser. History - Records that couldn't be deleted"
     },
     "failed_c0ff0a": {
         "message": "Failed",
@@ -3291,6 +3491,10 @@
         "message": "Fill",
         "description": "Location: Browser. Screenshot editor - Fill rectangle or ellipse with the annotation color"
     },
+    "filter_archived_tabs": {
+        "message": "Filter archived tabs",
+        "description": "Location: Browser. History - Tooltip of the filter button on the Archived tab"
+    },
     "filter_rules": {
         "message": "Filter rules",
         "description": "Location: Browser. Custom filter sheet - Label of the rules text area"
@@ -3302,6 +3506,10 @@
     "filtering_is_running_with_the_last_good": {
         "message": "Filtering is running with the last good rules",
         "description": "Location: Browser. Profile settings - Status line shown when the latest rule build failed and the previous rules stay in use"
+    },
+    "filters_changed_selection_cleared": {
+        "message": "Filters changed. Selection cleared.",
+        "description": "Location: Browser. History - Filter change cleared the selection"
     },
     "find": {
         "message": "Find",
@@ -3456,7 +3664,7 @@
         "description": "Location: Browser. Sentence added to a saved video article when the generated text hit the backend's length cap and is incomplete. 'The link above' refers to a link to the original video earlier in the file."
     },
     "folio_folder": {
-        "message": "Folio Folder",
+        "message": "Folio folder",
         "description": "Location: Browser. Profiles settings - per-profile Folio destination override row label"
     },
     "folio_highlight_context_menu": {
@@ -3851,6 +4059,10 @@
         "message": "Grey",
         "description": "Location: Browser. Tab Groups - color name shown in auto-named group title and color picker"
     },
+    "group_repeated_visits": {
+        "message": "Group Repeated Visits",
+        "description": "Location: Browser. History - Options menu toggle grouping visits to the same page"
+    },
     "group_tab": {
         "message": "Group Tab",
         "description": "Location: Browser. Shortcuts settings - Command title for changing the current tab's group"
@@ -3923,6 +4135,10 @@
         "message": "Hide the agent's command and process tree",
         "description": "Location: Browser. CDP consent - accessibility label of the details disclosure button while the details are open"
     },
+    "hide_visits": {
+        "message": "Hide Visits",
+        "description": "Location: Browser. History - Collapse a page's repeated visits"
+    },
     "hides_cookie_consent_banners_and_unlocks_scrolling": {
         "message": "Hides cookie consent banners and unlocks scrolling behind them.",
         "description": "Location: Browser. Privacy settings - Description of the EasyList cookie notice filter list"
@@ -3935,6 +4151,22 @@
         "message": "History",
         "description": "Location: Browser. Shortcuts settings - Section title for browsing history commands"
     },
+    "history_1f2c5f": {
+        "message": "History",
+        "description": "Location: Browser. History - Page title"
+    },
+    "history_6213": {
+        "message": "History",
+        "description": "Location: Browser. History - Title shown for the native history tab"
+    },
+    "history_changed_refresh_to_see_the_current": {
+        "message": "History changed. Refresh to see the current records.",
+        "description": "Location: Browser. History - Visits were deleted elsewhere"
+    },
+    "history_cleared": {
+        "message": "History cleared",
+        "description": "Location: Browser. History - Clear History finished"
+    },
     "history_cookies": {
         "message": "History & cookies",
         "description": "Location: Browser. Browser migration wizard - label of a migrated Profile's history and cookies outcome in the report's detail grid"
@@ -3942,6 +4174,14 @@
     "history_cookies_extensions": {
         "message": "History, cookies & extensions",
         "description": "Location: Browser. Browser migration wizard - subject of the promoted failure of a migrated Profile's browser-data import, which covers all three at once"
+    },
+    "history_is_temporarily_unavailable_try_again": {
+        "message": "History is temporarily unavailable. Try again.",
+        "description": "Location: Browser. History - History service unavailable"
+    },
+    "history_unavailable": {
+        "message": "History Unavailable",
+        "description": "Location: Browser. History - Title when the page is opened from a private window"
     },
     "hold_command_and_option_while_clicking_a": {
         "message": "Hold Command and Option while clicking a link to open it in a Kiosk window.",
@@ -4151,6 +4391,10 @@
         "message": "Improve Translations for Phi Browser",
         "description": "Location: Browser. Help menu - Menu item below What's New that opens Phi's translation contribution website"
     },
+    "in_selected_range": {
+        "message": "In selected range",
+        "description": "Location: Browser. History - Accessibility value of a day inside the chosen range"
+    },
     "in_use_by_a_space": {
         "message": "%@ — in use by a Space",
         "description": "Location: Browser. Spaces menu - Delete Profile row label for a profile bound to a Space"
@@ -4243,6 +4487,10 @@
         "message": "Its history, extensions and site data on this Mac are deleted too.",
         "description": "Location: Browser. Sync setup replace confirmation - caption under the row naming the one profile deleted from this Mac"
     },
+    "jump_to_hour": {
+        "message": "Jump to hour",
+        "description": "Location: Browser. History - Accessibility label of the strip of hour buttons"
+    },
     "jump_to_selection": {
         "message": "Jump to Selection",
         "description": "Location: Browser. Shortcuts settings - Scroll to the selected text"
@@ -4283,6 +4531,10 @@
         "message": "Kiosk",
         "description": "Location: Browser. URL rules editor - Destination that opens matching URLs in a Kiosk window"
     },
+    "kiosk_d1f3": {
+        "message": "Kiosk",
+        "description": "Location: Browser. History - Archived Tabs filter menu: show only archives from Kiosk windows"
+    },
     "kiosk_peek": {
         "message": "Kiosk & Peek",
         "description": "Location: Browser. Shortcuts settings - Section title for Kiosk and Peek commands"
@@ -4294,6 +4546,26 @@
     "large": {
         "message": "Large",
         "description": "Location: Browser. Peek panel size option - The panel covers nearly the full width of the page"
+    },
+    "last_24_hours": {
+        "message": "Last 24 hours",
+        "description": "Location: Browser. History - Clear History time range"
+    },
+    "last_4_weeks": {
+        "message": "Last 4 weeks",
+        "description": "Location: Browser. History - Clear History time range"
+    },
+    "last_7_days": {
+        "message": "Last 7 days",
+        "description": "Location: Browser. History - Clear History time range"
+    },
+    "last_7_days_b33ea9": {
+        "message": "Last 7 Days",
+        "description": "Location: Browser. History - Date filter covering the last 7 days"
+    },
+    "last_hour": {
+        "message": "Last hour",
+        "description": "Location: Browser. History - Clear History time range"
     },
     "last_problem": {
         "message": "Last problem: %1$@ (%2$@)",
@@ -4535,6 +4807,10 @@
         "message": "Match your Spaces",
         "description": "Location: Browser. Sync setup - title of the Space matching step"
     },
+    "matches_this_exact_domain": {
+        "message": "Matches this exact domain.",
+        "description": "Location: Browser. History - Explains that the website filter suggestion doesn't include subdomains"
+    },
     "media": {
         "message": "Media",
         "description": "Location: Browser. Sidebar media player - Fallback title when the page and media session have no title"
@@ -4767,6 +5043,14 @@
         "message": "Muted",
         "description": "Location: Browser. Sidebar media player - Accessible status when the source tab is muted"
     },
+    "n12_hours": {
+        "message": "12 hours",
+        "description": "Location: Browser. Navigations settings - Archive a Kiosk window after twelve hours of inactivity"
+    },
+    "n12_hours_6866e2": {
+        "message": "12 hours",
+        "description": "Location: Browser. Profile settings - Auto archive after twelve idle hours"
+    },
     "n1_1f": {
         "message": "%1$.1f%%",
         "description": "Location: Browser. Sync setup review - an overlay opacity as a percentage with one decimal; %1$.1f is the number"
@@ -4775,9 +5059,17 @@
         "message": "1 custom list",
         "description": "Location: Browser. Profile settings - Part of the line under a content blocking toggle when the user has one custom list, which applies to every toggle"
     },
+    "n1_day": {
+        "message": "1 day",
+        "description": "Location: Browser. Profile settings - Auto archive after one idle day"
+    },
     "n1_hour": {
         "message": "1 hour",
         "description": "Location: Browser. Bitwarden session timeout - 1 hour"
+    },
+    "n1_hour_10380a": {
+        "message": "1 hour",
+        "description": "Location: Browser. Navigations settings - Archive a Kiosk window after one hour of inactivity"
     },
     "n1_item": {
         "message": "1 item",
@@ -4787,9 +5079,25 @@
         "message": "1 profile: %@",
         "description": "Location: Browser. Sync setup replace confirmation - row naming the one profile deleted from this Mac because the account has no profile for it; %@ is the profile's name"
     },
+    "n30_days": {
+        "message": "30 days",
+        "description": "Location: Browser. Profile settings - Auto archive after thirty idle days"
+    },
+    "n3_days": {
+        "message": "3 days",
+        "description": "Location: Browser. Profile settings - Auto archive after three idle days"
+    },
     "n4_hours": {
         "message": "4 hours",
         "description": "Location: Browser. Bitwarden session timeout - 4 hours"
+    },
+    "n6_hours": {
+        "message": "6 hours",
+        "description": "Location: Browser. Navigations settings - Archive a Kiosk window after six hours of inactivity"
+    },
+    "n7_days": {
+        "message": "7 days",
+        "description": "Location: Browser. Profile settings - Auto archive after seven idle days"
     },
     "name": {
         "message": "Name",
@@ -4859,6 +5167,10 @@
         "message": "Never pop out automatically; manual picture-in-picture still works",
         "description": "Location: Browser. Advanced settings - Hint for the Off auto picture-in-picture mode"
     },
+    "new_activity_refresh": {
+        "message": "New activity · Refresh",
+        "description": "Location: Browser. History - Link reloading results after new activity"
+    },
     "new_bookmark": {
         "message": "New Bookmark",
         "description": "Location: Browser. Bookmark creator - title of the sheet to create a bookmark"
@@ -4918,6 +5230,10 @@
     "new_folder_cd58c5": {
         "message": "New Folder",
         "description": "Location: Browser. Tab multi-selection context menu - bookmark selected tabs into a newly created folder"
+    },
+    "new_history_is_available_refresh_to_see": {
+        "message": "New history is available. Refresh to see it; current results stay in place.",
+        "description": "Location: Browser. History - New visits arrived"
     },
     "new_incognito_space": {
         "message": "New Incognito Space",
@@ -5087,6 +5403,10 @@
         "message": "Next media source",
         "description": "Location: Browser. Sidebar media accessibility action - Cycle to the next background media tab without changing playback or tab focus"
     },
+    "next_month": {
+        "message": "Next month",
+        "description": "Location: Browser. History - Calendar button showing the next month"
+    },
     "next_space": {
         "message": "Next Space",
         "description": "Location: Browser. Spaces menu - Activate the next Space in the strip"
@@ -5118,6 +5438,10 @@
     "no_agents_approved_yet_the_first_time": {
         "message": "No agents approved yet. The first time one connects, Phi asks for your approval.",
         "description": "Location: Browser. Developer settings - Empty state for the allowed CDP agent list"
+    },
+    "no_archived_tabs": {
+        "message": "No Archived Tabs",
+        "description": "Location: Browser. History - Empty Archived tab title"
     },
     "no_article_found_on_this_page": {
         "message": "No article found on this page",
@@ -5187,6 +5511,14 @@
         "message": "No file selected",
         "description": "Location: Browser. Import browser data page - Placeholder when no file has been chosen for import yet"
     },
+    "no_history": {
+        "message": "No History",
+        "description": "Location: Browser. History - Empty Visits tab title"
+    },
+    "no_longer_existed": {
+        "message": "%lld no longer existed",
+        "description": "Location: Browser. History - Records already gone when deleting"
+    },
     "no_matching_bookmarks": {
         "message": "No matching bookmarks",
         "description": "Location: Browser. Bookmark manager - Empty state when a search has no results"
@@ -5230,6 +5562,10 @@
     "no_results_0fd379": {
         "message": "No Results",
         "description": "Location: Browser. Shortcuts settings - Empty state text when no shortcuts match search"
+    },
+    "no_results_7939c1": {
+        "message": "No Results",
+        "description": "Location: Browser. History - No results while a website filter is active"
     },
     "no_rule_sets_selected": {
         "message": "No rule sets selected",
@@ -5327,6 +5663,10 @@
         "message": "Not paired",
         "description": "Location: Browser. Sync status before matching completes"
     },
+    "not_selected": {
+        "message": "Not selected",
+        "description": "Location: Browser. History - Accessibility value of a day outside the chosen range"
+    },
     "not_set_up_for_sync_yet": {
         "message": "Not set up for sync yet: %@",
         "description": "Location: Browser. Sync settings - line under Sync paused naming the browser profiles on this Mac that are not set up for sync; %@ is a list of one to three profile names"
@@ -5374,6 +5714,14 @@
     "off": {
         "message": "Off",
         "description": "Location: Browser. Auto picture-in-picture option - never pop out automatically; manual picture-in-picture is unaffected"
+    },
+    "off_a92d89": {
+        "message": "Off",
+        "description": "Location: Browser. Navigations settings - Kiosk auto archive option that keeps inactive Kiosk windows open"
+    },
+    "off_d21164": {
+        "message": "Off",
+        "description": "Location: Browser. Profile settings - Disable automatic tab archiving"
     },
     "official_phi_link_telegram_bot": {
         "message": "Official Phi Link Telegram bot",
@@ -5571,6 +5919,10 @@
         "message": "Open DevTools",
         "description": "Location: Browser. Shortcuts settings - Command title for opening developer tools"
     },
+    "open_e162": {
+        "message": "Open",
+        "description": "Location: Browser. History - Selection bar button opening the selected visits"
+    },
     "open_external_links_in_kiosk": {
         "message": "Open external links in Kiosk",
         "description": "Location: Browser. Navigations settings - Toggle title for opening links from other apps in Kiosk windows"
@@ -5583,6 +5935,10 @@
         "message": "Open Folio",
         "description": "Location: Browser. File menu - Opens the library page listing the pages saved with Folio"
     },
+    "open_history_from_a_regular_window_private": {
+        "message": "Open History from a regular window. Private browsing doesn't keep history.",
+        "description": "Location: Browser. History - Explains why History isn't shown in a private window"
+    },
     "open_in": {
         "message": "Open in",
         "description": "Location: Browser. Kiosk toolbar - Prefix before the active Space name in the primary open action"
@@ -5591,9 +5947,25 @@
         "message": "Open in New Tab",
         "description": "Location: Browser. Open in New Tab menu item"
     },
+    "open_in_new_tab_45ab": {
+        "message": "Open in New Tab",
+        "description": "Location: Browser. History - Open a visited page in a new tab"
+    },
+    "open_in_new_tabs": {
+        "message": "Open %lld in New Tabs",
+        "description": "Location: Browser. History - Open the selected visits in new tabs"
+    },
     "open_in_new_window": {
         "message": "Open in New Window",
         "description": "Location: Browser. Image preview - Button that opens the current image list in a separate window"
+    },
+    "open_in_new_window_2b2e24": {
+        "message": "Open %lld in New Window",
+        "description": "Location: Browser. History - Open the selected visits in one new window"
+    },
+    "open_in_new_window_fc1c": {
+        "message": "Open in New Window",
+        "description": "Location: Browser. History - Open a visited page in a new window"
     },
     "open_kiosk_or_peek_in_current_space": {
         "message": "Open Kiosk or Peek in current Space",
@@ -5687,6 +6059,10 @@
         "message": "Open the profiles menu.",
         "description": "Location: Browser. Shortcuts settings - Description of the profiles command"
     },
+    "options": {
+        "message": "Options",
+        "description": "Location: Browser. History - Accessibility label of the options button"
+    },
     "or_paste_an_image": {
         "message": "Or paste an image",
         "description": "Location: Browser. Feedback form - Hint explaining pasted images can be added as attachments"
@@ -5694,6 +6070,10 @@
     "orange": {
         "message": "Orange",
         "description": "Location: Browser. Tab Groups - color name shown in auto-named group title and color picker"
+    },
+    "ordered_by_time_search_and_filters_don": {
+        "message": "Ordered by time. Search and filters don't apply here.",
+        "description": "Location: Browser. History - Explains how the nearby visits sheet is ordered"
     },
     "organize_tabs_with_ai": {
         "message": "Organize tabs with AI",
@@ -5726,6 +6106,14 @@
     "others_can_see_this_tab_while_you": {
         "message": "Others can see this tab while you share.",
         "description": "Location: Browser. Tab favicon badge - Tooltip when this tab's content is mirrored to a remote screen share\nTab row outline - Tooltip when this tab's content is mirrored to a remote screen share"
+    },
+    "page_of": {
+        "message": "Page %1$ld of %2$ld",
+        "description": "Location: Browser. Sidebar Space dot accessibility value; the current dot's one-based position, then the total number of Spaces"
+    },
+    "pages_you_visit_will_appear_here": {
+        "message": "Pages you visit will appear here.",
+        "description": "Location: Browser. History - Empty Visits tab message"
     },
     "pairing_isn_t_available_right_now": {
         "message": "Pairing isn’t available right now.",
@@ -6123,6 +6511,10 @@
         "message": "Previous image",
         "description": "Location: Browser. Image preview: accessibility label for previous image control"
     },
+    "previous_month": {
+        "message": "Previous month",
+        "description": "Location: Browser. History - Calendar button showing the previous month"
+    },
     "previous_space": {
         "message": "Previous Space",
         "description": "Location: Browser. Spaces menu - Activate the previous Space in the strip"
@@ -6164,7 +6556,7 @@
         "description": "Location: Browser. Onboarding next steps - Link title for the Phi privacy policy"
     },
     "privacy_and_security": {
-        "message": "Privacy and Security",
+        "message": "Privacy and security",
         "description": "Location: Browser. Profiles settings - data link to privacy settings"
     },
     "privacy_policy": {
@@ -6194,6 +6586,14 @@
     "profile_928f7c": {
         "message": "Profile",
         "description": "Location: Browser. Label for the profile picker in the create-Space panel"
+    },
+    "profile_changed_selection_and_filters_cleared": {
+        "message": "Profile changed. Selection and filters cleared.",
+        "description": "Location: Browser. History - Profile switched"
+    },
+    "profile_d696a3": {
+        "message": "Profile",
+        "description": "Location: Browser. Fallback name for an account profile registered with no name"
     },
     "profile_menu": {
         "message": "Profile menu",
@@ -6663,6 +7063,14 @@
         "message": "Reset",
         "description": "Location: Browser. Shortcuts settings - Button to restore single shortcut to default"
     },
+    "restore_59f8ff": {
+        "message": "Restore",
+        "description": "Location: Browser. History - Restore an archived tab"
+    },
+    "restore_9cca75": {
+        "message": "Restore",
+        "description": "Location: Browser. History - Selection bar button restoring the selected archived tabs"
+    },
     "restore_all": {
         "message": "Reset All to Defaults",
         "description": "Location: Browser. Shortcuts settings - Destructive button confirming the reset of all shortcuts"
@@ -6675,9 +7083,21 @@
         "message": "Reset All to Defaults?",
         "description": "Location: Browser. Shortcuts settings - Confirmation title before resetting all shortcuts"
     },
+    "restore_bfc08d": {
+        "message": "Restore",
+        "description": "Location: Browser. History - Confirm restoring archived tabs into the chosen Space"
+    },
     "restore_last_session": {
         "message": "Restore last session",
         "description": "Location: Browser. Advanced settings - Row title for the app-level restore-previous-session toggle"
+    },
+    "restore_to": {
+        "message": "Restore to",
+        "description": "Location: Browser. History - Picker label for the Space to restore archived tabs into"
+    },
+    "results_refreshed_selection_cleared": {
+        "message": "Results refreshed. Selection cleared.",
+        "description": "Location: Browser. History - Reload cleared the selection"
     },
     "resume": {
         "message": "Resume",
@@ -6718,6 +7138,10 @@
     "reverse_panes": {
         "message": "Reverse Panes",
         "description": "Location: Browser. Tab context menu - Swap the left/right (or top/bottom) panes of the split this tab belongs to"
+    },
+    "review": {
+        "message": "Review…",
+        "description": "Location: Browser. History - Show the records that weren't deleted"
     },
     "review_and_revoke_which_agents_may_use": {
         "message": "Review and revoke which agents may use your saved logins without asking",
@@ -6936,8 +7360,12 @@
         "description": "Location: Browser. Icon picker - Search field placeholder for emoji"
     },
     "search_engine": {
-        "message": "Search Engine",
+        "message": "Search engine",
         "description": "Location: Browser. Profiles settings - search engine row label"
+    },
+    "search_history": {
+        "message": "Search History",
+        "description": "Location: Browser. History - Placeholder of the search field"
     },
     "search_icons": {
         "message": "Search icons",
@@ -7019,6 +7447,10 @@
         "message": "Select at least one category to back up.",
         "description": "Location: Browser. User data export - Message when no backup category is selected"
     },
+    "select_items": {
+        "message": "Select items",
+        "description": "Location: Browser. History - Selection bar title when nothing is selected"
+    },
     "select_last_tab": {
         "message": "Select Last Tab",
         "description": "Location: Browser. Shortcuts settings - Command title for selecting the last tab"
@@ -7026,6 +7458,10 @@
     "select_next_tab": {
         "message": "Select Next Tab",
         "description": "Location: Browser. Shortcuts settings - Command title for selecting the next tab"
+    },
+    "select_no_more_than_500_records_and": {
+        "message": "Select no more than 500 records, and open no more than 50 pages at once.",
+        "description": "Location: Browser. History - Selection or open limit reached"
     },
     "select_phi_user_data_backup": {
         "message": "Select Phi User Data Backup",
@@ -7050,6 +7486,18 @@
     "select_the_previous_tab": {
         "message": "Select the previous tab.",
         "description": "Location: Browser. Shortcuts settings - Description of the previousTab command"
+    },
+    "selected": {
+        "message": "%lld Selected",
+        "description": "Location: Browser. History - Selection bar title; %lld is the number of selected records"
+    },
+    "selected_the_first_500_loaded_records_process": {
+        "message": "Selected the first 500 loaded records. Process these before selecting more.",
+        "description": "Location: Browser. History - Select All stopped at the 500-record limit"
+    },
+    "selection_mode": {
+        "message": "Selection mode",
+        "description": "Location: Browser. History - Calendar picker control choosing one day or a date range"
     },
     "self_hosted": {
         "message": "self-hosted",
@@ -7267,6 +7715,14 @@
         "message": "Show a preview card when hovering over a tab",
         "description": "Location: Browser. Advanced settings - Toggle title for showing custom preview cards when hovering over open tabs"
     },
+    "show_active_tab": {
+        "message": "Show Active Tab",
+        "description": "Location: Browser. Sidebar tab list - Arrow button at the top or bottom edge of the list, shown while the active tab is scrolled out of view; clicking scrolls back to it"
+    },
+    "show_all_visits": {
+        "message": "Show All %lld Visits",
+        "description": "Location: Browser. History - Expand a page's repeated visits"
+    },
     "show_bookmark_bar_on_new_tab": {
         "message": "Show Bookmark Bar on New Tab",
         "description": "Location: Browser. View menu - Menu item to show the bookmark bar on new tab pages"
@@ -7274,6 +7730,14 @@
     "show_certificate": {
         "message": "Show certificate",
         "description": "Location: Browser. Show certificate tooltip"
+    },
+    "show_earlier": {
+        "message": "Show Earlier",
+        "description": "Location: Browser. History - Load earlier visits in the nearby visits sheet"
+    },
+    "show_earlier_visits": {
+        "message": "Show Earlier Visits",
+        "description": "Location: Browser. History - Load more visits of an expanded page"
     },
     "show_history": {
         "message": "Show History",
@@ -7303,9 +7767,21 @@
         "message": "Show Kiosk \"Open in\" Menu",
         "description": "Location: Browser. Shortcuts settings - Show the Open in menu for selecting a destination Space in a Kiosk window"
     },
+    "show_later": {
+        "message": "Show Later",
+        "description": "Location: Browser. History - Load later visits in the nearby visits sheet"
+    },
     "show_media_details": {
         "message": "Show media details",
         "description": "Location: Browser. Sidebar media player - VoiceOver action to reveal metadata and seeking controls without pointer hover"
+    },
+    "show_more": {
+        "message": "Show More",
+        "description": "Location: Browser. History - Load the next page of results"
+    },
+    "show_only": {
+        "message": "Show Only %@",
+        "description": "Location: Browser. History - Filter results to this website"
     },
     "show_open_tab_indicators": {
         "message": "Show open tab indicators",
@@ -7383,6 +7859,10 @@
         "message": "Show the tab switcher and move forward through recent tabs.",
         "description": "Location: Browser. Shortcuts settings - Description of the tabSwitcher command"
     },
+    "show_today": {
+        "message": "Show today",
+        "description": "Location: Browser. History - Tooltip of the calendar Today button"
+    },
     "show_transcript": {
         "message": "Show Transcript",
         "description": "Location: Browser. Agent pip context menu - open the agent console for this task"
@@ -7391,6 +7871,10 @@
         "message": "Show unloaded tab indicators",
         "description": "Location: Browser. Advanced settings - Toggle title for marking tabs whose pages are unloaded from memory"
     },
+    "show_visits_around_this": {
+        "message": "Show Visits Around This",
+        "description": "Location: Browser. History - Show visits before and after this one"
+    },
     "sidebar_media": {
         "message": "Mini Player",
         "description": "Location: Browser. General settings - Section title for Mini Player preferences"
@@ -7398,6 +7882,10 @@
     "sidebar_position": {
         "message": "Sidebar position",
         "description": "Location: Browser. General settings - Side of the window containing vertical tabs"
+    },
+    "sidebar_space_switcher": {
+        "message": "Sidebar Space switcher",
+        "description": "Location: Browser. Appearance setting for the placement of the Space switcher in the sidebar"
     },
     "sign_in": {
         "message": "Sign in",
@@ -7519,9 +8007,17 @@
         "message": "Signing you out and removing Phi's data from this Mac…",
         "description": "Location: Browser. Account deletion - Progress text while the finalize clears local data, right before the app quits"
     },
+    "signs_you_out_of_most_sites": {
+        "message": "Signs you out of most sites.",
+        "description": "Location: Browser. History - Consequence of clearing cookies and site data"
+    },
     "single_color": {
         "message": "Single color",
         "description": "Location: Browser. Theme editor - select a palette with one color"
+    },
+    "single_day": {
+        "message": "Single day",
+        "description": "Location: Browser. History - Calendar mode choosing one day"
     },
     "site": {
         "message": "Site",
@@ -7567,6 +8063,14 @@
         "message": "Some data has already been moved to this account. Phi must retry with the same account before Guest data can be used again.",
         "description": "Location: Browser. Guest migration - Alert message explaining why the same account migration must be retried"
     },
+    "some_items_weren_t_deleted": {
+        "message": "Some items weren't deleted.",
+        "description": "Location: Browser. History - Status after a partially failed deletion"
+    },
+    "some_pages_didn_t_open": {
+        "message": "Some pages didn't open.",
+        "description": "Location: Browser. History - Status after some pages failed to open or restore"
+    },
     "some_profiles_could_not_be_loaded": {
         "message": "Some profiles could not be loaded.",
         "description": "Location: Browser. All downloads window - Partial failure while loading profile download histories"
@@ -7602,6 +8106,10 @@
     "source": {
         "message": "Source",
         "description": "Location: Browser. Advanced ad block settings - Link label pointing at a filter list's home page"
+    },
+    "source_5318": {
+        "message": "Source",
+        "description": "Location: Browser. History - Accessibility label of the Visits and Archived picker"
     },
     "space": {
         "message": "Space",
@@ -7694,6 +8202,10 @@
     "start_a_new_conversation_in_phi_chat": {
         "message": "Start a new conversation in Phi Chat.",
         "description": "Location: Browser. Shortcuts settings - Description of the newConversation command"
+    },
+    "start_date": {
+        "message": "Start date",
+        "description": "Location: Browser. History - Accessibility value of the first day of the chosen range"
     },
     "start_migration": {
         "message": "Start Migration",
@@ -7903,6 +8415,10 @@
         "message": "%1$@ · %2$d tabs",
         "description": "Location: Browser. Tab Groups - auto-generated group title, e.g. 'Blue · 3 tabs'"
     },
+    "tabs_closed_by_auto_archive_will_appear": {
+        "message": "Tabs closed by Auto Archive will appear here.",
+        "description": "Location: Browser. History - Empty Archived tab message"
+    },
     "taking_full_page_screenshot": {
         "message": "Taking full page screenshot…",
         "description": "Location: Browser. Screenshot - Progress toast while capturing the current webpage"
@@ -7987,6 +8503,10 @@
         "message": "The archive does not contain a top-level Phi folder.",
         "description": "Location: Browser. User data import - Error message when zip does not include the expected Phi directory at archive root"
     },
+    "the_auto_archive_setting_could_not_be": {
+        "message": "The auto archive setting could not be saved or loaded.",
+        "description": "Location: Browser. Profile settings - Local archive preference read or write failed"
+    },
     "the_bitwarden_browser_extension_autofills_your_vault": {
         "message": "The Bitwarden browser extension autofills your vault logins on web pages. Phi can install it from the Chrome Web Store now.",
         "description": "Location: Browser. Phi & AI settings - Alert message explaining the suggested Bitwarden extension install"
@@ -8015,6 +8535,10 @@
         "message": "The destination window is no longer available. Open a window in the intended Space and try again.",
         "description": "Location: Browser. Tab open failure recovery"
     },
+    "the_end_date_must_be_on_or": {
+        "message": "The end date must be on or after the start date.",
+        "description": "Location: Browser. History - Invalid custom date range"
+    },
     "the_folder_and_its_contents_will_be": {
         "message": "The folder and its contents will be deleted. This action cannot be undone.",
         "description": "Location: Browser. Bookmark folder deletion - Confirmation message when deleting a single folder containing items"
@@ -8042,6 +8566,10 @@
     "the_official_telegram_bot_has_been_retired": {
         "message": "The official Telegram bot has been retired. Please set up and switch to your own bot as soon as possible.",
         "description": "Location: Browser. Phi Link - Warning for users with an existing official bot binding, asking them to switch to their own bot"
+    },
+    "the_original_space_no_longer_exists_choose": {
+        "message": "The original Space no longer exists. Choose another Space in the same Profile.",
+        "description": "Location: Browser. History - Restoring an archived tab whose source Space was deleted"
     },
     "the_other_device_denied_this_request": {
         "message": "The other device denied this request.",
@@ -8079,6 +8607,10 @@
         "message": "The selected Time Machine backup is no longer available.",
         "description": "Location: Browser. Help menu - Time Machine backup deletion error when the selected backup disappears"
     },
+    "the_source_profile_is_unavailable": {
+        "message": "The source Profile is unavailable",
+        "description": "Location: Browser. History - Archived tab whose Profile is missing"
+    },
     "the_sync_service_returned_an_error": {
         "message": "The sync service returned an error.",
         "description": "Location: Browser. Sync settings - line under Sync paused when setting up a browser profile for sync failed because of an error on the sync service"
@@ -8095,6 +8627,10 @@
         "message": "The Time Machine backup deletion was interrupted.",
         "description": "Location: Browser. Help menu - Time Machine backup deletion error when the deletion progress ends without a result"
     },
+    "the_website_filter_matches_the_exact_domain": {
+        "message": "The website filter matches the exact domain. Subdomains aren't included.",
+        "description": "Location: Browser. History - Why a website filter can show no results"
+    },
     "their_history_extensions_and_site_data_on": {
         "message": "Their history, extensions and site data on this Mac are deleted too.",
         "description": "Location: Browser. Sync setup replace confirmation - caption under the row naming the profiles deleted from this Mac"
@@ -8107,6 +8643,10 @@
         "message": "These grants let agents use your saved logins without asking each time. “Always” grants persist until you revoke them here.",
         "description": "Location: Browser. Approvals sheet - explanation"
     },
+    "these_results_changed_refresh_to_continue_your": {
+        "message": "These results changed. Refresh to continue; your filters will be kept.",
+        "description": "Location: Browser. History - Paging failed because history changed"
+    },
     "these_spaces_already_exist_in_your_account": {
         "message": "These Spaces already exist in your account. When sync starts, the account’s values replace what’s on this Mac. The Space may also move to the profile it has in your account. Your tabs, bookmarks, pinned tabs and URL rules aren’t touched. To keep this Mac’s values instead, go back and add that Space as a new one.",
         "description": "Location: Browser. Sync setup - explanation on the review page listing Space values the account will replace"
@@ -8115,6 +8655,10 @@
         "message": "These Spaces will be added automatically when you finish pairing.",
         "description": "Location: Browser. Space pairing - explanation for account Spaces not matched to a local Space"
     },
+    "this_action_can_t_be_undone": {
+        "message": "This action can't be undone.",
+        "description": "Location: Browser. History - Delete confirmation message"
+    },
     "this_action_cannot_be_undone": {
         "message": "This action cannot be undone.",
         "description": "Location: Browser. Bookmark multi-selection delete confirmation irreversible warning"
@@ -8122,6 +8666,10 @@
     "this_action_is_unavailable": {
         "message": "This action is unavailable.",
         "description": "Location: Browser. Omnibox results - A retained action cannot currently be executed"
+    },
+    "this_address_cannot_be_opened_only_http": {
+        "message": "This address cannot be opened. Only HTTP, HTTPS and file URLs are supported.",
+        "description": "Location: Browser. History - Address with an unsupported scheme"
     },
     "this_agent": {
         "message": "this agent",
@@ -8239,6 +8787,10 @@
         "message": "This process carries no valid code signature, so its name comes from the command it was launched with and anything could claim it. Open Details to see that command before you allow it.",
         "description": "Location: Browser. CDP consent - body of the unsigned-agent warning banner"
     },
+    "this_profile_is_unavailable_no_other_profile": {
+        "message": "This Profile is unavailable. No other Profile was used.",
+        "description": "Location: Browser. History - Profile of the page is not loaded"
+    },
     "this_profile_will_also_be_deleted_from": {
         "message": "This profile will also be deleted from your other synced devices.",
         "description": "Location: Browser. Delete-profile confirmation - Extra sentence shown when sync is on and the profile syncs to the user's other devices"
@@ -8259,6 +8811,10 @@
         "message": "This screenshot is too large to edit. You can still save the original PNG.",
         "description": "Location: Browser. Screenshot - Editing failed because the image exceeds the editor's safe size limit"
     },
+    "this_search_couldn_t_be_run_change": {
+        "message": "This search couldn't be run. Change the filters and try again.",
+        "description": "Location: Browser. History - Chromium rejected the query"
+    },
     "this_session": {
         "message": "This session",
         "description": "Location: Browser. Developer settings - session-only CDP grant pill"
@@ -8276,8 +8832,8 @@
         "description": "Location: Browser. Navigations settings - Status shown after the global Kiosk shortcut is successfully registered"
     },
     "this_shortcut_is_not_supported_globally_with": {
-        "message": "This shortcut is not supported globally with the current keyboard layout. Choose another shortcut.",
-        "description": "Location: Browser. Navigations settings - Status shown when the assigned Kiosk shortcut cannot be registered with the current keyboard layout"
+        "message": "Choose a different key combination for the global Kiosk shortcut.",
+        "description": "Location: Browser. Navigations settings - Status shown when the assigned shortcut cannot open Kiosk from other apps"
     },
     "this_site_isn_t_using_a_secure": {
         "message": "This site isn't using a secure connection and the file may have been tampered with",
@@ -8323,6 +8879,10 @@
         "message": "This version of Phi cannot open local browser data that was updated by a newer version. Install the latest Phi version and try again.",
         "description": "Location: Browser. Local store compatibility alert - body when a newer app is required to read local data"
     },
+    "this_visit_no_longer_exists": {
+        "message": "This visit no longer exists.",
+        "description": "Location: Browser. History - Visit used for nearby visits was deleted"
+    },
     "this_will_also_close_this_incognito_space": {
         "message": "This will also close this Incognito Space, are you sure?",
         "description": "Location: Browser. Title of the confirmation shown when a close would tear down an Incognito Space"
@@ -8359,6 +8919,10 @@
         "message": "Time Machine Restore Failed",
         "description": "Location: Browser. Help menu - Time Machine restore failure alert title"
     },
+    "time_range": {
+        "message": "Time range:",
+        "description": "Location: Browser. History - Clear History time range picker label"
+    },
     "timeout_action": {
         "message": "Timeout action",
         "description": "Location: Browser. Phi & AI settings - Row title for what happens when the Bitwarden session times out"
@@ -8366,6 +8930,22 @@
     "today": {
         "message": "Today",
         "description": "Location: Browser. Download item row - Relative time when download completed today"
+    },
+    "today_1be9a4": {
+        "message": "Today",
+        "description": "Location: Browser. History - Calendar button jumping to today"
+    },
+    "today_4d4dac": {
+        "message": "Today",
+        "description": "Location: Browser. History - Day header for today"
+    },
+    "today_b66a66": {
+        "message": "Today",
+        "description": "Location: Browser. History - Date filter covering today"
+    },
+    "today_c3c6ec": {
+        "message": "Today",
+        "description": "Location: Browser. History - Day chip title for today"
     },
     "toggle_balanced_layout": {
         "message": "Toggle Balanced Layout",
@@ -8439,6 +9019,10 @@
         "message": "Toolbar Buttons",
         "description": "Location: Browser. Tab strip context menu - Submenu to choose which buttons the top bar shows in the Comfortable layout"
     },
+    "top": {
+        "message": "Top",
+        "description": "Location: Browser. Appearance option: show the sidebar Space switcher at the top"
+    },
     "top_buttons": {
         "message": "Top Buttons",
         "description": "Location: Browser. Tab area context menu - Submenu to choose which buttons the sidebar header shows"
@@ -8451,6 +9035,10 @@
         "message": "Try again",
         "description": "Location: Browser. Sync setup error screen - button that retries setup from the start"
     },
+    "try_again_8149c2": {
+        "message": "Try Again",
+        "description": "Location: Browser. History - Retry opening the pages that failed"
+    },
     "try_again_b15319": {
         "message": "Try Again",
         "description": "Location: Browser. Guest migration - Button that retries a failed Guest data migration"
@@ -8458,6 +9046,10 @@
     "try_again_ba7845": {
         "message": "Try Again",
         "description": "Location: Browser. Guest migration - Button that retries migration for the journal-bound account"
+    },
+    "try_again_fe49b5": {
+        "message": "Try Again",
+        "description": "Location: Browser. History - Retry a failed load"
     },
     "try_another_way": {
         "message": "Try another way",
@@ -8819,6 +9411,14 @@
         "message": "View and manage your browser memory",
         "description": "Location: Browser. AI settings - Row title to open browser memory management"
     },
+    "view_archive": {
+        "message": "View Archive",
+        "description": "Location: Browser. History menu - Opens archived tabs in the History page"
+    },
+    "view_archive_0f27c4": {
+        "message": "View Archive",
+        "description": "Location: Browser. Auto Archive toast - Button opening the Archived section of History"
+    },
     "view_browser_tasks_and_their_resource_usage": {
         "message": "View browser tasks and their resource usage.",
         "description": "Location: Browser. Shortcuts settings - Description of the taskManager command"
@@ -8826,6 +9426,10 @@
     "view_details": {
         "message": "View Details",
         "description": "Location: Browser. Account settings - Button to view invitation code details"
+    },
+    "view_options": {
+        "message": "View options",
+        "description": "Location: Browser. History - Tooltip of the options button on the Visits tab"
     },
     "view_page_source": {
         "message": "View Page Source",
@@ -8842,6 +9446,26 @@
     "view_your_downloads": {
         "message": "View your downloads.",
         "description": "Location: Browser. Shortcuts settings - Description of the downloads command"
+    },
+    "visit_date": {
+        "message": "Visit date",
+        "description": "Location: Browser. History - Accessibility label of the calendar chip on the Visits tab"
+    },
+    "visit_dates": {
+        "message": "Visit dates",
+        "description": "Location: Browser. History - Calendar title on the Visits tab"
+    },
+    "visits": {
+        "message": "%lld visits",
+        "description": "Location: Browser. History - Number of visits in a collapsed page row"
+    },
+    "visits_54f636": {
+        "message": "Visits",
+        "description": "Location: Browser. History - Tab listing visited pages"
+    },
+    "visits_around_this": {
+        "message": "Visits Around This",
+        "description": "Location: Browser. History - Title of the sheet listing visits before and after one visit"
     },
     "volume_click_to_toggle_mute": {
         "message": "Volume (⌥-click to toggle mute)",
@@ -8975,9 +9599,21 @@
         "message": "Yesterday",
         "description": "Location: Browser. Download item row - Relative time when download completed yesterday"
     },
+    "yesterday_367c4f": {
+        "message": "Yesterday",
+        "description": "Location: Browser. History - Date filter covering yesterday"
+    },
     "yesterday_6e2f9e": {
         "message": "Yesterday",
         "description": "Location: Browser. Sidebar folder preview - Shown on the second line of a page row, under the title, when the page was last opened yesterday"
+    },
+    "yesterday_9bff80": {
+        "message": "Yesterday",
+        "description": "Location: Browser. History - Day chip title for yesterday"
+    },
+    "yesterday_af9088": {
+        "message": "Yesterday",
+        "description": "Location: Browser. History - Day header for yesterday"
     },
     "you": {
         "message": "You",
@@ -9048,7 +9684,7 @@
         "description": "Location: Browser. Choose rule sets sheet - Section title above the user's custom lists"
     },
     "your_data_and_settings": {
-        "message": "Your Data and Settings",
+        "message": "Your data and settings",
         "description": "Location: Browser. Profiles settings - data & settings section header"
     },
     "your_data_export_is_ready_check_your": {
@@ -9078,6 +9714,10 @@
     "your_organization_blocked_this_file_because_the": {
         "message": "Your organization blocked this file because the scan failed",
         "description": "Location: Browser. Download safety - Policy blocked due to scan failure (Chromium: IDS_DOWNLOAD_BUBBLE_SUBPAGE_SUMMARY_SCAN_FAILED)"
+    },
+    "your_organization_doesn_t_allow_deleting_history": {
+        "message": "Your organization doesn't allow deleting history.",
+        "description": "Location: Browser. History - Policy forbids deleting history"
     },
     "your_organization_recommends_deleting_this_file_because": {
         "message": "Your organization recommends deleting this file because it has sensitive content",

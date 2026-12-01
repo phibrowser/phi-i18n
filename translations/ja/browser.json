@@ -17,6 +17,9 @@
     "a_new_version_of_phi_is_ready": {
         "message": "Phiの新しいバージョンをインストールする準備ができました"
     },
+    "a_partial_restore_must_finish_in_its": {
+        "message": "途中まで行った復元は、元の復元先のスペースで完了する必要があります。"
+    },
     "a_profile_is_not_set_up_for": {
         "message": "同期がまだ設定されていないプロファイルがあります"
     },
@@ -299,6 +302,9 @@
     "all": {
         "message": "すべて"
     },
+    "all_8b8934": {
+        "message": "すべて"
+    },
     "all_agents": {
         "message": "すべてのエージェント"
     },
@@ -317,6 +323,9 @@
     "all_custom_shortcuts_will_be_removed_and": {
         "message": "すべてのショートカットがデフォルトにリセットされます。この操作は取り消せません。"
     },
+    "all_dates": {
+        "message": "すべての日付"
+    },
     "all_downloads": {
         "message": "すべてのダウンロード"
     },
@@ -331,6 +340,9 @@
     },
     "all_tasks_d43b80": {
         "message": "すべてのタスク"
+    },
+    "all_time": {
+        "message": "全期間"
     },
     "allow_access_to_all_passwords": {
         "message": "すべてのパスワードへのアクセスを許可"
@@ -373,6 +385,9 @@
     },
     "also": {
         "message": "その他：%@"
+    },
+    "also_clear_cookies_and_cached_files": {
+        "message": "Cookieとキャッシュされたファイルも消去"
     },
     "also_include_and_all_its_subdomains": {
         "message": "%@とそのすべてのサブドメインも含める"
@@ -443,6 +458,9 @@
     "any_agent_may_use_this_approval_not": {
         "message": "この承認は「%@」に限らず、どのエージェントでも使用できます。"
     },
+    "any_time": {
+        "message": "すべての期間"
+    },
     "any_unsaved_changes_may_be_lost": {
         "message": "保存されていない変更は失われる可能性があります。"
     },
@@ -460,6 +478,9 @@
     },
     "apply": {
         "message": "適用"
+    },
+    "apply_dates": {
+        "message": "日付を適用"
     },
     "apply_theme_to_text_selection_on_web": {
         "message": "Webページのテキスト選択にテーマを適用"
@@ -481,6 +502,27 @@
     },
     "aqua": {
         "message": "アクア"
+    },
+    "archive_date": {
+        "message": "アーカイブ日"
+    },
+    "archive_dates": {
+        "message": "アーカイブ日"
+    },
+    "archive_inactive_kiosk_windows_after": {
+        "message": "非アクティブなKioskウインドウをアーカイブするまでの時間"
+    },
+    "archive_inactive_tabs_after": {
+        "message": "非アクティブなタブをアーカイブするまでの時間"
+    },
+    "archive_tabs_after": {
+        "message": "タブをアーカイブするまでの時間"
+    },
+    "archived": {
+        "message": "アーカイブ済み"
+    },
+    "archived_tabs_changed_refresh_to_see_the": {
+        "message": "アーカイブ済みのタブが変更されました。現在のリストを表示するには更新してください。"
     },
     "are_you_sure_you_want_to_quit": {
         "message": "Phiを終了してもよろしいですか？"
@@ -737,6 +779,9 @@
     "bot_token": {
         "message": "ボットトークン"
     },
+    "bottom": {
+        "message": "下部"
+    },
     "bottom_buttons": {
         "message": "下部のボタン"
     },
@@ -821,10 +866,19 @@
     "cancel_2b384b": {
         "message": "キャンセル"
     },
+    "cancel_33817f": {
+        "message": "キャンセル"
+    },
     "cancel_3d2cd0": {
         "message": "キャンセル"
     },
+    "cancel_477698": {
+        "message": "キャンセル"
+    },
     "cancel_50775d": {
+        "message": "キャンセル"
+    },
+    "cancel_561bc5": {
         "message": "キャンセル"
     },
     "cancel_58e73c": {
@@ -929,7 +983,13 @@
     "cancel_f64161": {
         "message": "キャンセル"
     },
+    "cancel_f68ec8": {
+        "message": "キャンセル"
+    },
     "cancel_f7f2fa": {
+        "message": "キャンセル"
+    },
+    "cancel_f86af4": {
         "message": "キャンセル"
     },
     "canceled": {
@@ -1028,6 +1088,9 @@
     "chat": {
         "message": "チャット"
     },
+    "chat_2ec8": {
+        "message": "チャット"
+    },
     "check_document_now": {
         "message": "今すぐ書類をチェック"
     },
@@ -1061,6 +1124,9 @@
     "choose_22d339": {
         "message": "選択"
     },
+    "choose_a_day_or_date_range": {
+        "message": "日付または日付の範囲を選択"
+    },
     "choose_a_download_location_for_this_profile": {
         "message": "このプロファイルのダウンロード先を選択してください。"
     },
@@ -1075,6 +1141,12 @@
     },
     "choose_a_running_app": {
         "message": "実行中のアプリを選択"
+    },
+    "choose_a_space": {
+        "message": "スペースを選択"
+    },
+    "choose_a_space_154b6b": {
+        "message": "スペースを選択"
     },
     "choose_a_space_for_the_current_peek": {
         "message": "現在のPeekまたはKioskのページを開くスペースを選択します。"
@@ -1157,11 +1229,29 @@
     "clear_cookie_897b6c": {
         "message": "Cookieを消去"
     },
+    "clear_dates": {
+        "message": "日付を消去"
+    },
+    "clear_dates_e1abf9": {
+        "message": "日付を消去"
+    },
+    "clear_history": {
+        "message": "履歴を消去"
+    },
+    "clear_history_65339b": {
+        "message": "履歴を消去…"
+    },
+    "clear_history_ba3c9e": {
+        "message": "履歴を消去"
+    },
     "clear_search": {
         "message": "検索を消去"
     },
     "clear_unselected_tabs": {
         "message": "選択されていないタブをクリア"
+    },
+    "clear_website_filter": {
+        "message": "Webサイトのフィルタを消去"
     },
     "cleared_tabs_use_to_undo": {
         "message": "タブをクリアしました。%@で取り消せます。"
@@ -1318,6 +1408,9 @@
     },
     "collapse_group": {
         "message": "グループを折りたたむ"
+    },
+    "collapse_visits": {
+        "message": "%lld回の訪問を折りたたむ"
     },
     "collapsed": {
         "message": "折りたたみ"
@@ -1514,6 +1607,9 @@
     "copy_link_ac3940": {
         "message": "リンクをコピー"
     },
+    "copy_link_ef1c4f": {
+        "message": "リンクをコピー"
+    },
     "copy_links": {
         "message": "リンクをコピー"
     },
@@ -1610,11 +1706,17 @@
     "couldn_t_change_memory_collection": {
         "message": "メモリの収集を変更できませんでした"
     },
+    "couldn_t_clear_history": {
+        "message": "履歴を消去できませんでした: %@"
+    },
     "couldn_t_connect_to_sync_check_your": {
         "message": "同期に接続できませんでした。接続を確認して、もう一度お試しください。"
     },
     "couldn_t_create_a_profile_named_on": {
         "message": "このMacに「%@」という名前のプロファイルを作成できませんでした。"
+    },
+    "couldn_t_delete": {
+        "message": "削除できませんでした: %@"
     },
     "couldn_t_delete_profile_571082": {
         "message": "プロファイルを削除できませんでした"
@@ -1642,6 +1744,9 @@
     },
     "couldn_t_load_all_of_your_account": {
         "message": "アカウントのスペースの一部を読み込めませんでした。接続を確認して、再試行してください。"
+    },
+    "couldn_t_load_history": {
+        "message": "履歴を読み込めませんでした"
     },
     "couldn_t_load_sync_information_check_your": {
         "message": "同期情報を読み込めませんでした。接続を確認して、再試行してください。"
@@ -1748,6 +1853,9 @@
     "custom_color": {
         "message": "カスタムカラー"
     },
+    "custom_f2f0": {
+        "message": "カスタム"
+    },
     "custom_filter": {
         "message": "カスタムフィルタ"
     },
@@ -1780,6 +1888,9 @@
     },
     "date_joined": {
         "message": "メンバー登録日"
+    },
+    "date_range": {
+        "message": "日付の範囲"
     },
     "days_ago": {
         "message": "%d日前"
@@ -1814,6 +1925,9 @@
     "delete_6cf857": {
         "message": "削除"
     },
+    "delete_7c28e6": {
+        "message": "削除"
+    },
     "delete_9a5fd4": {
         "message": "削除"
     },
@@ -1825,6 +1939,9 @@
     },
     "delete_all_sync_data_for_this_account": {
         "message": "このアカウントの同期データをすべて削除しますか？"
+    },
+    "delete_archived_tabs": {
+        "message": "%lld件のアーカイブ済みのタブを削除しますか？"
     },
     "delete_b48c24": {
         "message": "削除"
@@ -1850,6 +1967,9 @@
     "delete_bookmarks_93bf2f": {
         "message": "%d件のブックマークを削除"
     },
+    "delete_fcc18a": {
+        "message": "削除…"
+    },
     "delete_folder": {
         "message": "%d個のフォルダを削除しますか？"
     },
@@ -1870,6 +1990,9 @@
     },
     "delete_items_b8dd88": {
         "message": "%d個の項目を削除"
+    },
+    "delete_items_from_history": {
+        "message": "%lld件の項目を履歴から削除しますか？"
     },
     "delete_phi_account": {
         "message": "Phiアカウントを削除"
@@ -1915,6 +2038,15 @@
     },
     "deleted": {
         "message": "削除済み"
+    },
+    "deleted_4b8260": {
+        "message": "%lld件を削除"
+    },
+    "deleted_9669a1": {
+        "message": "%@（削除済み）"
+    },
+    "deleting": {
+        "message": "削除中…"
     },
     "deleting_backup": {
         "message": "バックアップを削除中"
@@ -1986,6 +2118,9 @@
         "message": "閉じる"
     },
     "dismiss_d97b3f": {
+        "message": "閉じる"
+    },
+    "dismiss_fdb5c6": {
         "message": "閉じる"
     },
     "dismiss_media_player": {
@@ -2255,6 +2390,9 @@
     "encrypted": {
         "message": "暗号化済み"
     },
+    "end_date": {
+        "message": "終了日"
+    },
     "ended": {
         "message": " · 終了"
     },
@@ -2284,6 +2422,9 @@
     },
     "enter_a_valid_self_hosted_server_url_4e1f52": {
         "message": "有効なセルフホストサーバーのURLを入力してください。"
+    },
+    "enter_an_exact_website_hostname_or_an": {
+        "message": "Webサイトの正確なホスト名、またはHTTP(S)のURLを入力してください。ワイルドカードは使用できません。"
     },
     "enter_at_least_one_filter_rule": {
         "message": "フィルタルールを1つ以上入力してください。"
@@ -2335,6 +2476,9 @@
     },
     "expand_group": {
         "message": "グループを展開"
+    },
+    "expand_visits": {
+        "message": "%lld回の訪問を展開"
     },
     "expanded": {
         "message": "展開"
@@ -2423,8 +2567,14 @@
     "external_data_connectors_help_to_provide_additional": {
         "message": "外部データコネクタは、AI体験を向上させるための追加のコンテキストを提供します"
     },
+    "f1_f20_cannot_be_assigned_to_new": {
+        "message": "F1〜F20は「新しいKioskウインドウ」に割り当てられません。別のショートカットを押してください。"
+    },
     "failed": {
         "message": "失敗"
+    },
+    "failed_024d50": {
+        "message": "%lld件は失敗"
     },
     "failed_c0ff0a": {
         "message": "失敗"
@@ -2468,6 +2618,9 @@
     "fill": {
         "message": "塗りつぶし"
     },
+    "filter_archived_tabs": {
+        "message": "アーカイブ済みのタブを絞り込む"
+    },
     "filter_rules": {
         "message": "フィルタルール"
     },
@@ -2476,6 +2629,9 @@
     },
     "filtering_is_running_with_the_last_good": {
         "message": "最後に正常に機能したルールでフィルタリングを実行中"
+    },
+    "filters_changed_selection_cleared": {
+        "message": "フィルタが変更されました。選択を解除しました。"
     },
     "find": {
         "message": "検索"
@@ -2888,6 +3044,9 @@
     "grey": {
         "message": "グレー"
     },
+    "group_repeated_visits": {
+        "message": "繰り返しの訪問をまとめる"
+    },
     "group_tab": {
         "message": "タブをグループ化"
     },
@@ -2942,6 +3101,9 @@
     "hide_the_agent_s_command_and_process": {
         "message": "エージェントのコマンドとプロセスツリーを非表示"
     },
+    "hide_visits": {
+        "message": "訪問を非表示"
+    },
     "hides_cookie_consent_banners_and_unlocks_scrolling": {
         "message": "Cookie同意バナーを非表示にし、バナーによるスクロールのロックを解除します。"
     },
@@ -2951,11 +3113,29 @@
     "history": {
         "message": "履歴"
     },
+    "history_1f2c5f": {
+        "message": "履歴"
+    },
+    "history_6213": {
+        "message": "履歴"
+    },
+    "history_changed_refresh_to_see_the_current": {
+        "message": "履歴が変更されました。現在の記録を表示するには更新してください。"
+    },
+    "history_cleared": {
+        "message": "履歴を消去しました"
+    },
     "history_cookies": {
         "message": "履歴とCookie"
     },
     "history_cookies_extensions": {
         "message": "履歴、Cookie、拡張機能"
+    },
+    "history_is_temporarily_unavailable_try_again": {
+        "message": "履歴を一時的に利用できません。もう一度お試しください。"
+    },
+    "history_unavailable": {
+        "message": "履歴を利用できません"
     },
     "hold_command_and_option_while_clicking_a": {
         "message": "CommandキーとOptionキーを押しながらリンクをクリックすると、そのリンクがKioskウインドウで開きます。"
@@ -3113,6 +3293,9 @@
     "improve_translations_for_phi_browser": {
         "message": "Phi Browserの翻訳を改善"
     },
+    "in_selected_range": {
+        "message": "選択範囲内"
+    },
     "in_use_by_a_space": {
         "message": "%@（スペースで使用中）"
     },
@@ -3182,6 +3365,9 @@
     "its_history_extensions_and_site_data_on": {
         "message": "このMac上のこのプロファイルの履歴、拡張機能、サイトデータも削除されます。"
     },
+    "jump_to_hour": {
+        "message": "時間帯へジャンプ"
+    },
     "jump_to_selection": {
         "message": "選択部分へジャンプ"
     },
@@ -3212,6 +3398,9 @@
     "kiosk_68dd86": {
         "message": "Kiosk"
     },
+    "kiosk_d1f3": {
+        "message": "Kiosk"
+    },
     "kiosk_peek": {
         "message": "KioskとPeek"
     },
@@ -3220,6 +3409,21 @@
     },
     "large": {
         "message": "大"
+    },
+    "last_24_hours": {
+        "message": "過去24時間"
+    },
+    "last_4_weeks": {
+        "message": "過去4週間"
+    },
+    "last_7_days": {
+        "message": "過去7日間"
+    },
+    "last_7_days_b33ea9": {
+        "message": "過去7日間"
+    },
+    "last_hour": {
+        "message": "過去1時間"
     },
     "last_problem": {
         "message": "最後の問題: %1$@（%2$@）"
@@ -3401,6 +3605,9 @@
     "match_your_spaces": {
         "message": "スペースを対応付ける"
     },
+    "matches_this_exact_domain": {
+        "message": "このドメインと完全に一致するものだけが対象です。"
+    },
     "media": {
         "message": "メディア"
     },
@@ -3575,13 +3782,25 @@
     "muted": {
         "message": "ミュート中"
     },
+    "n12_hours": {
+        "message": "12時間"
+    },
+    "n12_hours_6866e2": {
+        "message": "12時間"
+    },
     "n1_1f": {
         "message": "%1$.1f%%"
     },
     "n1_custom_list": {
         "message": "1件のカスタムリスト"
     },
+    "n1_day": {
+        "message": "1日"
+    },
     "n1_hour": {
+        "message": "1時間"
+    },
+    "n1_hour_10380a": {
         "message": "1時間"
     },
     "n1_item": {
@@ -3590,8 +3809,20 @@
     "n1_profile": {
         "message": "1個のプロファイル: %@"
     },
+    "n30_days": {
+        "message": "30日"
+    },
+    "n3_days": {
+        "message": "3日"
+    },
     "n4_hours": {
         "message": "4時間"
+    },
+    "n6_hours": {
+        "message": "6時間"
+    },
+    "n7_days": {
+        "message": "7日"
     },
     "name": {
         "message": "名前"
@@ -3644,6 +3875,9 @@
     "never_pop_out_automatically_manual_picture_in": {
         "message": "自動ではポップアウトしません。手動のピクチャインピクチャは引き続き使えます"
     },
+    "new_activity_refresh": {
+        "message": "新しいアクティビティ · 更新"
+    },
     "new_bookmark": {
         "message": "新しいブックマーク"
     },
@@ -3688,6 +3922,9 @@
     },
     "new_folder_cd58c5": {
         "message": "新しいフォルダ"
+    },
+    "new_history_is_available_refresh_to_see": {
+        "message": "新しい履歴があります。表示するには更新してください。現在の結果はそのまま残ります。"
     },
     "new_incognito_space": {
         "message": "新しいシークレットスペース"
@@ -3815,6 +4052,9 @@
     "next_media_source": {
         "message": "次のメディアソース"
     },
+    "next_month": {
+        "message": "次の月"
+    },
     "next_space": {
         "message": "次のスペース"
     },
@@ -3838,6 +4078,9 @@
     },
     "no_agents_approved_yet_the_first_time": {
         "message": "承認済みのエージェントはまだありません。エージェントが初めて接続したときに、Phiが承認を求めます。"
+    },
+    "no_archived_tabs": {
+        "message": "アーカイブ済みのタブがありません"
     },
     "no_article_found_on_this_page": {
         "message": "このページに記事が見つかりませんでした"
@@ -3890,6 +4133,12 @@
     "no_file_selected": {
         "message": "ファイルが選択されていません"
     },
+    "no_history": {
+        "message": "履歴がありません"
+    },
+    "no_longer_existed": {
+        "message": "%lld件はすでに存在せず"
+    },
     "no_matching_bookmarks": {
         "message": "一致するブックマークはありません"
     },
@@ -3921,6 +4170,9 @@
         "message": "結果がありません"
     },
     "no_results_0fd379": {
+        "message": "結果がありません"
+    },
+    "no_results_7939c1": {
         "message": "結果がありません"
     },
     "no_rule_sets_selected": {
@@ -3995,6 +4247,9 @@
     "not_paired": {
         "message": "未ペアリング"
     },
+    "not_selected": {
+        "message": "未選択"
+    },
     "not_set_up_for_sync_yet": {
         "message": "同期がまだ設定されていません: %@"
     },
@@ -4029,6 +4284,12 @@
         "message": "%2$d件中%1$d件を追加できませんでした"
     },
     "off": {
+        "message": "オフ"
+    },
+    "off_a92d89": {
+        "message": "オフ"
+    },
+    "off_d21164": {
         "message": "オフ"
     },
     "official_phi_link_telegram_bot": {
@@ -4178,6 +4439,9 @@
     "open_devtools": {
         "message": "デベロッパーツールを開く"
     },
+    "open_e162": {
+        "message": "開く"
+    },
     "open_external_links_in_kiosk": {
         "message": "外部リンクをKioskで開く"
     },
@@ -4187,13 +4451,28 @@
     "open_folio": {
         "message": "Folioを開く"
     },
+    "open_history_from_a_regular_window_private": {
+        "message": "通常のウインドウで履歴を開いてください。シークレットモードでは履歴が保存されません。"
+    },
     "open_in": {
         "message": "開く:"
     },
     "open_in_new_tab": {
         "message": "新しいタブで開く"
     },
+    "open_in_new_tab_45ab": {
+        "message": "新しいタブで開く"
+    },
+    "open_in_new_tabs": {
+        "message": "%lld件を新しいタブで開く"
+    },
     "open_in_new_window": {
+        "message": "新しいウインドウで開く"
+    },
+    "open_in_new_window_2b2e24": {
+        "message": "%lld件を新しいウインドウで開く"
+    },
+    "open_in_new_window_fc1c": {
         "message": "新しいウインドウで開く"
     },
     "open_kiosk_or_peek_in_current_space": {
@@ -4265,11 +4544,17 @@
     "open_the_profiles_menu": {
         "message": "プロファイルメニューを開きます。"
     },
+    "options": {
+        "message": "オプション"
+    },
     "or_paste_an_image": {
         "message": "画像を貼り付けて追加することもできます"
     },
     "orange": {
         "message": "オレンジ"
+    },
+    "ordered_by_time_search_and_filters_don": {
+        "message": "時間順に並んでいます。ここでは検索とフィルタは適用されません。"
     },
     "organize_tabs_with_ai": {
         "message": "AIでタブを整理"
@@ -4294,6 +4579,12 @@
     },
     "others_can_see_this_tab_while_you": {
         "message": "共有中は、他の参加者もこのタブを見ることができます。"
+    },
+    "page_of": {
+        "message": "%2$ldページ中%1$ldページ目"
+    },
+    "pages_you_visit_will_appear_here": {
+        "message": "訪問したページがここに表示されます。"
     },
     "pairing_isn_t_available_right_now": {
         "message": "ペアリングは現在利用できません。"
@@ -4592,6 +4883,9 @@
     "previous_image": {
         "message": "前の画像"
     },
+    "previous_month": {
+        "message": "前の月"
+    },
     "previous_space": {
         "message": "前のスペース"
     },
@@ -4644,6 +4938,12 @@
         "message": "プロファイル"
     },
     "profile_928f7c": {
+        "message": "プロファイル"
+    },
+    "profile_changed_selection_and_filters_cleared": {
+        "message": "プロファイルが変更されました。選択とフィルタを解除しました。"
+    },
+    "profile_d696a3": {
         "message": "プロファイル"
     },
     "profile_menu": {
@@ -4997,6 +5297,12 @@
     "restore_4c2571": {
         "message": "リセット"
     },
+    "restore_59f8ff": {
+        "message": "復元"
+    },
+    "restore_9cca75": {
+        "message": "復元"
+    },
     "restore_all": {
         "message": "すべてをデフォルトにリセット"
     },
@@ -5006,8 +5312,17 @@
     "restore_all_shortcuts_23ac": {
         "message": "すべてをデフォルトにリセットしますか？"
     },
+    "restore_bfc08d": {
+        "message": "復元"
+    },
     "restore_last_session": {
         "message": "前回のセッションを復元"
+    },
+    "restore_to": {
+        "message": "復元先"
+    },
+    "results_refreshed_selection_cleared": {
+        "message": "結果を更新しました。選択を解除しました。"
     },
     "resume": {
         "message": "再開"
@@ -5038,6 +5353,9 @@
     },
     "reverse_panes": {
         "message": "ペインを入れ替える"
+    },
+    "review": {
+        "message": "確認…"
     },
     "review_and_revoke_which_agents_may_use": {
         "message": "保存済みのログイン情報を確認なしで使用できるエージェントを確認し、取り消せます"
@@ -5204,6 +5522,9 @@
     "search_engine": {
         "message": "検索エンジン"
     },
+    "search_history": {
+        "message": "履歴を検索"
+    },
     "search_icons": {
         "message": "アイコンを検索"
     },
@@ -5264,11 +5585,17 @@
     "select_at_least_one_category_to_back": {
         "message": "バックアップするカテゴリを1つ以上選択してください。"
     },
+    "select_items": {
+        "message": "項目を選択"
+    },
     "select_last_tab": {
         "message": "最後のタブを選択"
     },
     "select_next_tab": {
         "message": "次のタブを選択"
+    },
+    "select_no_more_than_500_records_and": {
+        "message": "選択できるのは500件まで、一度に開けるのは50ページまでです。"
     },
     "select_phi_user_data_backup": {
         "message": "Phiユーザーデータのバックアップを選択"
@@ -5287,6 +5614,15 @@
     },
     "select_the_previous_tab": {
         "message": "前のタブを選択します。"
+    },
+    "selected": {
+        "message": "%lld件を選択中"
+    },
+    "selected_the_first_500_loaded_records_process": {
+        "message": "読み込み済みの最初の500件を選択しました。さらに選択するには、先にこれらを処理してください。"
+    },
+    "selection_mode": {
+        "message": "選択モード"
     },
     "self_hosted": {
         "message": "セルフホスト"
@@ -5450,11 +5786,23 @@
     "show_a_preview_card_when_hovering_over": {
         "message": "タブにポインタを合わせたときにプレビューカードを表示"
     },
+    "show_active_tab": {
+        "message": "アクティブなタブを表示"
+    },
+    "show_all_visits": {
+        "message": "%lld回の訪問をすべて表示"
+    },
     "show_bookmark_bar_on_new_tab": {
         "message": "新しいタブでブックマークバーを表示"
     },
     "show_certificate": {
         "message": "証明書を表示"
+    },
+    "show_earlier": {
+        "message": "さらに前を表示"
+    },
+    "show_earlier_visits": {
+        "message": "以前の訪問を表示"
     },
     "show_history": {
         "message": "履歴を表示"
@@ -5477,8 +5825,17 @@
     "show_kiosk_open_in_menu": {
         "message": "Kioskの「開く」メニューを表示"
     },
+    "show_later": {
+        "message": "さらに後を表示"
+    },
     "show_media_details": {
         "message": "メディアの詳細を表示"
+    },
+    "show_more": {
+        "message": "さらに表示"
+    },
+    "show_only": {
+        "message": "%@のみを表示"
     },
     "show_open_tab_indicators": {
         "message": "開いているタブのインジケーターを表示"
@@ -5537,17 +5894,26 @@
     "show_the_tab_switcher_and_move_forward": {
         "message": "タブスイッチャーを表示して、最近使ったタブを順に移動します。"
     },
+    "show_today": {
+        "message": "今日を表示"
+    },
     "show_transcript": {
         "message": "トランスクリプトを表示"
     },
     "show_unloaded_tab_indicators": {
         "message": "メモリから解放されたタブのインジケーターを表示"
     },
+    "show_visits_around_this": {
+        "message": "この訪問の前後を表示"
+    },
     "sidebar_media": {
         "message": "ミニプレーヤー"
     },
     "sidebar_position": {
         "message": "サイドバーの位置"
+    },
+    "sidebar_space_switcher": {
+        "message": "サイドバーのスペース切り替え"
     },
     "sign_in": {
         "message": "ログイン"
@@ -5639,8 +6005,14 @@
     "signing_you_out_and_removing_phi_s": {
         "message": "ログアウトして、このMacからPhiのデータを削除しています…"
     },
+    "signs_you_out_of_most_sites": {
+        "message": "ほとんどのサイトからログアウトされます。"
+    },
     "single_color": {
         "message": "単色"
+    },
+    "single_day": {
+        "message": "単一の日付"
     },
     "site": {
         "message": "サイト"
@@ -5675,6 +6047,12 @@
     "some_data_has_already_been_moved_to": {
         "message": "一部のデータはすでにこのアカウントに移行されています。ゲストデータをもう一度使えるようにするには、Phiが同じアカウントで移行をやり直す必要があります。"
     },
+    "some_items_weren_t_deleted": {
+        "message": "一部の項目は削除されませんでした。"
+    },
+    "some_pages_didn_t_open": {
+        "message": "一部のページを開けませんでした。"
+    },
     "some_profiles_could_not_be_loaded": {
         "message": "一部のプロファイルを読み込めませんでした。"
     },
@@ -5701,6 +6079,9 @@
     },
     "source": {
         "message": "提供元"
+    },
+    "source_5318": {
+        "message": "表示対象"
     },
     "space": {
         "message": "スペース"
@@ -5770,6 +6151,9 @@
     },
     "start_a_new_conversation_in_phi_chat": {
         "message": "Phi Chatで新しい会話を開始します。"
+    },
+    "start_date": {
+        "message": "開始日"
     },
     "start_migration": {
         "message": "移行を開始"
@@ -5927,6 +6311,9 @@
     "tabs": {
         "message": "%1$@・%2$d個のタブ"
     },
+    "tabs_closed_by_auto_archive_will_appear": {
+        "message": "自動アーカイブで閉じられたタブがここに表示されます。"
+    },
     "taking_full_page_screenshot": {
         "message": "ページ全体のスクリーンショットを撮影中…"
     },
@@ -5990,6 +6377,9 @@
     "the_archive_does_not_contain_a_top": {
         "message": "アーカイブにトップレベルのPhiフォルダが含まれていません。"
     },
+    "the_auto_archive_setting_could_not_be": {
+        "message": "自動アーカイブの設定を保存または読み込みできませんでした。"
+    },
     "the_bitwarden_browser_extension_autofills_your_vault": {
         "message": "Bitwardenのブラウザ拡張機能は、ウェブページで保管庫のログイン情報を自動入力します。今すぐPhiがChromeウェブストアからインストールできます。"
     },
@@ -6011,6 +6401,9 @@
     "the_destination_window_is_no_longer_available": {
         "message": "開き先のウインドウは利用できなくなりました。目的のスペースでウインドウを開いてから、もう一度お試しください。"
     },
+    "the_end_date_must_be_on_or": {
+        "message": "終了日は開始日以降にしてください。"
+    },
     "the_folder_and_its_contents_will_be": {
         "message": "このフォルダとその内容が削除されます。この操作は取り消せません。"
     },
@@ -6031,6 +6424,9 @@
     },
     "the_official_telegram_bot_has_been_retired": {
         "message": "公式Telegramボットは提供を終了しました。できるだけ早く独自のボットを設定し、切り替えてください。"
+    },
+    "the_original_space_no_longer_exists_choose": {
+        "message": "元のスペースはもう存在しません。同じプロファイルの別のスペースを選択してください。"
     },
     "the_other_device_denied_this_request": {
         "message": "もう一方のデバイスがこのリクエストを拒否しました。"
@@ -6059,6 +6455,9 @@
     "the_selected_time_machine_backup_is_no": {
         "message": "選択したTime Machineバックアップは利用できなくなりました。"
     },
+    "the_source_profile_is_unavailable": {
+        "message": "元のプロファイルを利用できません"
+    },
     "the_sync_service_returned_an_error": {
         "message": "同期サービスがエラーを返しました。"
     },
@@ -6071,6 +6470,9 @@
     "the_time_machine_backup_deletion_was_interrupted": {
         "message": "Time Machineバックアップの削除が中断されました。"
     },
+    "the_website_filter_matches_the_exact_domain": {
+        "message": "Webサイトのフィルタは、ドメインと完全に一致するものだけが対象です。サブドメインは含まれません。"
+    },
     "their_history_extensions_and_site_data_on": {
         "message": "このMac上のこれらのプロファイルの履歴、拡張機能、サイトデータも削除されます。"
     },
@@ -6080,17 +6482,26 @@
     "these_grants_let_agents_use_your_saved": {
         "message": "これらの許可により、エージェントは毎回確認することなく保存済みのログイン情報を使用できます。「常に許可」は、ここで取り消すまで有効です。"
     },
+    "these_results_changed_refresh_to_continue_your": {
+        "message": "この結果は変更されました。続けるには更新してください。フィルタはそのまま保持されます。"
+    },
     "these_spaces_already_exist_in_your_account": {
         "message": "これらのスペースはすでにアカウントに存在します。同期が始まると、アカウントの値がこのMac上の値を置き換えます。スペースは、アカウント内で属しているプロファイルに移動する場合もあります。タブ、ブックマーク、ピンで固定されたタブ、URLルールには影響しません。このMacの値を保持したい場合は、戻って、そのスペースを新規として追加してください。"
     },
     "these_spaces_will_be_added_automatically_when": {
         "message": "これらのスペースは、ペアリングが完了すると自動的に追加されます。"
     },
+    "this_action_can_t_be_undone": {
+        "message": "この操作は取り消せません。"
+    },
     "this_action_cannot_be_undone": {
         "message": "この操作は取り消せません。"
     },
     "this_action_is_unavailable": {
         "message": "この操作は利用できません。"
+    },
+    "this_address_cannot_be_opened_only_http": {
+        "message": "このアドレスは開けません。対応しているのはHTTP、HTTPS、ファイルのURLのみです。"
     },
     "this_agent": {
         "message": "このエージェント"
@@ -6179,6 +6590,9 @@
     "this_process_carries_no_valid_code_signature": {
         "message": "このプロセスには有効なコード署名がありません。そのため、名前は起動時のコマンドに由来するもので、どのプロセスでも同じ名前を名乗ることができます。許可する前に「詳細」を開いて、そのコマンドを確認してください。"
     },
+    "this_profile_is_unavailable_no_other_profile": {
+        "message": "このプロファイルは利用できません。ほかのプロファイルは使用されませんでした。"
+    },
     "this_profile_will_also_be_deleted_from": {
         "message": "このプロファイルは、同期しているほかのデバイスからも削除されます。"
     },
@@ -6194,6 +6608,9 @@
     "this_screenshot_is_too_large_to_edit": {
         "message": "このスクリーンショットは大きすぎるため編集できません。元のPNGは保存できます。"
     },
+    "this_search_couldn_t_be_run_change": {
+        "message": "この検索を実行できませんでした。フィルタを変更して、もう一度お試しください。"
+    },
     "this_session": {
         "message": "このセッションのみ"
     },
@@ -6207,7 +6624,7 @@
         "message": "このショートカットはほかのアプリでも使用できます。"
     },
     "this_shortcut_is_not_supported_globally_with": {
-        "message": "このショートカットは、現在のキーボードレイアウトではグローバルに使用できません。別のショートカットを選択してください。"
+        "message": "Kioskのグローバルショートカットには、別のキーの組み合わせを選択してください。"
     },
     "this_site_isn_t_using_a_secure": {
         "message": "このサイトは安全な接続を使用していないため、ファイルが改ざんされている可能性があります"
@@ -6242,6 +6659,9 @@
     "this_version_of_phi_cannot_open_local": {
         "message": "このバージョンのPhiでは、新しいバージョンで更新されたローカルのブラウザデータを開けません。最新バージョンのPhiをインストールして、もう一度お試しください。"
     },
+    "this_visit_no_longer_exists": {
+        "message": "この訪問はもう存在しません。"
+    },
     "this_will_also_close_this_incognito_space": {
         "message": "この操作を行うと、このシークレットスペースも閉じられます。よろしいですか？"
     },
@@ -6269,10 +6689,25 @@
     "time_machine_restore_failed": {
         "message": "Time Machineからの復元に失敗しました"
     },
+    "time_range": {
+        "message": "期間:"
+    },
     "timeout_action": {
         "message": "タイムアウト時の動作"
     },
     "today": {
+        "message": "今日"
+    },
+    "today_1be9a4": {
+        "message": "今日"
+    },
+    "today_4d4dac": {
+        "message": "今日"
+    },
+    "today_b66a66": {
+        "message": "今日"
+    },
+    "today_c3c6ec": {
         "message": "今日"
     },
     "toggle_balanced_layout": {
@@ -6329,6 +6764,9 @@
     "toolbar_buttons": {
         "message": "ツールバーのボタン"
     },
+    "top": {
+        "message": "上部"
+    },
     "top_buttons": {
         "message": "上部のボタン"
     },
@@ -6338,10 +6776,16 @@
     "try_again_45f6d9": {
         "message": "もう一度試す"
     },
+    "try_again_8149c2": {
+        "message": "再試行"
+    },
     "try_again_b15319": {
         "message": "再試行"
     },
     "try_again_ba7845": {
+        "message": "再試行"
+    },
+    "try_again_fe49b5": {
         "message": "再試行"
     },
     "try_another_way": {
@@ -6614,11 +7058,20 @@
     "view_and_manage_your_browser_memory": {
         "message": "ブラウザのメモリを表示・管理"
     },
+    "view_archive": {
+        "message": "アーカイブを表示"
+    },
+    "view_archive_0f27c4": {
+        "message": "アーカイブを表示"
+    },
     "view_browser_tasks_and_their_resource_usage": {
         "message": "ブラウザのタスクとそのリソース使用状況を表示します。"
     },
     "view_details": {
         "message": "詳細を表示"
+    },
+    "view_options": {
+        "message": "表示オプション"
     },
     "view_page_source": {
         "message": "ページのソースを表示"
@@ -6631,6 +7084,21 @@
     },
     "view_your_downloads": {
         "message": "ダウンロードを表示します。"
+    },
+    "visit_date": {
+        "message": "訪問日"
+    },
+    "visit_dates": {
+        "message": "訪問日"
+    },
+    "visits": {
+        "message": "%lld回の訪問"
+    },
+    "visits_54f636": {
+        "message": "訪問"
+    },
+    "visits_around_this": {
+        "message": "この訪問の前後"
     },
     "volume_click_to_toggle_mute": {
         "message": "音量（⌥-クリックでミュートを切り替え）"
@@ -6731,7 +7199,16 @@
     "yesterday": {
         "message": "昨日"
     },
+    "yesterday_367c4f": {
+        "message": "昨日"
+    },
     "yesterday_6e2f9e": {
+        "message": "昨日"
+    },
+    "yesterday_9bff80": {
+        "message": "昨日"
+    },
+    "yesterday_af9088": {
         "message": "昨日"
     },
     "you": {
@@ -6808,6 +7285,9 @@
     },
     "your_organization_blocked_this_file_because_the": {
         "message": "スキャンに失敗したため、組織によってこのファイルがブロックされました"
+    },
+    "your_organization_doesn_t_allow_deleting_history": {
+        "message": "組織によって履歴の削除が許可されていません。"
     },
     "your_organization_recommends_deleting_this_file_because": {
         "message": "機密性の高いコンテンツが含まれているため、組織はこのファイルの削除を推奨しています"
