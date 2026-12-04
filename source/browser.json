@@ -291,6 +291,10 @@
         "message": "Advanced",
         "description": "Location: Browser. Settings - Tab title for advanced settings"
     },
+    "after_phi_restarts_your_manifest_v2_extensions": {
+        "message": "After Phi restarts, your Manifest V2 extensions are turned off. They stay installed and come back if you allow Manifest V2 again. Restart now?",
+        "description": "Location: Browser. Advanced settings - Restart prompt body after the user stops allowing Manifest V2 extensions: they are turned off after Phi restarts but not removed"
+    },
     "agent": {
         "message": "Agent",
         "description": "Location: Browser. CDP consent - agent row label"
@@ -486,6 +490,10 @@
     "allow_all_agents": {
         "message": "Allow all agents",
         "description": "Location: Browser. Developer settings - Toggle title for the blanket grant that lets every agent connect"
+    },
+    "allow_manifest_v2_extensions": {
+        "message": "Allow Manifest V2 extensions",
+        "description": "Location: Browser. Advanced settings - Toggle title for allowing extensions built on Manifest V2; a change takes effect after Phi restarts"
     },
     "allow_once": {
         "message": "Allow Once",
@@ -1279,6 +1287,10 @@
         "message": "Cancel",
         "description": "Location: Browser. Guest migration - Button that returns to the recovery login while Guest data stays locked"
     },
+    "cancel_d46c03": {
+        "message": "Cancel",
+        "description": "Location: Browser. Advanced settings - Restart prompt button that undoes the change to the Manifest V2 extensions setting"
+    },
     "cancel_db48e3": {
         "message": "Cancel",
         "description": "Location: Browser. Time Machine restore - Cancel confirmation button"
@@ -1610,6 +1622,10 @@
     "chromium_engine_version": {
         "message": "Chromium Engine Version %@",
         "description": "Location: Browser. About window - Chromium engine version label"
+    },
+    "chromium_no_longer_supports_manifest_v2_and": {
+        "message": "Chromium no longer supports Manifest V2, and a future Phi update may remove it.\n\nThese extensions can read and change traffic on the sites they access and run code from the web, so a harmful one can do more damage.\n\nManifest V2 extensions are allowed after Phi restarts. Restart now?",
+        "description": "Location: Browser. Advanced settings - Restart prompt body after the user allows Manifest V2 extensions: the risks, and that the change applies after Phi restarts"
     },
     "clear": {
         "message": "Clear",
@@ -3935,6 +3951,10 @@
         "message": "For 30 min",
         "description": "Location: Browser. CDP consent - deny scope segment: refuse without asking again for thirty minutes"
     },
+    "for_extensions_built_on_manifest_v2_which": {
+        "message": "For extensions built on Manifest V2, which Chromium no longer supports. Applies after Phi restarts.",
+        "description": "Location: Browser. Advanced settings - Description under the Manifest V2 extensions toggle: which extensions it covers and that a change takes effect after Phi restarts"
+    },
     "for_web_development_while_an_agent_operates": {
         "message": "For web development. While an agent operates a page, Phi stops recoloring it, makes the operating mask transparent, and minimises the Take control bar. The page still ignores your input until you take control. Applies immediately.",
         "description": "Location: Browser. Developer settings - Explanation for the toggle that shows agent-operated pages without the agent styling"
@@ -5671,6 +5691,10 @@
         "message": "Not Now",
         "description": "Location: Browser. Guest migration - Button that keeps using Guest Mode after a failed migration"
     },
+    "not_now_3bb64f": {
+        "message": "Not Now",
+        "description": "Location: Browser. Advanced settings - Restart prompt button that keeps the change to the Manifest V2 extensions setting and postpones restarting"
+    },
     "not_now_65c5ec": {
         "message": "Not Now",
         "description": "Location: Browser. General settings - Button that postpones restarting after changing the display language"
@@ -7067,9 +7091,21 @@
         "message": "Restart Phi",
         "description": "Location: Browser. General settings - Button to restart Phi and apply the selected display language"
     },
+    "restart_phi_47ff": {
+        "message": "Restart Phi",
+        "description": "Location: Browser. Advanced settings - Button that restarts Phi so a change to the Manifest V2 extensions setting takes effect; shown under the toggle and in the restart prompt"
+    },
+    "restart_phi_4e2961": {
+        "message": "Restart Phi?",
+        "description": "Location: Browser. Advanced settings - Title of the prompt shown after changing the Manifest V2 extensions setting, which takes effect only after Phi restarts"
+    },
     "restart_phi_bcc89c": {
         "message": "Restart Phi?",
         "description": "Location: Browser. General settings - Confirmation title shown after selecting a display language that differs from the currently applied language"
+    },
+    "restart_phi_to_apply_this_change": {
+        "message": "Restart Phi to apply this change.",
+        "description": "Location: Browser. Advanced settings - Shown under the Manifest V2 extensions toggle while a change to it waits for Phi to restart"
     },
     "restart_phi_to_apply_this_language": {
         "message": "Restart Phi to apply this language.",

@@ -218,6 +218,9 @@
     "advanced": {
         "message": "Avanzado"
     },
+    "after_phi_restarts_your_manifest_v2_extensions": {
+        "message": "Después de reiniciar Phi, tus extensiones de Manifest V2 se desactivarán. Seguirán instaladas y volverán a activarse si permites Manifest V2 de nuevo. ¿Reiniciar ahora?"
+    },
     "agent": {
         "message": "Agente"
     },
@@ -364,6 +367,9 @@
     },
     "allow_all_agents": {
         "message": "Permitir todos los agentes"
+    },
+    "allow_manifest_v2_extensions": {
+        "message": "Permitir extensiones de Manifest V2"
     },
     "allow_once": {
         "message": "Permitir una vez"
@@ -959,6 +965,9 @@
     "cancel_cfa2f5": {
         "message": "Cancelar"
     },
+    "cancel_d46c03": {
+        "message": "Cancelar"
+    },
     "cancel_db48e3": {
         "message": "Cancelar"
     },
@@ -1207,6 +1216,9 @@
     },
     "chromium_engine_version": {
         "message": "Versión del motor Chromium %@"
+    },
+    "chromium_no_longer_supports_manifest_v2_and": {
+        "message": "Chromium ya no admite Manifest V2, y es posible que una actualización futura de Phi lo elimine.\n\nEstas extensiones pueden leer y modificar el tráfico de los sitios a los que tienen acceso y ejecutar código procedente de la web, por lo que una extensión maliciosa puede causar más daños.\n\nLas extensiones de Manifest V2 se permitirán después de reiniciar Phi. ¿Reiniciar ahora?"
     },
     "clear": {
         "message": "Borrar"
@@ -2951,6 +2963,9 @@
     "for_30_min": {
         "message": "Durante 30 min"
     },
+    "for_extensions_built_on_manifest_v2_which": {
+        "message": "Para las extensiones creadas con Manifest V2, que Chromium ya no admite. Se aplica después de reiniciar Phi."
+    },
     "for_web_development_while_an_agent_operates": {
         "message": "Para desarrollo web. Mientras un agente opera una página, Phi deja de recolorearla, hace transparente la máscara de operación y minimiza la barra “Tomar el control”. La página sigue ignorando tus acciones hasta que tomes el control. Se aplica de inmediato."
     },
@@ -4253,6 +4268,9 @@
     "not_now": {
         "message": "Ahora no"
     },
+    "not_now_3bb64f": {
+        "message": "Ahora no"
+    },
     "not_now_65c5ec": {
         "message": "Ahora no"
     },
@@ -5300,8 +5318,17 @@
     "restart_phi": {
         "message": "Reiniciar Phi"
     },
+    "restart_phi_47ff": {
+        "message": "Reiniciar Phi"
+    },
+    "restart_phi_4e2961": {
+        "message": "¿Reiniciar Phi?"
+    },
     "restart_phi_bcc89c": {
         "message": "¿Reiniciar Phi?"
+    },
+    "restart_phi_to_apply_this_change": {
+        "message": "Reinicia Phi para aplicar este cambio."
     },
     "restart_phi_to_apply_this_language": {
         "message": "Reinicia Phi para aplicar este idioma."

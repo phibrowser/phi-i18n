@@ -218,6 +218,9 @@
     "advanced": {
         "message": "고급"
     },
+    "after_phi_restarts_your_manifest_v2_extensions": {
+        "message": "Phi를 다시 시작하면 Manifest V2 확장 프로그램이 사용 중지돼요. 설치된 상태로 유지되며, Manifest V2를 다시 허용하면 다시 사용할 수 있어요. 지금 다시 시작할까요?"
+    },
     "agent": {
         "message": "에이전트"
     },
@@ -364,6 +367,9 @@
     },
     "allow_all_agents": {
         "message": "모든 에이전트 허용"
+    },
+    "allow_manifest_v2_extensions": {
+        "message": "Manifest V2 확장 프로그램 허용"
     },
     "allow_once": {
         "message": "한 번만 허용"
@@ -959,6 +965,9 @@
     "cancel_cfa2f5": {
         "message": "취소"
     },
+    "cancel_d46c03": {
+        "message": "취소"
+    },
     "cancel_db48e3": {
         "message": "취소"
     },
@@ -1207,6 +1216,9 @@
     },
     "chromium_engine_version": {
         "message": "Chromium 엔진 버전 %@"
+    },
+    "chromium_no_longer_supports_manifest_v2_and": {
+        "message": "Chromium은 더 이상 Manifest V2를 지원하지 않으며, 향후 Phi 업데이트에서 제거될 수 있어요.\n\n이러한 확장 프로그램은 접근하는 사이트의 트래픽을 읽고 변경할 수 있고 웹에서 가져온 코드를 실행할 수 있어서, 악성 확장 프로그램이라면 더 큰 피해를 줄 수 있어요.\n\nManifest V2 확장 프로그램은 Phi를 다시 시작한 뒤에 허용돼요. 지금 다시 시작할까요?"
     },
     "clear": {
         "message": "지우기"
@@ -2951,6 +2963,9 @@
     "for_30_min": {
         "message": "30분 동안"
     },
+    "for_extensions_built_on_manifest_v2_which": {
+        "message": "Chromium이 더 이상 지원하지 않는 Manifest V2 기반 확장 프로그램을 위한 설정이에요. Phi를 다시 시작한 뒤에 적용돼요."
+    },
     "for_web_development_while_an_agent_operates": {
         "message": "웹 개발용 기능이에요. 에이전트가 페이지를 조작하는 동안 Phi가 페이지 색을 바꾸지 않고, 조작 마스크를 투명하게 하고, “제어권 가져오기” 막대를 최소화해요. 제어권을 가져오기 전까지는 페이지가 입력을 계속 무시해요. 즉시 적용돼요."
     },
@@ -4253,6 +4268,9 @@
     "not_now": {
         "message": "나중에"
     },
+    "not_now_3bb64f": {
+        "message": "나중에"
+    },
     "not_now_65c5ec": {
         "message": "나중에"
     },
@@ -5300,8 +5318,17 @@
     "restart_phi": {
         "message": "Phi 다시 시작"
     },
+    "restart_phi_47ff": {
+        "message": "Phi 다시 시작"
+    },
+    "restart_phi_4e2961": {
+        "message": "Phi를 다시 시작할까요?"
+    },
     "restart_phi_bcc89c": {
         "message": "Phi를 다시 시작할까요?"
+    },
+    "restart_phi_to_apply_this_change": {
+        "message": "이 변경 사항을 적용하려면 Phi를 다시 시작해 주세요."
     },
     "restart_phi_to_apply_this_language": {
         "message": "이 언어를 적용하려면 Phi를 다시 시작해 주세요."

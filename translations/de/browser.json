@@ -218,6 +218,9 @@
     "advanced": {
         "message": "Erweitert"
     },
+    "after_phi_restarts_your_manifest_v2_extensions": {
+        "message": "Nach dem Neustart von Phi sind deine Erweiterungen mit Manifest V2 deaktiviert. Sie bleiben installiert und sind wieder verfügbar, wenn du Manifest V2 erneut erlaubst. Jetzt neu starten?"
+    },
     "agent": {
         "message": "Agent"
     },
@@ -364,6 +367,9 @@
     },
     "allow_all_agents": {
         "message": "Alle Agenten zulassen"
+    },
+    "allow_manifest_v2_extensions": {
+        "message": "Erweiterungen mit Manifest V2 erlauben"
     },
     "allow_once": {
         "message": "Einmal erlauben"
@@ -959,6 +965,9 @@
     "cancel_cfa2f5": {
         "message": "Abbrechen"
     },
+    "cancel_d46c03": {
+        "message": "Abbrechen"
+    },
     "cancel_db48e3": {
         "message": "Abbrechen"
     },
@@ -1207,6 +1216,9 @@
     },
     "chromium_engine_version": {
         "message": "Chromium-Engine-Version %@"
+    },
+    "chromium_no_longer_supports_manifest_v2_and": {
+        "message": "Chromium unterstützt Manifest V2 nicht mehr, und ein künftiges Update von Phi könnte es entfernen.\n\nDiese Erweiterungen können den Datenverkehr auf den Websites, auf die sie zugreifen, lesen und ändern und Code aus dem Web ausführen. Eine schädliche Erweiterung kann daher mehr Schaden anrichten.\n\nErweiterungen mit Manifest V2 sind nach einem Neustart von Phi erlaubt. Jetzt neu starten?"
     },
     "clear": {
         "message": "Leeren"
@@ -2951,6 +2963,9 @@
     "for_30_min": {
         "message": "Für 30 Min."
     },
+    "for_extensions_built_on_manifest_v2_which": {
+        "message": "Für Erweiterungen, die auf Manifest V2 basieren, das Chromium nicht mehr unterstützt. Wird nach einem Neustart von Phi wirksam."
+    },
     "for_web_development_while_an_agent_operates": {
         "message": "Für die Webentwicklung. Während ein Agent eine Seite bedient, färbt Phi sie nicht mehr um, macht die Bedienmaske transparent und minimiert die Leiste „Steuerung übernehmen“. Die Seite ignoriert deine Eingaben weiterhin, bis du die Steuerung übernimmst. Gilt sofort."
     },
@@ -4253,6 +4268,9 @@
     "not_now": {
         "message": "Jetzt nicht"
     },
+    "not_now_3bb64f": {
+        "message": "Jetzt nicht"
+    },
     "not_now_65c5ec": {
         "message": "Jetzt nicht"
     },
@@ -5300,8 +5318,17 @@
     "restart_phi": {
         "message": "Phi neu starten"
     },
+    "restart_phi_47ff": {
+        "message": "Phi neu starten"
+    },
+    "restart_phi_4e2961": {
+        "message": "Phi neu starten?"
+    },
     "restart_phi_bcc89c": {
         "message": "Phi neu starten?"
+    },
+    "restart_phi_to_apply_this_change": {
+        "message": "Starte Phi neu, um diese Änderung anzuwenden."
     },
     "restart_phi_to_apply_this_language": {
         "message": "Starte Phi neu, um diese Sprache anzuwenden."

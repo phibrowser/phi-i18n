@@ -218,6 +218,9 @@
     "advanced": {
         "message": "高级"
     },
+    "after_phi_restarts_your_manifest_v2_extensions": {
+        "message": "Phi 重启后，你的 Manifest V2 扩展程序将被停用。它们仍会保持安装状态，在你再次允许 Manifest V2 后即可恢复使用。要立即重启吗？"
+    },
     "agent": {
         "message": "智能体"
     },
@@ -364,6 +367,9 @@
     },
     "allow_all_agents": {
         "message": "允许所有智能体"
+    },
+    "allow_manifest_v2_extensions": {
+        "message": "允许 Manifest V2 扩展程序"
     },
     "allow_once": {
         "message": "允许一次"
@@ -959,6 +965,9 @@
     "cancel_cfa2f5": {
         "message": "取消"
     },
+    "cancel_d46c03": {
+        "message": "取消"
+    },
     "cancel_db48e3": {
         "message": "取消"
     },
@@ -1207,6 +1216,9 @@
     },
     "chromium_engine_version": {
         "message": "Chromium 引擎版本 %@"
+    },
+    "chromium_no_longer_supports_manifest_v2_and": {
+        "message": "Chromium 已不再支持 Manifest V2，今后的 Phi 更新可能会将其移除。\n\n这些扩展程序可以读取和更改其可访问网站上的流量，还可以运行来自网络的代码，因此恶意扩展程序可能造成更大的损害。\n\nManifest V2 扩展程序将在 Phi 重启后允许使用。要立即重启吗？"
     },
     "clear": {
         "message": "清除"
@@ -2951,6 +2963,9 @@
     "for_30_min": {
         "message": "30 分钟内"
     },
+    "for_extensions_built_on_manifest_v2_which": {
+        "message": "适用于基于 Manifest V2 构建的扩展程序，Chromium 已不再支持该版本。重启 Phi 后生效。"
+    },
     "for_web_development_while_an_agent_operates": {
         "message": "供网页开发使用。当智能体操作页面时，Phi 不再为页面重新着色，会将操作遮罩变为透明，并将「接管」栏最小化。在你接管之前，页面仍会忽略你的输入。立即生效。"
     },
@@ -4253,6 +4268,9 @@
     "not_now": {
         "message": "以后"
     },
+    "not_now_3bb64f": {
+        "message": "以后"
+    },
     "not_now_65c5ec": {
         "message": "以后"
     },
@@ -5300,8 +5318,17 @@
     "restart_phi": {
         "message": "重启 Phi"
     },
+    "restart_phi_47ff": {
+        "message": "重启 Phi"
+    },
+    "restart_phi_4e2961": {
+        "message": "要重启 Phi 吗？"
+    },
     "restart_phi_bcc89c": {
         "message": "要重启 Phi 吗？"
+    },
+    "restart_phi_to_apply_this_change": {
+        "message": "重启 Phi 后此更改才会生效。"
     },
     "restart_phi_to_apply_this_language": {
         "message": "重启 Phi 后此语言才会生效。"

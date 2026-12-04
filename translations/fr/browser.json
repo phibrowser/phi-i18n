@@ -218,6 +218,9 @@
     "advanced": {
         "message": "Avancés"
     },
+    "after_phi_restarts_your_manifest_v2_extensions": {
+        "message": "Après le redémarrage de Phi, vos extensions Manifest V2 seront désactivées. Elles restent installées et seront réactivées si vous autorisez de nouveau Manifest V2. Redémarrer maintenant ?"
+    },
     "agent": {
         "message": "Agent"
     },
@@ -364,6 +367,9 @@
     },
     "allow_all_agents": {
         "message": "Autoriser tous les agents"
+    },
+    "allow_manifest_v2_extensions": {
+        "message": "Autoriser les extensions Manifest V2"
     },
     "allow_once": {
         "message": "Autoriser une fois"
@@ -959,6 +965,9 @@
     "cancel_cfa2f5": {
         "message": "Annuler"
     },
+    "cancel_d46c03": {
+        "message": "Annuler"
+    },
     "cancel_db48e3": {
         "message": "Annuler"
     },
@@ -1207,6 +1216,9 @@
     },
     "chromium_engine_version": {
         "message": "Version %@ du moteur Chromium"
+    },
+    "chromium_no_longer_supports_manifest_v2_and": {
+        "message": "Chromium ne prend plus en charge Manifest V2, et une future mise à jour de Phi pourrait le supprimer.\n\nCes extensions peuvent lire et modifier le trafic des sites auxquels elles ont accès et exécuter du code provenant du Web : une extension malveillante peut donc causer davantage de dégâts.\n\nLes extensions Manifest V2 seront autorisées après le redémarrage de Phi. Redémarrer maintenant ?"
     },
     "clear": {
         "message": "Effacer"
@@ -2951,6 +2963,9 @@
     "for_30_min": {
         "message": "Pendant 30 min"
     },
+    "for_extensions_built_on_manifest_v2_which": {
+        "message": "Pour les extensions conçues pour Manifest V2, que Chromium ne prend plus en charge. S'applique après le redémarrage de Phi."
+    },
     "for_web_development_while_an_agent_operates": {
         "message": "Pour le développement web. Pendant qu'un agent pilote une page, Phi cesse de la recolorer, rend le masque de pilotage transparent et réduit la barre « Prendre le contrôle ». La page continue d'ignorer vos saisies jusqu'à ce que vous preniez le contrôle. S'applique immédiatement."
     },
@@ -4253,6 +4268,9 @@
     "not_now": {
         "message": "Pas maintenant"
     },
+    "not_now_3bb64f": {
+        "message": "Pas maintenant"
+    },
     "not_now_65c5ec": {
         "message": "Pas maintenant"
     },
@@ -5300,8 +5318,17 @@
     "restart_phi": {
         "message": "Redémarrer Phi"
     },
+    "restart_phi_47ff": {
+        "message": "Redémarrer Phi"
+    },
+    "restart_phi_4e2961": {
+        "message": "Redémarrer Phi ?"
+    },
     "restart_phi_bcc89c": {
         "message": "Redémarrer Phi ?"
+    },
+    "restart_phi_to_apply_this_change": {
+        "message": "Redémarrez Phi pour appliquer cette modification."
     },
     "restart_phi_to_apply_this_language": {
         "message": "Redémarrez Phi pour appliquer cette langue."

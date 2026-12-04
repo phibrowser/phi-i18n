@@ -218,6 +218,9 @@
     "advanced": {
         "message": "進階"
     },
+    "after_phi_restarts_your_manifest_v2_extensions": {
+        "message": "Phi 重新啟動後，你的 Manifest V2 擴充功能會停用。這些擴充功能仍會保持安裝，只要再次允許 Manifest V2 就會恢復。要立即重新啟動嗎？"
+    },
     "agent": {
         "message": "AI 代理"
     },
@@ -364,6 +367,9 @@
     },
     "allow_all_agents": {
         "message": "允許所有 AI 代理"
+    },
+    "allow_manifest_v2_extensions": {
+        "message": "允許 Manifest V2 擴充功能"
     },
     "allow_once": {
         "message": "允許一次"
@@ -959,6 +965,9 @@
     "cancel_cfa2f5": {
         "message": "取消"
     },
+    "cancel_d46c03": {
+        "message": "取消"
+    },
     "cancel_db48e3": {
         "message": "取消"
     },
@@ -1207,6 +1216,9 @@
     },
     "chromium_engine_version": {
         "message": "Chromium 引擎版本 %@"
+    },
+    "chromium_no_longer_supports_manifest_v2_and": {
+        "message": "Chromium 已不再支援 Manifest V2，日後的 Phi 更新可能會將其移除。\n\n這類擴充功能可以讀取及變更其可存取網站上的網路流量，還能執行來自網路的程式碼，因此惡意的擴充功能能造成更大的損害。\n\nManifest V2 擴充功能會在 Phi 重新啟動後允許使用。要立即重新啟動嗎？"
     },
     "clear": {
         "message": "清除"
@@ -2951,6 +2963,9 @@
     "for_30_min": {
         "message": "30 分鐘內"
     },
+    "for_extensions_built_on_manifest_v2_which": {
+        "message": "適用於以 Manifest V2 建構的擴充功能，Chromium 已不再支援 Manifest V2。Phi 重新啟動後生效。"
+    },
     "for_web_development_while_an_agent_operates": {
         "message": "供網頁開發使用。AI 代理操作頁面時，Phi 會停止為頁面重新上色，讓操作遮罩變為透明，並將「接手控制」列縮到最小。在你接手控制之前，頁面仍然不會回應你的輸入。設定會立即生效。"
     },
@@ -4253,6 +4268,9 @@
     "not_now": {
         "message": "稍後再說"
     },
+    "not_now_3bb64f": {
+        "message": "稍後再說"
+    },
     "not_now_65c5ec": {
         "message": "稍後再說"
     },
@@ -5300,8 +5318,17 @@
     "restart_phi": {
         "message": "重新啟動 Phi"
     },
+    "restart_phi_47ff": {
+        "message": "重新啟動 Phi"
+    },
+    "restart_phi_4e2961": {
+        "message": "要重新啟動 Phi 嗎？"
+    },
     "restart_phi_bcc89c": {
         "message": "要重新啟動 Phi 嗎？"
+    },
+    "restart_phi_to_apply_this_change": {
+        "message": "重新啟動 Phi 以套用此變更。"
     },
     "restart_phi_to_apply_this_language": {
         "message": "重新啟動 Phi 以套用此語言。"
