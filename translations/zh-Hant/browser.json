@@ -219,7 +219,7 @@
         "message": "進階"
     },
     "after_phi_restarts_your_manifest_v2_extensions": {
-        "message": "Phi 重新啟動後，你的 Manifest V2 擴充功能會停用。這些擴充功能仍會保持安裝，只要再次允許 Manifest V2 就會恢復。要立即重新啟動嗎？"
+        "message": "你的 Manifest V2 擴充功能會在 Phi 重新啟動後停用。這些擴充功能仍會保持安裝，只要再次允許 Manifest V2 擴充功能，就會恢復成你先前留下的狀態。"
     },
     "agent": {
         "message": "AI 代理"
@@ -370,6 +370,9 @@
     },
     "allow_manifest_v2_extensions": {
         "message": "允許 Manifest V2 擴充功能"
+    },
+    "allow_manifest_v2_extensions_873f": {
+        "message": "要允許 Manifest V2 擴充功能嗎？"
     },
     "allow_once": {
         "message": "允許一次"
@@ -1163,6 +1166,9 @@
     "choose_a_space_for_the_current_peek": {
         "message": "為目前的 Peek 或 Kiosk 頁面選擇空間。"
     },
+    "choose_a_space_to_sign_in": {
+        "message": "選擇用來登入的空間"
+    },
     "choose_and_download_rule_sets": {
         "message": "選擇並下載規則集"
     },
@@ -1218,7 +1224,7 @@
         "message": "Chromium 引擎版本 %@"
     },
     "chromium_no_longer_supports_manifest_v2_and": {
-        "message": "Chromium 已不再支援 Manifest V2，日後的 Phi 更新可能會將其移除。\n\n這類擴充功能可以讀取及變更其可存取網站上的網路流量，還能執行來自網路的程式碼，因此惡意的擴充功能能造成更大的損害。\n\nManifest V2 擴充功能會在 Phi 重新啟動後允許使用。要立即重新啟動嗎？"
+        "message": "Chromium 已不再支援 Manifest V2，日後的 Phi 更新可能會將其移除。\n\nManifest V2 擴充功能可以封鎖、重新導向或變更你傳送到其可存取網站的請求，還能執行從網路擷取的程式碼。若是惡意的擴充功能，能造成的損害會超過較新的擴充功能。\n\n此變更會在 Phi 重新啟動後生效。"
     },
     "clear": {
         "message": "清除"
@@ -1813,6 +1819,9 @@
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "無法開始同步。請稍後再試。"
+    },
+    "couldn_t_switch_profile": {
+        "message": "無法切換設定檔"
     },
     "create": {
         "message": "建立"
@@ -2964,7 +2973,7 @@
         "message": "30 分鐘內"
     },
     "for_extensions_built_on_manifest_v2_which": {
-        "message": "適用於以 Manifest V2 建構的擴充功能，Chromium 已不再支援 Manifest V2。Phi 重新啟動後生效。"
+        "message": "開啟後可支援以 Manifest V2 建構的擴充功能，Chromium 已不再支援 Manifest V2。Phi 重新啟動後生效。"
     },
     "for_web_development_while_an_agent_operates": {
         "message": "供網頁開發使用。AI 代理操作頁面時，Phi 會停止為頁面重新上色，讓操作遮罩變為透明，並將「接手控制」列縮到最小。在你接手控制之前，頁面仍然不會回應你的輸入。設定會立即生效。"
@@ -3331,6 +3340,9 @@
     },
     "incognito_784f75": {
         "message": "無痕"
+    },
+    "incognito_d486c7": {
+        "message": "%@（無痕模式）"
     },
     "incognito_f5b3ca": {
         "message": "無痕"
@@ -4266,9 +4278,6 @@
         "message": "尚未下載"
     },
     "not_now": {
-        "message": "稍後再說"
-    },
-    "not_now_3bb64f": {
         "message": "稍後再說"
     },
     "not_now_65c5ec": {
@@ -5315,14 +5324,14 @@
     "reset_the_current_page_to_its_default": {
         "message": "將目前頁面重設為預設縮放比例。"
     },
+    "restart_later": {
+        "message": "稍後重新啟動"
+    },
     "restart_phi": {
         "message": "重新啟動 Phi"
     },
     "restart_phi_47ff": {
         "message": "重新啟動 Phi"
-    },
-    "restart_phi_4e2961": {
-        "message": "要重新啟動 Phi 嗎？"
     },
     "restart_phi_bcc89c": {
         "message": "要重新啟動 Phi 嗎？"
@@ -6859,6 +6868,9 @@
     },
     "turn_off_connectors": {
         "message": "要關閉連接器嗎？"
+    },
+    "turn_off_manifest_v2_extensions": {
+        "message": "要停用 Manifest V2 擴充功能嗎？"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "因為「不再詢問」或「30 分鐘內」的拒絕，未經詢問就被擋下。解除封鎖其中一個後，它下次連線時會再次詢問你。"

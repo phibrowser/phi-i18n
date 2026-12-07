@@ -219,7 +219,7 @@
         "message": "Geavanceerd"
     },
     "after_phi_restarts_your_manifest_v2_extensions": {
-        "message": "Nadat Phi opnieuw is gestart, worden je Manifest V2-extensies uitgezet. Ze blijven geïnstalleerd en komen terug als je Manifest V2 weer toestaat. Nu herstarten?"
+        "message": "Je Manifest V2-extensies worden uitgezet wanneer Phi opnieuw wordt gestart. Ze blijven geïnstalleerd en komen terug zoals je ze hebt achtergelaten als je Manifest V2-extensies weer toestaat."
     },
     "agent": {
         "message": "Agent"
@@ -370,6 +370,9 @@
     },
     "allow_manifest_v2_extensions": {
         "message": "Sta Manifest V2-extensies toe"
+    },
+    "allow_manifest_v2_extensions_873f": {
+        "message": "Manifest V2-extensies toestaan?"
     },
     "allow_once": {
         "message": "Sta eenmalig toe"
@@ -1163,6 +1166,9 @@
     "choose_a_space_for_the_current_peek": {
         "message": "Kies een Space voor de huidige Peek- of Kiosk-pagina."
     },
+    "choose_a_space_to_sign_in": {
+        "message": "Kies een Space om in te loggen"
+    },
     "choose_and_download_rule_sets": {
         "message": "Kies en download regelsets"
     },
@@ -1218,7 +1224,7 @@
         "message": "Chromium-engineversie %@"
     },
     "chromium_no_longer_supports_manifest_v2_and": {
-        "message": "Chromium ondersteunt Manifest V2 niet meer en een toekomstige update van Phi kan het verwijderen.\n\nDeze extensies kunnen het verkeer op de sites waartoe ze toegang hebben lezen en wijzigen en code van het web uitvoeren, waardoor een schadelijke extensie meer schade kan aanrichten.\n\nManifest V2-extensies zijn toegestaan nadat Phi opnieuw is gestart. Nu herstarten?"
+        "message": "Chromium ondersteunt Manifest V2 niet meer en een toekomstige update van Phi kan het verwijderen.\n\nManifest V2-extensies kunnen jouw verzoeken aan de sites waartoe ze toegang hebben blokkeren, omleiden of wijzigen, en kunnen code uitvoeren die van het web is opgehaald. Een schadelijke extensie kan meer schade aanrichten dan een nieuwere extensie zou kunnen.\n\nDe wijziging wordt van kracht wanneer Phi opnieuw wordt gestart."
     },
     "clear": {
         "message": "Wis"
@@ -1813,6 +1819,9 @@
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "Kan synchronisatie niet starten. Probeer het later opnieuw."
+    },
+    "couldn_t_switch_profile": {
+        "message": "Kan niet van profiel wisselen"
     },
     "create": {
         "message": "Maak aan"
@@ -2964,7 +2973,7 @@
         "message": "Voor 30 min"
     },
     "for_extensions_built_on_manifest_v2_which": {
-        "message": "Voor extensies die zijn gebouwd op Manifest V2, dat niet meer door Chromium wordt ondersteund. Wordt toegepast nadat Phi opnieuw is gestart."
+        "message": "Zet ondersteuning aan voor extensies die zijn gebouwd op Manifest V2, dat niet meer door Chromium wordt ondersteund. Wordt van kracht wanneer Phi opnieuw wordt gestart."
     },
     "for_web_development_while_an_agent_operates": {
         "message": "Voor webontwikkeling. Terwijl een agent een pagina bedient, stopt Phi met het herkleuren van de pagina, wordt het bedieningsmasker transparant en wordt de balk 'Neem de controle over' geminimaliseerd. De pagina negeert je invoer nog steeds totdat je de controle overneemt. Wordt direct toegepast."
@@ -3331,6 +3340,9 @@
     },
     "incognito_784f75": {
         "message": "Incognito"
+    },
+    "incognito_d486c7": {
+        "message": "%@ (Incognito)"
     },
     "incognito_f5b3ca": {
         "message": "Incognito"
@@ -4266,9 +4278,6 @@
         "message": "Nog niet gedownload"
     },
     "not_now": {
-        "message": "Niet nu"
-    },
-    "not_now_3bb64f": {
         "message": "Niet nu"
     },
     "not_now_65c5ec": {
@@ -5315,14 +5324,14 @@
     "reset_the_current_page_to_its_default": {
         "message": "Zet het zoomniveau van de huidige pagina terug naar de standaardwaarde."
     },
+    "restart_later": {
+        "message": "Herstart later"
+    },
     "restart_phi": {
         "message": "Herstart Phi"
     },
     "restart_phi_47ff": {
         "message": "Herstart Phi"
-    },
-    "restart_phi_4e2961": {
-        "message": "Phi herstarten?"
     },
     "restart_phi_bcc89c": {
         "message": "Phi herstarten?"
@@ -6859,6 +6868,9 @@
     },
     "turn_off_connectors": {
         "message": "Connectors uitschakelen?"
+    },
+    "turn_off_manifest_v2_extensions": {
+        "message": "Manifest V2-extensies uitzetten?"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "Afgewezen zonder het je te vragen, op basis van een weigering met “Nooit meer vragen” of “Voor 30 min”. Als je er een deblokkeert, wordt er bij de volgende verbinding opnieuw om goedkeuring gevraagd."

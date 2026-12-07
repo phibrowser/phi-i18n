@@ -292,7 +292,7 @@
         "description": "Location: Browser. Settings - Tab title for advanced settings"
     },
     "after_phi_restarts_your_manifest_v2_extensions": {
-        "message": "After Phi restarts, your Manifest V2 extensions are turned off. They stay installed and come back if you allow Manifest V2 again. Restart now?",
+        "message": "Your Manifest V2 extensions will be turned off when Phi restarts. They stay installed, and come back as you left them if you allow Manifest V2 extensions again.",
         "description": "Location: Browser. Advanced settings - Restart prompt body after the user stops allowing Manifest V2 extensions: they are turned off after Phi restarts but not removed"
     },
     "agent": {
@@ -494,6 +494,10 @@
     "allow_manifest_v2_extensions": {
         "message": "Allow Manifest V2 extensions",
         "description": "Location: Browser. Advanced settings - Toggle title for allowing extensions built on Manifest V2; a change takes effect after Phi restarts"
+    },
+    "allow_manifest_v2_extensions_873f": {
+        "message": "Allow Manifest V2 extensions?",
+        "description": "Location: Browser. Advanced settings - Title of the prompt shown after the user allows Manifest V2 extensions; the change takes effect only after Phi restarts, and Cancel undoes it"
     },
     "allow_once": {
         "message": "Allow Once",
@@ -1551,6 +1555,10 @@
         "message": "Choose a Space for the current Peek or Kiosk page.",
         "description": "Location: Browser. Shortcuts settings - Description of the kioskChooseSpace command"
     },
+    "choose_a_space_to_sign_in": {
+        "message": "Choose a Space to sign in",
+        "description": "Location: Browser. Title of the standalone Space chooser for a sign-in request"
+    },
     "choose_and_download_rule_sets": {
         "message": "Choose and download rule sets",
         "description": "Location: Browser. Profile settings - Tooltip of the options button next to a content blocking toggle that opens the rule set chooser"
@@ -1624,7 +1632,7 @@
         "description": "Location: Browser. About window - Chromium engine version label"
     },
     "chromium_no_longer_supports_manifest_v2_and": {
-        "message": "Chromium no longer supports Manifest V2, and a future Phi update may remove it.\n\nThese extensions can read and change traffic on the sites they access and run code from the web, so a harmful one can do more damage.\n\nManifest V2 extensions are allowed after Phi restarts. Restart now?",
+        "message": "Chromium no longer supports Manifest V2, and a future Phi update may drop it.\n\nManifest V2 extensions can block, redirect, or change your requests to the sites they can access, and can run code fetched from the web. A harmful one can do more damage than a newer extension could.\n\nThe change takes effect when Phi restarts.",
         "description": "Location: Browser. Advanced settings - Restart prompt body after the user allows Manifest V2 extensions: the risks, and that the change applies after Phi restarts"
     },
     "clear": {
@@ -2418,6 +2426,10 @@
     "couldn_t_start_sync_try_again_later": {
         "message": "Couldn’t start sync. Try again later.",
         "description": "Location: Browser. Sync settings - shown under the sync status when this Mac refused to start the sync the user requested with Sync Now"
+    },
+    "couldn_t_switch_profile": {
+        "message": "Couldn't switch Profile",
+        "description": "Location: Browser. Authentication window - Shown when the selected Profile cannot open the sign-in page"
     },
     "create": {
         "message": "Create",
@@ -3952,7 +3964,7 @@
         "description": "Location: Browser. CDP consent - deny scope segment: refuse without asking again for thirty minutes"
     },
     "for_extensions_built_on_manifest_v2_which": {
-        "message": "For extensions built on Manifest V2, which Chromium no longer supports. Applies after Phi restarts.",
+        "message": "Turn on support for extensions built on Manifest V2, which Chromium no longer supports. Takes effect when Phi restarts.",
         "description": "Location: Browser. Advanced settings - Description under the Manifest V2 extensions toggle: which extensions it covers and that a change takes effect after Phi restarts"
     },
     "for_web_development_while_an_agent_operates": {
@@ -4442,6 +4454,10 @@
     "incognito_784f75": {
         "message": "Incognito",
         "description": "Location: Browser. Built-in Incognito target name used by URL routing"
+    },
+    "incognito_d486c7": {
+        "message": "%@ (Incognito)",
+        "description": "Location: Browser. Authentication toolbar - Name of the Profile used for a private sign-in"
     },
     "incognito_f5b3ca": {
         "message": "Incognito",
@@ -5690,10 +5706,6 @@
     "not_now": {
         "message": "Not Now",
         "description": "Location: Browser. Guest migration - Button that keeps using Guest Mode after a failed migration"
-    },
-    "not_now_3bb64f": {
-        "message": "Not Now",
-        "description": "Location: Browser. Advanced settings - Restart prompt button that keeps the change to the Manifest V2 extensions setting and postpones restarting"
     },
     "not_now_65c5ec": {
         "message": "Not Now",
@@ -7087,6 +7099,10 @@
         "message": "Reset the current page to its default zoom level.",
         "description": "Location: Browser. Shortcuts settings - Description of the resetZoom command"
     },
+    "restart_later": {
+        "message": "Restart Later",
+        "description": "Location: Browser. Advanced settings - Restart prompt button that keeps the change to the Manifest V2 extensions setting and postpones restarting"
+    },
     "restart_phi": {
         "message": "Restart Phi",
         "description": "Location: Browser. General settings - Button to restart Phi and apply the selected display language"
@@ -7094,10 +7110,6 @@
     "restart_phi_47ff": {
         "message": "Restart Phi",
         "description": "Location: Browser. Advanced settings - Button that restarts Phi so a change to the Manifest V2 extensions setting takes effect; shown under the toggle and in the restart prompt"
-    },
-    "restart_phi_4e2961": {
-        "message": "Restart Phi?",
-        "description": "Location: Browser. Advanced settings - Title of the prompt shown after changing the Manifest V2 extensions setting, which takes effect only after Phi restarts"
     },
     "restart_phi_bcc89c": {
         "message": "Restart Phi?",
@@ -9146,6 +9158,10 @@
     "turn_off_connectors": {
         "message": "Turn Off Connectors?",
         "description": "Location: Browser. AI settings - Confirmation alert title when disabling external data connectors"
+    },
+    "turn_off_manifest_v2_extensions": {
+        "message": "Turn off Manifest V2 extensions?",
+        "description": "Location: Browser. Advanced settings - Title of the prompt shown after the user stops allowing Manifest V2 extensions; the change takes effect only after Phi restarts, and Cancel undoes it"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "Turned away without asking you, from a “Never ask again” or “For 30 min” denial. Unblocking one makes it ask again next time it connects.",

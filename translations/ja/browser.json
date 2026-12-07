@@ -219,7 +219,7 @@
         "message": "詳細"
     },
     "after_phi_restarts_your_manifest_v2_extensions": {
-        "message": "Phiの再起動後、Manifest V2拡張機能はオフになります。インストールされたまま残り、Manifest V2を再び許可すると、また使えるようになります。今すぐ再起動しますか？"
+        "message": "Phiの再起動後、Manifest V2拡張機能はオフになります。インストールされたまま残り、Manifest V2拡張機能を再び許可すると、以前の状態のまま元に戻ります。"
     },
     "agent": {
         "message": "エージェント"
@@ -370,6 +370,9 @@
     },
     "allow_manifest_v2_extensions": {
         "message": "Manifest V2拡張機能を許可"
+    },
+    "allow_manifest_v2_extensions_873f": {
+        "message": "Manifest V2拡張機能を許可しますか？"
     },
     "allow_once": {
         "message": "今回のみ許可"
@@ -1163,6 +1166,9 @@
     "choose_a_space_for_the_current_peek": {
         "message": "現在のPeekまたはKioskのページを開くスペースを選択します。"
     },
+    "choose_a_space_to_sign_in": {
+        "message": "ログインするスペースを選択"
+    },
     "choose_and_download_rule_sets": {
         "message": "ルールセットを選択してダウンロード"
     },
@@ -1218,7 +1224,7 @@
         "message": "Chromiumエンジンバージョン%@"
     },
     "chromium_no_longer_supports_manifest_v2_and": {
-        "message": "ChromiumはManifest V2のサポートを終了しており、今後のPhiのアップデートで削除される可能性があります。\n\nこれらの拡張機能は、アクセスできるサイトの通信を読み取って変更したり、Webから取得したコードを実行したりできるため、有害な拡張機能があった場合の被害がより大きくなります。\n\nManifest V2拡張機能は、Phiの再起動後に許可されます。今すぐ再起動しますか？"
+        "message": "ChromiumはManifest V2のサポートを終了しており、今後のPhiのアップデートで削除される可能性があります。\n\nManifest V2拡張機能は、アクセスできるサイトへのリクエストをブロック、リダイレクト、変更でき、Webから取得したコードも実行できます。有害な拡張機能であった場合、より新しい拡張機能よりも大きな被害を及ぼす可能性があります。\n\nこの変更は、Phiの再起動後に反映されます。"
     },
     "clear": {
         "message": "消去"
@@ -1813,6 +1819,9 @@
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "同期を開始できませんでした。しばらくしてからもう一度お試しください。"
+    },
+    "couldn_t_switch_profile": {
+        "message": "プロファイルを切り替えられませんでした"
     },
     "create": {
         "message": "作成"
@@ -2964,7 +2973,7 @@
         "message": "30分間"
     },
     "for_extensions_built_on_manifest_v2_which": {
-        "message": "Chromiumでサポートが終了した、Manifest V2ベースの拡張機能が対象です。Phiの再起動後に適用されます。"
+        "message": "Chromiumでサポートが終了した、Manifest V2ベースの拡張機能のサポートをオンにします。Phiの再起動後に適用されます。"
     },
     "for_web_development_while_an_agent_operates": {
         "message": "Web開発向けの設定です。エージェントがページを操作している間、Phiはページの再配色を停止し、操作中のマスクを透明にして、「操作を引き継ぐ」バーを最小化します。この場合も、操作を引き継ぐまでページは入力を受け付けません。すぐに適用されます。"
@@ -3331,6 +3340,9 @@
     },
     "incognito_784f75": {
         "message": "シークレット"
+    },
+    "incognito_d486c7": {
+        "message": "%@（シークレット）"
     },
     "incognito_f5b3ca": {
         "message": "シークレット"
@@ -4266,9 +4278,6 @@
         "message": "まだダウンロードされていません"
     },
     "not_now": {
-        "message": "今はしない"
-    },
-    "not_now_3bb64f": {
         "message": "今はしない"
     },
     "not_now_65c5ec": {
@@ -5315,14 +5324,14 @@
     "reset_the_current_page_to_its_default": {
         "message": "現在のページのズームレベルをデフォルトに戻します。"
     },
+    "restart_later": {
+        "message": "後で再起動"
+    },
     "restart_phi": {
         "message": "Phiを再起動"
     },
     "restart_phi_47ff": {
         "message": "Phiを再起動"
-    },
-    "restart_phi_4e2961": {
-        "message": "Phiを再起動しますか？"
     },
     "restart_phi_bcc89c": {
         "message": "Phiを再起動しますか？"
@@ -6859,6 +6868,9 @@
     },
     "turn_off_connectors": {
         "message": "コネクタをオフにしますか？"
+    },
+    "turn_off_manifest_v2_extensions": {
+        "message": "Manifest V2拡張機能をオフにしますか？"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "「今後確認しない」または「30分間」で拒否したため、確認なしで拒否されています。ブロックを解除すると、次に接続したときにもう一度確認されます。"

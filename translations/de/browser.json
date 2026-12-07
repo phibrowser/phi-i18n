@@ -219,7 +219,7 @@
         "message": "Erweitert"
     },
     "after_phi_restarts_your_manifest_v2_extensions": {
-        "message": "Nach dem Neustart von Phi sind deine Erweiterungen mit Manifest V2 deaktiviert. Sie bleiben installiert und sind wieder verfügbar, wenn du Manifest V2 erneut erlaubst. Jetzt neu starten?"
+        "message": "Deine Erweiterungen mit Manifest V2 werden nach dem Neustart von Phi deaktiviert. Sie bleiben installiert und sind wieder so verfügbar, wie du sie zurückgelassen hast, wenn du Erweiterungen mit Manifest V2 erneut erlaubst."
     },
     "agent": {
         "message": "Agent"
@@ -370,6 +370,9 @@
     },
     "allow_manifest_v2_extensions": {
         "message": "Erweiterungen mit Manifest V2 erlauben"
+    },
+    "allow_manifest_v2_extensions_873f": {
+        "message": "Erweiterungen mit Manifest V2 erlauben?"
     },
     "allow_once": {
         "message": "Einmal erlauben"
@@ -1163,6 +1166,9 @@
     "choose_a_space_for_the_current_peek": {
         "message": "Wählt einen Space für die aktuelle Peek- oder Kiosk-Seite aus."
     },
+    "choose_a_space_to_sign_in": {
+        "message": "Space zum Anmelden auswählen"
+    },
     "choose_and_download_rule_sets": {
         "message": "Regelsätze auswählen und herunterladen"
     },
@@ -1218,7 +1224,7 @@
         "message": "Chromium-Engine-Version %@"
     },
     "chromium_no_longer_supports_manifest_v2_and": {
-        "message": "Chromium unterstützt Manifest V2 nicht mehr, und ein künftiges Update von Phi könnte es entfernen.\n\nDiese Erweiterungen können den Datenverkehr auf den Websites, auf die sie zugreifen, lesen und ändern und Code aus dem Web ausführen. Eine schädliche Erweiterung kann daher mehr Schaden anrichten.\n\nErweiterungen mit Manifest V2 sind nach einem Neustart von Phi erlaubt. Jetzt neu starten?"
+        "message": "Chromium unterstützt Manifest V2 nicht mehr, und ein künftiges Update von Phi könnte es entfernen.\n\nErweiterungen mit Manifest V2 können deine Anfragen an die Websites, auf die sie zugreifen können, blockieren, umleiten oder ändern und aus dem Web abgerufenen Code ausführen. Eine schädliche Erweiterung kann mehr Schaden anrichten, als es eine neuere Erweiterung könnte.\n\nDie Änderung wird nach einem Neustart von Phi wirksam."
     },
     "clear": {
         "message": "Leeren"
@@ -1813,6 +1819,9 @@
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "Synchronisierung konnte nicht gestartet werden. Versuche es später erneut."
+    },
+    "couldn_t_switch_profile": {
+        "message": "Profil konnte nicht gewechselt werden"
     },
     "create": {
         "message": "Erstellen"
@@ -2964,7 +2973,7 @@
         "message": "Für 30 Min."
     },
     "for_extensions_built_on_manifest_v2_which": {
-        "message": "Für Erweiterungen, die auf Manifest V2 basieren, das Chromium nicht mehr unterstützt. Wird nach einem Neustart von Phi wirksam."
+        "message": "Aktiviert die Unterstützung für Erweiterungen, die auf Manifest V2 basieren, das Chromium nicht mehr unterstützt. Wird nach einem Neustart von Phi wirksam."
     },
     "for_web_development_while_an_agent_operates": {
         "message": "Für die Webentwicklung. Während ein Agent eine Seite bedient, färbt Phi sie nicht mehr um, macht die Bedienmaske transparent und minimiert die Leiste „Steuerung übernehmen“. Die Seite ignoriert deine Eingaben weiterhin, bis du die Steuerung übernimmst. Gilt sofort."
@@ -3331,6 +3340,9 @@
     },
     "incognito_784f75": {
         "message": "Inkognito"
+    },
+    "incognito_d486c7": {
+        "message": "%@ (Inkognito)"
     },
     "incognito_f5b3ca": {
         "message": "Inkognito"
@@ -4266,9 +4278,6 @@
         "message": "Noch nicht heruntergeladen"
     },
     "not_now": {
-        "message": "Jetzt nicht"
-    },
-    "not_now_3bb64f": {
         "message": "Jetzt nicht"
     },
     "not_now_65c5ec": {
@@ -5315,14 +5324,14 @@
     "reset_the_current_page_to_its_default": {
         "message": "Setzt die aktuelle Seite auf ihre Standard-Zoomstufe zurück."
     },
+    "restart_later": {
+        "message": "Später neu starten"
+    },
     "restart_phi": {
         "message": "Phi neu starten"
     },
     "restart_phi_47ff": {
         "message": "Phi neu starten"
-    },
-    "restart_phi_4e2961": {
-        "message": "Phi neu starten?"
     },
     "restart_phi_bcc89c": {
         "message": "Phi neu starten?"
@@ -6859,6 +6868,9 @@
     },
     "turn_off_connectors": {
         "message": "Connectors deaktivieren?"
+    },
+    "turn_off_manifest_v2_extensions": {
+        "message": "Erweiterungen mit Manifest V2 deaktivieren?"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "Ohne Nachfrage abgewiesen, wegen einer Ablehnung mit „Nie wieder fragen“ oder „Für 30 Min.“. Wenn du einen Agenten entsperrst, fragt er beim nächsten Verbinden wieder nach."

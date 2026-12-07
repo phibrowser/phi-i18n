@@ -219,7 +219,7 @@
         "message": "Avanzado"
     },
     "after_phi_restarts_your_manifest_v2_extensions": {
-        "message": "Después de reiniciar Phi, tus extensiones de Manifest V2 se desactivarán. Seguirán instaladas y volverán a activarse si permites Manifest V2 de nuevo. ¿Reiniciar ahora?"
+        "message": "Tus extensiones de Manifest V2 se desactivarán al reiniciar Phi. Seguirán instaladas y volverán tal como las dejaste si permites de nuevo las extensiones de Manifest V2."
     },
     "agent": {
         "message": "Agente"
@@ -370,6 +370,9 @@
     },
     "allow_manifest_v2_extensions": {
         "message": "Permitir extensiones de Manifest V2"
+    },
+    "allow_manifest_v2_extensions_873f": {
+        "message": "¿Permitir extensiones de Manifest V2?"
     },
     "allow_once": {
         "message": "Permitir una vez"
@@ -1163,6 +1166,9 @@
     "choose_a_space_for_the_current_peek": {
         "message": "Elige un Espacio para la página actual de Peek o Kiosk."
     },
+    "choose_a_space_to_sign_in": {
+        "message": "Elige un Espacio para iniciar sesión"
+    },
     "choose_and_download_rule_sets": {
         "message": "Elegir y descargar conjuntos de reglas"
     },
@@ -1218,7 +1224,7 @@
         "message": "Versión del motor Chromium %@"
     },
     "chromium_no_longer_supports_manifest_v2_and": {
-        "message": "Chromium ya no admite Manifest V2, y es posible que una actualización futura de Phi lo elimine.\n\nEstas extensiones pueden leer y modificar el tráfico de los sitios a los que tienen acceso y ejecutar código procedente de la web, por lo que una extensión maliciosa puede causar más daños.\n\nLas extensiones de Manifest V2 se permitirán después de reiniciar Phi. ¿Reiniciar ahora?"
+        "message": "Chromium ya no admite Manifest V2, y es posible que una actualización futura de Phi lo elimine.\n\nLas extensiones de Manifest V2 pueden bloquear, redirigir o modificar tus solicitudes a los sitios a los que tienen acceso, y pueden ejecutar código obtenido de la web. Una extensión maliciosa puede causar más daños de los que podría causar una extensión más reciente.\n\nEl cambio se aplicará al reiniciar Phi."
     },
     "clear": {
         "message": "Borrar"
@@ -1813,6 +1819,9 @@
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "No se pudo iniciar la sincronización. Inténtalo de nuevo más tarde."
+    },
+    "couldn_t_switch_profile": {
+        "message": "No se pudo cambiar de Perfil"
     },
     "create": {
         "message": "Crear"
@@ -2964,7 +2973,7 @@
         "message": "Durante 30 min"
     },
     "for_extensions_built_on_manifest_v2_which": {
-        "message": "Para las extensiones creadas con Manifest V2, que Chromium ya no admite. Se aplica después de reiniciar Phi."
+        "message": "Activa la compatibilidad con las extensiones creadas con Manifest V2, que Chromium ya no admite. Se aplica al reiniciar Phi."
     },
     "for_web_development_while_an_agent_operates": {
         "message": "Para desarrollo web. Mientras un agente opera una página, Phi deja de recolorearla, hace transparente la máscara de operación y minimiza la barra “Tomar el control”. La página sigue ignorando tus acciones hasta que tomes el control. Se aplica de inmediato."
@@ -3331,6 +3340,9 @@
     },
     "incognito_784f75": {
         "message": "Incógnito"
+    },
+    "incognito_d486c7": {
+        "message": "%@ (Incógnito)"
     },
     "incognito_f5b3ca": {
         "message": "Incógnito"
@@ -4266,9 +4278,6 @@
         "message": "Aún no descargada"
     },
     "not_now": {
-        "message": "Ahora no"
-    },
-    "not_now_3bb64f": {
         "message": "Ahora no"
     },
     "not_now_65c5ec": {
@@ -5315,14 +5324,14 @@
     "reset_the_current_page_to_its_default": {
         "message": "Restablece el nivel de zoom predeterminado de la página actual."
     },
+    "restart_later": {
+        "message": "Reiniciar más tarde"
+    },
     "restart_phi": {
         "message": "Reiniciar Phi"
     },
     "restart_phi_47ff": {
         "message": "Reiniciar Phi"
-    },
-    "restart_phi_4e2961": {
-        "message": "¿Reiniciar Phi?"
     },
     "restart_phi_bcc89c": {
         "message": "¿Reiniciar Phi?"
@@ -6859,6 +6868,9 @@
     },
     "turn_off_connectors": {
         "message": "¿Desactivar los Conectores?"
+    },
+    "turn_off_manifest_v2_extensions": {
+        "message": "¿Desactivar las extensiones de Manifest V2?"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "Se les rechaza sin preguntarte, por una denegación de «No volver a preguntar» o «Durante 30 min». Si desbloqueas uno, volverá a preguntarte la próxima vez que se conecte."

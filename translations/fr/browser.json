@@ -219,7 +219,7 @@
         "message": "Avancés"
     },
     "after_phi_restarts_your_manifest_v2_extensions": {
-        "message": "Après le redémarrage de Phi, vos extensions Manifest V2 seront désactivées. Elles restent installées et seront réactivées si vous autorisez de nouveau Manifest V2. Redémarrer maintenant ?"
+        "message": "Vos extensions Manifest V2 seront désactivées au redémarrage de Phi. Elles restent installées et vous les retrouverez telles que vous les avez laissées si vous autorisez de nouveau les extensions Manifest V2."
     },
     "agent": {
         "message": "Agent"
@@ -370,6 +370,9 @@
     },
     "allow_manifest_v2_extensions": {
         "message": "Autoriser les extensions Manifest V2"
+    },
+    "allow_manifest_v2_extensions_873f": {
+        "message": "Autoriser les extensions Manifest V2 ?"
     },
     "allow_once": {
         "message": "Autoriser une fois"
@@ -1163,6 +1166,9 @@
     "choose_a_space_for_the_current_peek": {
         "message": "Choisir un Espace pour la page Peek ou Kiosk actuelle."
     },
+    "choose_a_space_to_sign_in": {
+        "message": "Choisir un Espace pour se connecter"
+    },
     "choose_and_download_rule_sets": {
         "message": "Choisir et télécharger les jeux de règles"
     },
@@ -1218,7 +1224,7 @@
         "message": "Version %@ du moteur Chromium"
     },
     "chromium_no_longer_supports_manifest_v2_and": {
-        "message": "Chromium ne prend plus en charge Manifest V2, et une future mise à jour de Phi pourrait le supprimer.\n\nCes extensions peuvent lire et modifier le trafic des sites auxquels elles ont accès et exécuter du code provenant du Web : une extension malveillante peut donc causer davantage de dégâts.\n\nLes extensions Manifest V2 seront autorisées après le redémarrage de Phi. Redémarrer maintenant ?"
+        "message": "Chromium ne prend plus en charge Manifest V2, et une future mise à jour de Phi pourrait le supprimer.\n\nLes extensions Manifest V2 peuvent bloquer, rediriger ou modifier vos requêtes vers les sites auxquels elles ont accès, et exécuter du code récupéré sur le Web. Une extension malveillante peut causer davantage de dégâts que ne le pourrait une extension plus récente.\n\nLa modification prend effet au redémarrage de Phi."
     },
     "clear": {
         "message": "Effacer"
@@ -1813,6 +1819,9 @@
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "Impossible de démarrer la synchronisation. Réessayez plus tard."
+    },
+    "couldn_t_switch_profile": {
+        "message": "Impossible de changer de profil"
     },
     "create": {
         "message": "Créer"
@@ -2964,7 +2973,7 @@
         "message": "Pendant 30 min"
     },
     "for_extensions_built_on_manifest_v2_which": {
-        "message": "Pour les extensions conçues pour Manifest V2, que Chromium ne prend plus en charge. S'applique après le redémarrage de Phi."
+        "message": "Active la prise en charge des extensions conçues pour Manifest V2, que Chromium ne prend plus en charge. Prend effet au redémarrage de Phi."
     },
     "for_web_development_while_an_agent_operates": {
         "message": "Pour le développement web. Pendant qu'un agent pilote une page, Phi cesse de la recolorer, rend le masque de pilotage transparent et réduit la barre « Prendre le contrôle ». La page continue d'ignorer vos saisies jusqu'à ce que vous preniez le contrôle. S'applique immédiatement."
@@ -3331,6 +3340,9 @@
     },
     "incognito_784f75": {
         "message": "Navigation privée"
+    },
+    "incognito_d486c7": {
+        "message": "%@ (Navigation privée)"
     },
     "incognito_f5b3ca": {
         "message": "Navigation privée"
@@ -4266,9 +4278,6 @@
         "message": "Pas encore téléchargée"
     },
     "not_now": {
-        "message": "Pas maintenant"
-    },
-    "not_now_3bb64f": {
         "message": "Pas maintenant"
     },
     "not_now_65c5ec": {
@@ -5315,14 +5324,14 @@
     "reset_the_current_page_to_its_default": {
         "message": "Rétablir le niveau de zoom par défaut de la page actuelle."
     },
+    "restart_later": {
+        "message": "Redémarrer plus tard"
+    },
     "restart_phi": {
         "message": "Redémarrer Phi"
     },
     "restart_phi_47ff": {
         "message": "Redémarrer Phi"
-    },
-    "restart_phi_4e2961": {
-        "message": "Redémarrer Phi ?"
     },
     "restart_phi_bcc89c": {
         "message": "Redémarrer Phi ?"
@@ -6859,6 +6868,9 @@
     },
     "turn_off_connectors": {
         "message": "Désactiver les connecteurs ?"
+    },
+    "turn_off_manifest_v2_extensions": {
+        "message": "Désactiver les extensions Manifest V2 ?"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "Refusés sans vous demander votre avis, à la suite d'un refus « Ne plus demander » ou « Pendant 30 min ». Si vous en débloquez un, il vous redemandera lors de sa prochaine connexion."

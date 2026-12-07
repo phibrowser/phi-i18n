@@ -219,7 +219,7 @@
         "message": "고급"
     },
     "after_phi_restarts_your_manifest_v2_extensions": {
-        "message": "Phi를 다시 시작하면 Manifest V2 확장 프로그램이 사용 중지돼요. 설치된 상태로 유지되며, Manifest V2를 다시 허용하면 다시 사용할 수 있어요. 지금 다시 시작할까요?"
+        "message": "Phi를 다시 시작하면 Manifest V2 확장 프로그램이 사용 중지돼요. 설치된 상태로 유지되며, Manifest V2 확장 프로그램을 다시 허용하면 이전 상태 그대로 돌아와요."
     },
     "agent": {
         "message": "에이전트"
@@ -370,6 +370,9 @@
     },
     "allow_manifest_v2_extensions": {
         "message": "Manifest V2 확장 프로그램 허용"
+    },
+    "allow_manifest_v2_extensions_873f": {
+        "message": "Manifest V2 확장 프로그램을 허용할까요?"
     },
     "allow_once": {
         "message": "한 번만 허용"
@@ -1163,6 +1166,9 @@
     "choose_a_space_for_the_current_peek": {
         "message": "현재 Peek 또는 Kiosk 페이지를 열 스페이스를 선택해요."
     },
+    "choose_a_space_to_sign_in": {
+        "message": "로그인할 스페이스 선택"
+    },
     "choose_and_download_rule_sets": {
         "message": "규칙 세트 선택 및 다운로드"
     },
@@ -1218,7 +1224,7 @@
         "message": "Chromium 엔진 버전 %@"
     },
     "chromium_no_longer_supports_manifest_v2_and": {
-        "message": "Chromium은 더 이상 Manifest V2를 지원하지 않으며, 향후 Phi 업데이트에서 제거될 수 있어요.\n\n이러한 확장 프로그램은 접근하는 사이트의 트래픽을 읽고 변경할 수 있고 웹에서 가져온 코드를 실행할 수 있어서, 악성 확장 프로그램이라면 더 큰 피해를 줄 수 있어요.\n\nManifest V2 확장 프로그램은 Phi를 다시 시작한 뒤에 허용돼요. 지금 다시 시작할까요?"
+        "message": "Chromium은 더 이상 Manifest V2를 지원하지 않으며, 향후 Phi 업데이트에서 제거될 수 있어요.\n\nManifest V2 확장 프로그램은 접근할 수 있는 사이트로 보내는 내 요청을 차단하거나 리디렉션하거나 변경할 수 있고, 웹에서 가져온 코드를 실행할 수 있어요. 악성 확장 프로그램이라면 최신 확장 프로그램보다 더 큰 피해를 줄 수 있어요.\n\n변경 사항은 Phi를 다시 시작하면 적용돼요."
     },
     "clear": {
         "message": "지우기"
@@ -1813,6 +1819,9 @@
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "동기화를 시작하지 못했어요. 나중에 다시 시도해 주세요."
+    },
+    "couldn_t_switch_profile": {
+        "message": "프로필을 전환하지 못했어요"
     },
     "create": {
         "message": "만들기"
@@ -2964,7 +2973,7 @@
         "message": "30분 동안"
     },
     "for_extensions_built_on_manifest_v2_which": {
-        "message": "Chromium이 더 이상 지원하지 않는 Manifest V2 기반 확장 프로그램을 위한 설정이에요. Phi를 다시 시작한 뒤에 적용돼요."
+        "message": "Chromium이 더 이상 지원하지 않는 Manifest V2 기반 확장 프로그램 지원을 켜요. Phi를 다시 시작하면 적용돼요."
     },
     "for_web_development_while_an_agent_operates": {
         "message": "웹 개발용 기능이에요. 에이전트가 페이지를 조작하는 동안 Phi가 페이지 색을 바꾸지 않고, 조작 마스크를 투명하게 하고, “제어권 가져오기” 막대를 최소화해요. 제어권을 가져오기 전까지는 페이지가 입력을 계속 무시해요. 즉시 적용돼요."
@@ -3331,6 +3340,9 @@
     },
     "incognito_784f75": {
         "message": "시크릿 모드"
+    },
+    "incognito_d486c7": {
+        "message": "%@ (시크릿 모드)"
     },
     "incognito_f5b3ca": {
         "message": "시크릿 모드"
@@ -4266,9 +4278,6 @@
         "message": "아직 다운로드되지 않음"
     },
     "not_now": {
-        "message": "나중에"
-    },
-    "not_now_3bb64f": {
         "message": "나중에"
     },
     "not_now_65c5ec": {
@@ -5315,14 +5324,14 @@
     "reset_the_current_page_to_its_default": {
         "message": "현재 페이지를 기본 확대/축소 수준으로 되돌려요."
     },
+    "restart_later": {
+        "message": "나중에 다시 시작"
+    },
     "restart_phi": {
         "message": "Phi 다시 시작"
     },
     "restart_phi_47ff": {
         "message": "Phi 다시 시작"
-    },
-    "restart_phi_4e2961": {
-        "message": "Phi를 다시 시작할까요?"
     },
     "restart_phi_bcc89c": {
         "message": "Phi를 다시 시작할까요?"
@@ -6859,6 +6868,9 @@
     },
     "turn_off_connectors": {
         "message": "커넥터를 끌까요?"
+    },
+    "turn_off_manifest_v2_extensions": {
+        "message": "Manifest V2 확장 프로그램을 사용 중지할까요?"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "“다시 묻지 않기” 또는 “30분 동안” 거부에 따라 확인 없이 차단된 에이전트예요. 차단을 해제하면 다음에 연결할 때 다시 물어봐요."

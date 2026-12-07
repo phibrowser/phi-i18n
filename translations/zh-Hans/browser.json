@@ -219,7 +219,7 @@
         "message": "高级"
     },
     "after_phi_restarts_your_manifest_v2_extensions": {
-        "message": "Phi 重启后，你的 Manifest V2 扩展程序将被停用。它们仍会保持安装状态，在你再次允许 Manifest V2 后即可恢复使用。要立即重启吗？"
+        "message": "Phi 重启后，你的 Manifest V2 扩展程序将被停用。它们仍会保持安装状态；如果你再次允许 Manifest V2 扩展程序，它们会按原样恢复。"
     },
     "agent": {
         "message": "智能体"
@@ -370,6 +370,9 @@
     },
     "allow_manifest_v2_extensions": {
         "message": "允许 Manifest V2 扩展程序"
+    },
+    "allow_manifest_v2_extensions_873f": {
+        "message": "要允许 Manifest V2 扩展程序吗？"
     },
     "allow_once": {
         "message": "允许一次"
@@ -1163,6 +1166,9 @@
     "choose_a_space_for_the_current_peek": {
         "message": "为当前的 Peek 或 Kiosk 页面选择一个空间。"
     },
+    "choose_a_space_to_sign_in": {
+        "message": "选取用于登录的空间"
+    },
     "choose_and_download_rule_sets": {
         "message": "选择并下载规则集"
     },
@@ -1218,7 +1224,7 @@
         "message": "Chromium 引擎版本 %@"
     },
     "chromium_no_longer_supports_manifest_v2_and": {
-        "message": "Chromium 已不再支持 Manifest V2，今后的 Phi 更新可能会将其移除。\n\n这些扩展程序可以读取和更改其可访问网站上的流量，还可以运行来自网络的代码，因此恶意扩展程序可能造成更大的损害。\n\nManifest V2 扩展程序将在 Phi 重启后允许使用。要立即重启吗？"
+        "message": "Chromium 已不再支持 Manifest V2，今后的 Phi 更新可能会将其移除。\n\nManifest V2 扩展程序可以拦截、重定向或更改你向其可访问网站发出的请求，还可以运行从网络获取的代码。与新一代扩展程序相比，其中的恶意扩展程序能造成更大的损害。\n\n此更改将在 Phi 重启后生效。"
     },
     "clear": {
         "message": "清除"
@@ -1813,6 +1819,9 @@
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "无法开始同步。请稍后再试。"
+    },
+    "couldn_t_switch_profile": {
+        "message": "无法切换个人资料"
     },
     "create": {
         "message": "创建"
@@ -2964,7 +2973,7 @@
         "message": "30 分钟内"
     },
     "for_extensions_built_on_manifest_v2_which": {
-        "message": "适用于基于 Manifest V2 构建的扩展程序，Chromium 已不再支持该版本。重启 Phi 后生效。"
+        "message": "开启对基于 Manifest V2 构建的扩展程序的支持，Chromium 已不再支持该版本。重启 Phi 后生效。"
     },
     "for_web_development_while_an_agent_operates": {
         "message": "供网页开发使用。当智能体操作页面时，Phi 不再为页面重新着色，会将操作遮罩变为透明，并将「接管」栏最小化。在你接管之前，页面仍会忽略你的输入。立即生效。"
@@ -3331,6 +3340,9 @@
     },
     "incognito_784f75": {
         "message": "无痕"
+    },
+    "incognito_d486c7": {
+        "message": "%@（无痕）"
     },
     "incognito_f5b3ca": {
         "message": "无痕"
@@ -4266,9 +4278,6 @@
         "message": "尚未下载"
     },
     "not_now": {
-        "message": "以后"
-    },
-    "not_now_3bb64f": {
         "message": "以后"
     },
     "not_now_65c5ec": {
@@ -5315,14 +5324,14 @@
     "reset_the_current_page_to_its_default": {
         "message": "将当前页面恢复为默认缩放级别。"
     },
+    "restart_later": {
+        "message": "稍后重启"
+    },
     "restart_phi": {
         "message": "重启 Phi"
     },
     "restart_phi_47ff": {
         "message": "重启 Phi"
-    },
-    "restart_phi_4e2961": {
-        "message": "要重启 Phi 吗？"
     },
     "restart_phi_bcc89c": {
         "message": "要重启 Phi 吗？"
@@ -6859,6 +6868,9 @@
     },
     "turn_off_connectors": {
         "message": "要关闭连接器吗？"
+    },
+    "turn_off_manifest_v2_extensions": {
+        "message": "要停用 Manifest V2 扩展程序吗？"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "这些智能体因为「不再询问」或「30 分钟内」的拒绝而被直接挡回，不会再询问你。解除对某个智能体的阻止后，它下次连接时会重新询问。"
