@@ -5,6 +5,24 @@
     "a_deletion_request_for_this_account_is": {
         "message": "此账号的删除请求已在处理中。删除完成后，你会收到一封确认邮件。\n\nPhi 现在会将你退出登录，移除它在这台 Mac 上的数据，然后退出。"
     },
+    "a_mac_asked_to_start_sync_over": {
+        "message": "有一台 Mac 请求从头开始同步"
+    },
+    "a_mac_set_up_for_sync_is": {
+        "message": "有一台设置了同步的 Mac 仍在使用"
+    },
+    "a_mac_set_up_for_sync_let": {
+        "message": "一台设置了同步的 Mac 已允许这台 Mac 加入。没有删除任何内容。点按「继续设置」即可完成。"
+    },
+    "a_mac_set_up_for_sync_was": {
+        "message": "有一台设置了同步的 Mac 在 %@ 使用过。请使用那台 Mac 批准这台 Mac，或在那台 Mac 上将其自身移除。"
+    },
+    "a_mac_set_up_for_sync_was_9f1b1f": {
+        "message": "有一台设置了同步的 Mac 最近使用过。请使用那台 Mac 批准这台 Mac，或在那台 Mac 上将其自身移除。"
+    },
+    "a_mac_set_up_for_sync_will": {
+        "message": "设置了同步的 Mac 会询问这是否是你本人的操作，并显示此代码。仅当两边的代码相同时，才在那台 Mac 上让这台 Mac 加入。"
+    },
     "a_migration_is_already_running_try_again": {
         "message": "已有一个迁移正在进行。请等它完成后再试。"
     },
@@ -68,6 +86,12 @@
     "add_as_new": {
         "message": "添加为新空间"
     },
+    "add_bookmark": {
+        "message": "添加书签"
+    },
+    "add_bookmarks": {
+        "message": "添加书签"
+    },
     "add_bottom": {
         "message": "在底部添加"
     },
@@ -79,6 +103,9 @@
     },
     "add_filter": {
         "message": "添加过滤器…"
+    },
+    "add_folder": {
+        "message": "添加文件夹"
     },
     "add_here": {
         "message": "在此处添加"
@@ -153,6 +180,9 @@
         "message": "添加到文件夹"
     },
     "add_to_group": {
+        "message": "添加到标签页组"
+    },
+    "add_to_group_49ebff": {
         "message": "添加到标签页组"
     },
     "add_top": {
@@ -458,6 +488,18 @@
     "another_device_has_joined_this_account_since": {
         "message": "此后已有另一台设备加入了此账户，因此没有删除任何内容。你可以改为将这台 Mac 从同步中移除。"
     },
+    "another_mac_already_asked": {
+        "message": "另一台 Mac 已提出请求"
+    },
+    "another_mac_already_asked_to_start_over": {
+        "message": "另一台 Mac 已请求从头开始。它从 %1$@ 起可以完成；如果它一直没有完成，你可以从 %2$@ 起再次请求。"
+    },
+    "another_mac_already_asked_to_start_over_db0d37": {
+        "message": "另一台 Mac 已请求从头开始。请稍后重试。"
+    },
+    "another_mac_declined_this_request": {
+        "message": "另一台 Mac 拒绝了此请求。"
+    },
     "answer_for": {
         "message": "回答对象"
     },
@@ -512,6 +554,9 @@
     "approve_an_agent_request_for_10_minutes": {
         "message": "批准智能体请求（10 分钟或始终）后，相应授权会显示在这里。"
     },
+    "approve_bcbf2b": {
+        "message": "批准"
+    },
     "aqua": {
         "message": "水蓝色"
     },
@@ -550,6 +595,21 @@
     },
     "ask_every_time": {
         "message": "每次询问"
+    },
+    "asked_on_to_delete_the_sync_data": {
+        "message": "「%1$@」（%2$@）于 %3$@ 请求删除为此账户存储的同步数据并从头开始同步。那台 Mac 从 %4$@ 起可以删除这些数据。\n\n仅当这是你在那台 Mac 上提出的请求时，才选取「是」：届时那台 Mac 将可以访问你的已同步数据，并且不会删除任何内容。如果你不认识那台 Mac，请选取「否」。"
+    },
+    "asked_on_to_delete_this_account_s": {
+        "message": "「%1$@」（%2$@）于 %3$@ 请求删除此账户的同步数据并从头开始。那台 Mac 从 %4$@ 起可以删除这些数据。仅当这是你在那台 Mac 上提出的请求时才批准：届时那台 Mac 将可以访问你的已同步数据。"
+    },
+    "asked_to_start_sync_over_and_the": {
+        "message": "「%@」请求了从头开始同步，而从这台 Mac 让它加入的期限已过。如果那不是你本人的操作，请立即拒绝，以保留你的已同步数据。如果是你本人的操作，并且你想保留数据，请在那台 Mac 上取消该请求，然后在那里重新设置同步，并在这台 Mac 的设置 → 同步中批准它。"
+    },
+    "asked_to_start_sync_over_answer_above": {
+        "message": "已请求从头开始同步。请在上方答复。"
+    },
+    "asked_to_start_sync_over_it_can": {
+        "message": "「%@」请求了从头开始同步。它已无法再从这里加入。如果这不是你本人的操作，请拒绝。"
     },
     "assign": {
         "message": "分配"
@@ -609,6 +669,9 @@
         "message": "返回"
     },
     "back_3ac993": {
+        "message": "返回"
+    },
+    "back_3d0bd6": {
         "message": "返回"
     },
     "back_6817d2": {
@@ -857,6 +920,12 @@
     "can_t_import_browser_data": {
         "message": "无法导入浏览器数据"
     },
+    "can_t_redo_it_changed_since_then": {
+        "message": "无法重做「%@」。相关内容此后已有更改。"
+    },
+    "can_t_undo_it_changed_since_then": {
+        "message": "无法撤销「%@」。相关内容此后已有更改。"
+    },
     "cancel": {
         "message": "取消"
     },
@@ -897,6 +966,9 @@
         "message": "取消"
     },
     "cancel_5b5aee": {
+        "message": "取消"
+    },
+    "cancel_5b9b53": {
         "message": "取消"
     },
     "cancel_631f16": {
@@ -1007,6 +1079,12 @@
     "cancel_f86af4": {
         "message": "取消"
     },
+    "cancel_fce0ec": {
+        "message": "取消"
+    },
+    "cancel_request": {
+        "message": "取消请求"
+    },
     "canceled": {
         "message": "已取消"
     },
@@ -1037,6 +1115,9 @@
     "change_folder_icon": {
         "message": "更改文件夹图标"
     },
+    "change_group_color": {
+        "message": "更改标签页组颜色"
+    },
     "change_icon": {
         "message": "更改图标…"
     },
@@ -1051,6 +1132,9 @@
     },
     "change_icon_78ac45": {
         "message": "更改图标…"
+    },
+    "change_icon_7c7e9b": {
+        "message": "更改图标"
     },
     "change_pinned_tab_scope": {
         "message": "要更改固定标签页范围吗？"
@@ -1094,6 +1178,9 @@
     "change_theme_c8cd55": {
         "message": "更改主题"
     },
+    "change_your_password_and_review_your_signed": {
+        "message": "请更改你的密码，并检查你已登录的设备。"
+    },
     "changes_from_to": {
         "message": "%1$@ 从 %2$@ 更改为 %3$@"
     },
@@ -1115,6 +1202,9 @@
     "check_for_update_9e397e": {
         "message": "检查更新…"
     },
+    "check_the_code": {
+        "message": "核对代码"
+    },
     "check_the_document_for_spelling_errors": {
         "message": "检查文稿中的拼写错误。"
     },
@@ -1129,6 +1219,9 @@
     },
     "checking_sync_status": {
         "message": "正在检查同步状态…"
+    },
+    "checking_which_devices_are_set_up_for": {
+        "message": "正在检查哪些设备设置了同步…"
     },
     "choose": {
         "message": "选取"
@@ -1304,6 +1397,12 @@
     "close_412a1b": {
         "message": "关闭"
     },
+    "close_743cea": {
+        "message": "关闭"
+    },
+    "close_937694": {
+        "message": "关闭"
+    },
     "close_9f9dbb": {
         "message": "关闭"
     },
@@ -1367,6 +1466,9 @@
     "close_tab_c9edce": {
         "message": "关闭标签页"
     },
+    "close_tab_dfa4db": {
+        "message": "关闭标签页"
+    },
     "close_tab_f52cc8": {
         "message": "关闭标签页"
     },
@@ -1374,6 +1476,9 @@
         "message": "关闭标签页组"
     },
     "close_tabs": {
+        "message": "关闭标签页"
+    },
+    "close_tabs_0bb152": {
         "message": "关闭标签页"
     },
     "close_tabs_above": {
@@ -1565,10 +1670,19 @@
     "continue_00d1c8": {
         "message": "继续"
     },
+    "continue_2bcbb5": {
+        "message": "继续"
+    },
     "continue_34b76e": {
         "message": "继续"
     },
+    "continue_dc162c": {
+        "message": "继续"
+    },
     "continue_setup": {
+        "message": "继续设置"
+    },
+    "continue_setup_d245": {
         "message": "继续设置"
     },
     "control_media_playing_in_background_tabs_from": {
@@ -1724,11 +1838,23 @@
     "couldn_t_be_imported": {
         "message": "未能导入"
     },
+    "couldn_t_cancel_the_request_check_your": {
+        "message": "无法取消请求。请检查网络连接后重试。"
+    },
     "couldn_t_change_memory_collection": {
         "message": "无法更改记忆收集设置"
     },
+    "couldn_t_check_which_devices_are_set": {
+        "message": "无法检查哪些设备设置了同步"
+    },
     "couldn_t_clear_history": {
         "message": "无法清除历史记录：%@"
+    },
+    "couldn_t_confirm_a_recent_sign_in": {
+        "message": "无法确认你最近登录过。请过几分钟再试。"
+    },
+    "couldn_t_confirm_your_sign_in_try": {
+        "message": "无法确认你的登录。请重试。"
     },
     "couldn_t_connect_to_sync_check_your": {
         "message": "无法连接到同步服务。请检查网络连接后重试。"
@@ -1811,11 +1937,17 @@
     "couldn_t_save_this_page": {
         "message": "无法存储此网页"
     },
+    "couldn_t_send_the_request_to_start": {
+        "message": "无法发送从头开始的请求。请重试。"
+    },
     "couldn_t_set_up_a_profile_for": {
         "message": "暂时无法为个人资料设置同步。正在自动重试。"
     },
     "couldn_t_start_guest_mode": {
         "message": "无法启动访客模式"
+    },
+    "couldn_t_start_sync_over_try_again": {
+        "message": "无法从头开始同步。请重试。"
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "无法开始同步。请稍后再试。"
@@ -1922,6 +2054,9 @@
     "days_ago": {
         "message": "%d 天前"
     },
+    "decline": {
+        "message": "拒绝"
+    },
     "decrease_the_zoom_level_of_the_current": {
         "message": "降低当前页面的缩放级别。"
     },
@@ -1985,11 +2120,17 @@
     "delete_bookmark": {
         "message": "要删除 %d 个书签吗？"
     },
+    "delete_bookmark_e9cb03": {
+        "message": "删除书签"
+    },
     "delete_bookmark_f13d41": {
         "message": "删除 %d 个书签"
     },
     "delete_bookmarks": {
         "message": "要删除 %d 个书签吗？"
+    },
+    "delete_bookmarks_1cadc3": {
+        "message": "删除书签"
     },
     "delete_bookmarks_93bf2f": {
         "message": "删除 %d 个书签"
@@ -2053,6 +2194,9 @@
     },
     "delete_space_601a1a": {
         "message": "删除空间…"
+    },
+    "delete_space_b2246f": {
+        "message": "删除空间"
     },
     "delete_space_be8bb0": {
         "message": "删除空间…"
@@ -2145,6 +2289,9 @@
         "message": "忽略"
     },
     "dismiss_d97b3f": {
+        "message": "忽略"
+    },
+    "dismiss_df320a": {
         "message": "忽略"
     },
     "dismiss_fdb5c6": {
@@ -2316,6 +2463,9 @@
         "message": "编辑标注"
     },
     "edit_bookmark": {
+        "message": "编辑书签"
+    },
+    "edit_bookmark_1100e8": {
         "message": "编辑书签"
     },
     "edit_bookmark_9619a3": {
@@ -2689,6 +2839,9 @@
     },
     "finish_signing_in_in_your_browser": {
         "message": "请在浏览器中完成登录"
+    },
+    "finish_signing_in_in_your_browser_this": {
+        "message": "请在浏览器中完成登录。完成后，此窗口会继续。"
     },
     "finish_signing_out_in_your_browser": {
         "message": "请在浏览器中完成退出登录。"
@@ -3080,6 +3233,9 @@
     "group_tab": {
         "message": "将标签页分组"
     },
+    "group_tabs": {
+        "message": "将标签页分组"
+    },
     "group_tabs_opened_from_links": {
         "message": "为从链接打开的标签页分组"
     },
@@ -3229,6 +3385,9 @@
     },
     "idle": {
         "message": "空闲"
+    },
+    "if_a_mac_set_up_for_sync": {
+        "message": "如果在此之前有设置了同步的 Mac 上线，那台 Mac 会询问这是否是你本人的操作。"
     },
     "if_you_allow_every_agent_that_connects": {
         "message": "如果允许，之后连接的每个智能体都会直接获得完全控制权，不会再询问你。你可以随时在「设置 ▸ 开发者」中撤销。"
@@ -3494,6 +3653,9 @@
     "layout_selection": {
         "message": "布局选择"
     },
+    "learn_more": {
+        "message": "了解更多"
+    },
     "leave_empty_to_use_the_auto_generated": {
         "message": "留空则使用自动生成的名称。"
     },
@@ -3725,6 +3887,18 @@
     "move": {
         "message": "移动"
     },
+    "move_bookmark": {
+        "message": "移动书签"
+    },
+    "move_bookmark_to_space": {
+        "message": "将书签移到空间"
+    },
+    "move_bookmarks": {
+        "message": "移动书签"
+    },
+    "move_bookmarks_to_space": {
+        "message": "将书签移到空间"
+    },
     "move_focus_to_an_open_popup": {
         "message": "将焦点移到已打开的弹出式窗口。"
     },
@@ -3739,6 +3913,9 @@
     },
     "move_focus_to_the_previous_tab_group": {
         "message": "将焦点移到上一个标签页组。"
+    },
+    "move_group": {
+        "message": "移动标签页组"
     },
     "move_pane": {
         "message": "移动窗格"
@@ -3755,11 +3932,20 @@
     "move_pane_up": {
         "message": "向上移动当前聚焦的窗格"
     },
+    "move_pinned_tab": {
+        "message": "移动固定标签页"
+    },
     "move_sidebar_to_left": {
         "message": "将侧边栏移到左侧"
     },
     "move_sidebar_to_right": {
         "message": "将侧边栏移到右侧"
+    },
+    "move_split": {
+        "message": "移动分屏"
+    },
+    "move_tab": {
+        "message": "移动标签页"
     },
     "move_tab_left": {
         "message": "向左移动标签页"
@@ -3770,8 +3956,17 @@
     "move_tab_to_new_window": {
         "message": "将标签页移到新窗口"
     },
+    "move_tab_to_space": {
+        "message": "将标签页移到空间"
+    },
+    "move_tabs": {
+        "message": "移动标签页"
+    },
     "move_tabs_to_group": {
         "message": "将标签页移到标签组"
+    },
+    "move_tabs_to_space": {
+        "message": "将标签页移到空间"
     },
     "move_the_current_tab_one_position_to": {
         "message": "将当前标签页向左移动一个位置。"
@@ -3782,11 +3977,17 @@
     "move_the_current_tab_to_a_new": {
         "message": "将当前标签页移到新窗口。"
     },
+    "move_to_bookmarks": {
+        "message": "移到书签"
+    },
     "move_to_group": {
         "message": "移到标签组"
     },
     "move_to_new_group": {
         "message": "移到新标签组"
+    },
+    "move_to_pinned_tabs": {
+        "message": "移到固定标签页"
     },
     "move_to_space": {
         "message": "移到空间"
@@ -3794,11 +3995,17 @@
     "move_to_space_0e9fa0": {
         "message": "移到空间"
     },
+    "move_to_space_7299ae": {
+        "message": "移到空间"
+    },
     "move_to_space_885ed6": {
         "message": "移到空间"
     },
     "move_to_space_90b3a5": {
         "message": "移到空间"
+    },
+    "move_to_tabs": {
+        "message": "移到标签页列表"
     },
     "move_to_the_next_matching_text_on": {
         "message": "移到页面上的下一个匹配文本。"
@@ -4175,6 +4382,9 @@
     "no_history": {
         "message": "没有历史记录"
     },
+    "no_it_wasn_t_me": {
+        "message": "否，不是我"
+    },
     "no_longer_existed": {
         "message": "%lld 项已不存在"
     },
@@ -4283,6 +4493,9 @@
     "not_now_65c5ec": {
         "message": "以后"
     },
+    "not_now_764338": {
+        "message": "以后"
+    },
     "not_now_dbe7ce": {
         "message": "以后"
     },
@@ -4309,6 +4522,9 @@
     },
     "nothing_is_blocked_until_a_rule_set": {
         "message": "在下载规则集之前，不会拦截任何内容。"
+    },
+    "nothing_is_deleted_for_48_hours_after": {
+        "message": "提出请求后的 48 小时内不会删除任何内容。之后，你需要在这台 Mac 上完成从头开始。"
     },
     "nothing_was_created": {
         "message": "未创建任何内容。"
@@ -4356,6 +4572,9 @@
         "message": "好"
     },
     "ok_31d947": {
+        "message": "好"
+    },
+    "ok_4593e0": {
         "message": "好"
     },
     "ok_47e119": {
@@ -4460,6 +4679,9 @@
     "open_a_tab_in_split_view": {
         "message": "以分屏打开标签页。"
     },
+    "open_account_page": {
+        "message": "打开账户页面"
+    },
     "open_as_split": {
         "message": "以分屏打开"
     },
@@ -4561,6 +4783,9 @@
     },
     "open_source_software_d59d8c": {
         "message": "开源软件"
+    },
+    "open_sync_setup_to_see_when_you": {
+        "message": "打开同步设置，查看何时可以完成从头开始。"
     },
     "open_tabs": {
         "message": "打开的标签页"
@@ -4826,7 +5051,16 @@
     "pin_split": {
         "message": "固定分屏"
     },
+    "pin_split_9483bf": {
+        "message": "固定分屏"
+    },
     "pin_tab": {
+        "message": "固定标签页"
+    },
+    "pin_tab_5af6b9": {
+        "message": "固定标签页"
+    },
+    "pin_tabs": {
         "message": "固定标签页"
     },
     "pink": {
@@ -5054,6 +5288,9 @@
     "reader_view_is_unavailable_on_this_page": {
         "message": "无法在此网页使用阅读模式"
     },
+    "ready_to_start_over": {
+        "message": "可以从头开始了"
+    },
     "reauthenticate": {
         "message": "重新验证身份"
     },
@@ -5089,6 +5326,9 @@
     },
     "redo_75047e": {
         "message": "重做"
+    },
+    "redo_8fbe30": {
+        "message": "重做%@"
     },
     "redo_the_last_undone_edit": {
         "message": "重做上一次撤销的编辑。"
@@ -5129,6 +5369,9 @@
     "removal": {
         "message": "移除"
     },
+    "removal_options_appear_once_the_device_list": {
+        "message": "设备列表加载完成后，会显示移除选项。"
+    },
     "remove": {
         "message": "移除"
     },
@@ -5151,6 +5394,9 @@
         "message": "移除"
     },
     "remove_from_group": {
+        "message": "从标签组中移除"
+    },
+    "remove_from_group_ac50e6": {
         "message": "从标签组中移除"
     },
     "remove_from_list": {
@@ -5210,6 +5456,9 @@
     "rename_79564a": {
         "message": "重命名"
     },
+    "rename_c3246b": {
+        "message": "重命名"
+    },
     "rename_e2b92b": {
         "message": "重命名…"
     },
@@ -5217,6 +5466,9 @@
         "message": "重命名标签组"
     },
     "rename_group_407ce6": {
+        "message": "重命名标签组"
+    },
+    "rename_group_6bf50e": {
         "message": "重命名标签组"
     },
     "rename_selected_profile": {
@@ -5288,10 +5540,19 @@
     "request_approval_from_another_device": {
         "message": "请求另一台设备批准"
     },
+    "request_approved": {
+        "message": "请求已获批准"
+    },
+    "request_declined": {
+        "message": "请求已被拒绝"
+    },
     "request_denied": {
         "message": "请求已被拒绝"
     },
     "request_expired": {
+        "message": "请求已过期"
+    },
+    "request_ran_out": {
         "message": "请求已过期"
     },
     "requires_a_phi_account_and_sign_in": {
@@ -5458,6 +5719,9 @@
     },
     "same_as_general": {
         "message": "与通用设置相同"
+    },
+    "same_code_let_it_join": {
+        "message": "代码相同，让它加入"
     },
     "save": {
         "message": "保存"
@@ -5972,6 +6236,9 @@
     "show_visits_around_this": {
         "message": "显示前后的访问记录"
     },
+    "shows_this_code_on_its_start_over": {
+        "message": "「%@」会在其从头开始页面上或设置 → 同步中显示此代码。仅当它显示的代码相同时，才让它加入。如果代码不同，请先取消，然后在设置 → 同步中拒绝该请求。"
+    },
     "sidebar_media": {
         "message": "迷你播放程序"
     },
@@ -6023,6 +6290,9 @@
     "sign_in_instead": {
         "message": "改为登录"
     },
+    "sign_in_to_continue": {
+        "message": "登录以继续"
+    },
     "sign_in_to_phi_or_continue_as": {
         "message": "迁移前请先登录 Phi，或以访客身份继续。"
     },
@@ -6037,6 +6307,9 @@
     },
     "sign_in_to_use_phi_ai": {
         "message": "登录后即可使用 Phi AI"
+    },
+    "sign_in_with_the_account_you_re": {
+        "message": "请使用你正在为其设置同步的账户登录。"
     },
     "sign_out": {
         "message": "退出登录"
@@ -6124,6 +6397,9 @@
     },
     "some_synced_data_couldn_t_be_read": {
         "message": "部分同步数据无法读取"
+    },
+    "someone_may_have_access_to_your_account": {
+        "message": "可能有人能够访问你的账户。"
     },
     "something_went_wrong": {
         "message": "出了点问题？"
@@ -6223,6 +6499,21 @@
     },
     "start_migration": {
         "message": "开始迁移"
+    },
+    "start_over_again": {
+        "message": "再次从头开始"
+    },
+    "start_over_pending": {
+        "message": "正在等待从头开始"
+    },
+    "start_over_requested": {
+        "message": "已请求从头开始"
+    },
+    "start_over_without_the_old_data": {
+        "message": "要不保留旧数据，从头开始吗？"
+    },
+    "start_over_without_the_old_data_cae731": {
+        "message": "不保留旧数据，从头开始"
     },
     "starting_restore": {
         "message": "正在开始恢复…"
@@ -6419,6 +6710,9 @@
     "that_export_is_no_longer_available_try": {
         "message": "该导出已不再可用。请再试一次以请求新的导出。"
     },
+    "that_mac_can_now_set_up_sync": {
+        "message": "那台 Mac 现在可以设置同步了。没有删除任何内容。"
+    },
     "that_request_already_expired": {
         "message": "该请求已过期。"
     },
@@ -6461,6 +6755,9 @@
     "the_data_export_service_is_temporarily_unavailable": {
         "message": "数据导出服务暂时不可用。请稍后再试。"
     },
+    "the_data_stored_for_this_account_on": {
+        "message": "为此账户存储在同步服务器上的数据将被删除。这些数据无法恢复。"
+    },
     "the_deletion_service_is_temporarily_unavailable_please": {
         "message": "删除服务暂时不可用。请稍后再试。"
     },
@@ -6471,7 +6768,7 @@
         "message": "结束日期不能早于开始日期。"
     },
     "the_folder_and_its_contents_will_be": {
-        "message": "此文件夹及其内容将被删除。此操作无法撤销。"
+        "message": "此文件夹及其内容将被删除。"
     },
     "the_folio_folder_could_not_be_read": {
         "message": "无法读取 Folio 文件夹。"
@@ -6535,6 +6832,9 @@
     },
     "the_time_machine_backup_deletion_was_interrupted": {
         "message": "时间机器备份的删除过程已中断。"
+    },
+    "the_waiting_period_is_over_continue_to": {
+        "message": "等待期已结束。点按「继续」即可删除旧的同步数据，并在这台 Mac 上设置同步。"
     },
     "the_website_filter_matches_the_exact_domain": {
         "message": "网站筛选会精确匹配域名。不包括子域名。"
@@ -6623,6 +6923,9 @@
     "this_finishes_the_reset_you_confirmed_earlier": {
         "message": "这将完成你之前确认的重置：这台 Mac 会从同步中移除，为此账户存储的所有同步数据都会被删除。你的本地浏览数据会保留在这台 Mac 上。"
     },
+    "this_is_only_possible_when_every_mac": {
+        "message": "只有当每一台设置了同步的 Mac 都已 30 天未使用时，才能这样做。"
+    },
     "this_is_the_last_device_set_up": {
         "message": "这是最后一台设置了同步的设备。你可以将其移除并删除为此账户存储的所有同步数据，或者先在另一台设备上设置同步。"
     },
@@ -6667,6 +6970,9 @@
     },
     "this_replaces_the_phi_user_data_folder": {
         "message": "这会用归档替换 Phi 用户数据文件夹，并重启 Phi。请先保存你的工作。"
+    },
+    "this_request_ran_out_you_can_start": {
+        "message": "此请求已过期。你可以再次从头开始。"
     },
     "this_request_timed_out_you_can_try": {
         "message": "此请求已超时。你可以重试。"
@@ -6851,6 +7157,9 @@
     "try_again_ba7845": {
         "message": "重试"
     },
+    "try_again_e38f62": {
+        "message": "重试"
+    },
     "try_again_fe49b5": {
         "message": "重试"
     },
@@ -6911,11 +7220,17 @@
     "undo_55da45": {
         "message": "撤销"
     },
+    "undo_cb1961": {
+        "message": "撤销%@"
+    },
     "undo_the_last_edit": {
         "message": "撤销上一次编辑。"
     },
     "ungroup": {
         "message": "取消分组"
+    },
+    "ungroup_tabs": {
+        "message": "取消标签页分组"
     },
     "uninstall": {
         "message": "卸载"
@@ -6979,6 +7294,12 @@
     },
     "unpin_split_417f2c": {
         "message": "取消固定分屏"
+    },
+    "unpin_split_7d0974": {
+        "message": "取消固定分屏"
+    },
+    "unpin_tab": {
+        "message": "取消固定标签页"
     },
     "unsigned": {
         "message": "未签名"
@@ -7196,6 +7517,9 @@
     "wants_to_control_phi_browser": {
         "message": "「%@」想要控制 Phi Browser"
     },
+    "was_that_you": {
+        "message": "这是你本人的操作吗？"
+    },
     "we_found_profiles_on_this_mac_and": {
         "message": "我们在这台 Mac 和你的账户中发现了无法自动匹配的个人资料。请选取每个本地个人资料所属的账户个人资料。"
     },
@@ -7268,6 +7592,9 @@
     "yellow": {
         "message": "黄色"
     },
+    "yes_let_that_mac_join": {
+        "message": "是，让那台 Mac 加入"
+    },
     "yesterday": {
         "message": "昨天"
     },
@@ -7289,6 +7616,12 @@
     "you_already_migrated_from_for_this_account": {
         "message": "你已经用此账号从 %@ 迁移过。再次迁移会创建第二套个人资料和空间，而不会更新第一套。"
     },
+    "you_can_finish_starting_over_from": {
+        "message": "从 %@ 起，你可以完成从头开始。"
+    },
+    "you_can_finish_starting_over_on_this": {
+        "message": "从 %@ 起，你可以在这台 Mac 上完成从头开始。在你完成之前，不会删除任何内容。在此之前上线的任何设置了同步的 Mac，都会询问这是否是你本人的操作。"
+    },
     "you_have_more_than_one_profile_so": {
         "message": "你有多个个人资料，因此每个个人资料各自管理自己的设置。"
     },
@@ -7297,6 +7630,9 @@
     },
     "you_ll_return_to_the_sign_in": {
         "message": "你将返回登录界面。"
+    },
+    "you_ll_sign_in_again_to_confirm": {
+        "message": "你需要重新登录，以确认是你本人。"
     },
     "you_re_using_phi_without_signing_in": {
         "message": "你正在以访客身份使用 Phi"

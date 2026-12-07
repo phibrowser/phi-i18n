@@ -7,6 +7,30 @@
         "message": "A deletion request for this account is already being processed. You will receive an email receipt once the deletion is complete.\n\nPhi will now sign you out, remove its data from this Mac, and quit.",
         "description": "Location: Browser. Account deletion - Text shown when a previous deletion request is already running server-side; the finalize confirmation comes next, as after a submission"
     },
+    "a_mac_asked_to_start_sync_over": {
+        "message": "A Mac asked to start sync over",
+        "description": "Location: Browser. Settings → Sync - title of the banner shown while another Mac's request to delete the account's sync data and start over is pending"
+    },
+    "a_mac_set_up_for_sync_is": {
+        "message": "A Mac set up for sync is still in use",
+        "description": "Location: Browser. Sync setup - title shown when the request to start over was refused because a Mac set up for sync was used recently"
+    },
+    "a_mac_set_up_for_sync_let": {
+        "message": "A Mac set up for sync let this Mac join. Nothing was deleted. Continue setup to finish.",
+        "description": "Location: Browser. Settings → Sync - detail of the request approved row; Continue setup opens sync setup, which finishes joining the account"
+    },
+    "a_mac_set_up_for_sync_was": {
+        "message": "A Mac set up for sync was used on %@. Use that Mac to approve this one, or remove it there.",
+        "description": "Location: Browser. Sync setup - shown when the request to start over was refused because a Mac set up for sync was used recently; %@ is the date and time it was last used"
+    },
+    "a_mac_set_up_for_sync_was_9f1b1f": {
+        "message": "A Mac set up for sync was used recently. Use that Mac to approve this one, or remove it there.",
+        "description": "Location: Browser. Sync setup - shown when the request to start over was refused because a Mac set up for sync was used recently and the time is unknown"
+    },
+    "a_mac_set_up_for_sync_will": {
+        "message": "A Mac set up for sync will ask whether this was you and show this code. Let this Mac join there only if the codes are the same.",
+        "description": "Location: Browser. Shown above the verification code of this Mac's pending request to start sync over, on the setup waiting and ready pages and in Settings → Sync"
+    },
     "a_migration_is_already_running_try_again": {
         "message": "A migration is already running. Try again when it has finished.",
         "description": "Location: Browser. Browser migration wizard - shown after Start when another migration run is still in progress"
@@ -91,6 +115,14 @@
         "message": "Add as new",
         "description": "Location: Browser. Sync setup Space matching - picker option that adds this Space to the account as a new Space"
     },
+    "add_bookmark": {
+        "message": "Add Bookmark",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after adding a bookmark"
+    },
+    "add_bookmarks": {
+        "message": "Add Bookmarks",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after bookmarking several selected tabs and bookmarks at once"
+    },
     "add_bottom": {
         "message": "Add Bottom",
         "description": "Location: Browser. Drop-zone hint shown when dragging a tab over the bottom edge of a split to add a row there"
@@ -106,6 +138,10 @@
     "add_filter": {
         "message": "Add Filter…",
         "description": "Location: Browser. Choose rule sets sheet - Button opening the sheet that adds a custom filter list"
+    },
+    "add_folder": {
+        "message": "Add Folder",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after creating a bookmark folder"
     },
     "add_here": {
         "message": "Add Here",
@@ -206,6 +242,10 @@
     "add_to_group": {
         "message": "Add to Group",
         "description": "Location: Browser. Tab context menu - Submenu to add this tab to an existing tab group"
+    },
+    "add_to_group_49ebff": {
+        "message": "Add to Group",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after adding tabs to an existing tab group"
     },
     "add_top": {
         "message": "Add Top",
@@ -611,6 +651,22 @@
         "message": "Another device has joined this account since, so nothing was deleted. You can remove this Mac from sync instead.",
         "description": "Location: Browser. Reset sync - error shown when the server refused the reset because another device joined the account in the meantime"
     },
+    "another_mac_already_asked": {
+        "message": "Another Mac already asked",
+        "description": "Location: Browser. Sync setup - title shown when another Mac already asked to start sync over for this account"
+    },
+    "another_mac_already_asked_to_start_over": {
+        "message": "Another Mac already asked to start over. It can finish from %1$@; if it never does, you can ask again from %2$@.",
+        "description": "Location: Browser. Sync setup - shown when another Mac already asked to start sync over; %1$@ is when that Mac can finish, %2$@ is when this Mac can ask again (7 days later)"
+    },
+    "another_mac_already_asked_to_start_over_db0d37": {
+        "message": "Another Mac already asked to start over. Try again later.",
+        "description": "Location: Browser. Sync setup - shown when another Mac already asked to start sync over and its date is unknown"
+    },
+    "another_mac_declined_this_request": {
+        "message": "Another Mac declined this request.",
+        "description": "Location: Browser. Sync setup - shown when a Mac set up for sync declined this Mac's request to start over"
+    },
     "answer_for": {
         "message": "Answer for",
         "description": "Location: Browser. CDP consent - label of the top summary row once the answer has been retargeted onto a process that launched the agent, replacing the \"Agent\" label"
@@ -683,6 +739,10 @@
         "message": "Approve an agent request for 10 minutes or always and it will appear here.",
         "description": "Location: Browser. Approvals sheet - empty state hint"
     },
+    "approve_bcbf2b": {
+        "message": "Approve",
+        "description": "Location: Browser. Settings → Sync - banner button that lets the Mac that asked to start sync over join instead; nothing is deleted"
+    },
     "aqua": {
         "message": "Aqua",
         "description": "Location: Browser. Aqua theme color name"
@@ -734,6 +794,26 @@
     "ask_every_time": {
         "message": "Ask every time",
         "description": "Location: Browser. Special target in the URL rule Space picker: prompt for a Space on each match"
+    },
+    "asked_on_to_delete_the_sync_data": {
+        "message": "“%1$@” (%2$@) asked on %3$@ to delete the sync data stored for this account and start sync over. That Mac can delete it from %4$@.\n\nChoose Yes only if you asked for this on that Mac: that Mac then gets access to your synced data, and nothing is deleted. If you don’t recognize this Mac, choose No.",
+        "description": "Location: Browser. Alert text on a Mac set up for sync when another Mac asked to start sync over; %1$@ is the requesting Mac's name, %2$@ its platform such as macOS, %3$@ the date and time it asked, %4$@ the date and time from which that Mac can delete the account's sync data"
+    },
+    "asked_on_to_delete_this_account_s": {
+        "message": "“%1$@” (%2$@) asked on %3$@ to delete this account’s sync data and start over. That Mac can delete it from %4$@. Approve only if you asked for this on that Mac: that Mac then gets access to your synced data.",
+        "description": "Location: Browser. Settings → Sync - detail of the start over request banner; %1$@ is the requesting Mac's name, %2$@ its platform such as macOS, %3$@ the date and time it asked, %4$@ the date and time from which that Mac can delete the account's sync data"
+    },
+    "asked_to_start_sync_over_and_the": {
+        "message": "“%@” asked to start sync over, and the time to let it join from this Mac has passed. If that was not you, decline now to keep your synced data. If it was you and you want to keep your data, cancel the request on that Mac, then set up sync there again and approve it in Settings → Sync on this Mac.",
+        "description": "Location: Browser. Alert text on a Mac set up for sync when another Mac's request to start sync over is past its date and can no longer be approved; %@ is the requesting Mac's name"
+    },
+    "asked_to_start_sync_over_answer_above": {
+        "message": "Asked to start sync over. Answer above.",
+        "description": "Location: Browser. Settings → Sync - note on the waiting-for-approval row of a Mac that asked to start sync over; the banner above has the Approve and Decline buttons"
+    },
+    "asked_to_start_sync_over_it_can": {
+        "message": "“%@” asked to start sync over. It can no longer join from here. Decline if this was not you.",
+        "description": "Location: Browser. Settings → Sync - detail of the start over request banner once the request is past its date and can only be declined; %@ is the requesting Mac's name"
     },
     "assign": {
         "message": "Assign",
@@ -814,6 +894,10 @@
     "back_3ac993": {
         "message": "Back",
         "description": "Location: Browser. OOBE navigation - Button to return to the previous step"
+    },
+    "back_3d0bd6": {
+        "message": "Back",
+        "description": "Location: Browser. Sync setup - button on the start over pages that returns to the choice of how this Mac joins the account"
     },
     "back_6817d2": {
         "message": "Back",
@@ -1143,6 +1227,14 @@
         "message": "Can't Import Browser Data",
         "description": "Location: Browser. Import browser data - Alert title when import is invoked from an incognito window or the Incognito Space"
     },
+    "can_t_redo_it_changed_since_then": {
+        "message": "Can't redo %@. It changed since then.",
+        "description": "Location: Browser. Space Undo toast - A redo could not run because its tabs or bookmarks changed; %@ is the action name, such as Close Tab"
+    },
+    "can_t_undo_it_changed_since_then": {
+        "message": "Can't undo %@. It changed since then.",
+        "description": "Location: Browser. Space Undo toast - An undo could not run because its tabs or bookmarks changed; %@ is the action name, such as Close Tab"
+    },
     "cancel": {
         "message": "Cancel",
         "description": "Location: Browser. Account data export - Button abandoning verification without cancelling a server task"
@@ -1198,6 +1290,10 @@
     "cancel_5b5aee": {
         "message": "Cancel",
         "description": "Location: Browser. Editor - Cancel button title"
+    },
+    "cancel_5b9b53": {
+        "message": "Cancel",
+        "description": "Location: Browser. Sync setup - button that stops waiting for the fresh sign-in and returns to the start over explanation"
     },
     "cancel_631f16": {
         "message": "Cancel",
@@ -1343,6 +1439,14 @@
         "message": "Cancel",
         "description": "Location: Browser. History - Close the restore destination sheet without restoring"
     },
+    "cancel_fce0ec": {
+        "message": "Cancel",
+        "description": "Location: Browser. Button of the code step that closes it without answering; the request stays in Settings → Sync"
+    },
+    "cancel_request": {
+        "message": "Cancel request",
+        "description": "Location: Browser. Button that withdraws this Mac's pending request to start sync over, on the setup waiting page and in Settings → Sync"
+    },
     "canceled": {
         "message": "Canceled",
         "description": "Location: Browser. Download item row - Status label when download was cancelled"
@@ -1383,6 +1487,10 @@
         "message": "Change Folder Icon",
         "description": "Location: Browser. Bookmark folder icon picker - Accessibility label and help text for choosing a folder icon"
     },
+    "change_group_color": {
+        "message": "Change Group Color",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after changing a tab group's color"
+    },
     "change_icon": {
         "message": "Change Icon…",
         "description": "Location: Browser. Spaces menu - opens the icon/emoji picker below the active Space's icon"
@@ -1402,6 +1510,10 @@
     "change_icon_78ac45": {
         "message": "Change Icon…",
         "description": "Location: Browser. Opens the icon/emoji picker for a Space"
+    },
+    "change_icon_7c7e9b": {
+        "message": "Change Icon",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after changing a bookmark folder's icon"
     },
     "change_pinned_tab_scope": {
         "message": "Change Pinned Tab Scope?",
@@ -1459,6 +1571,10 @@
         "message": "Change Theme",
         "description": "Location: Browser. Spaces context menu - Change Theme submenu title"
     },
+    "change_your_password_and_review_your_signed": {
+        "message": "Change your password and review your signed-in devices.",
+        "description": "Location: Browser. Text under the warning shown after the user declined a request to start sync over that they did not make"
+    },
     "changes_from_to": {
         "message": "%1$@ changes from %2$@ to %3$@",
         "description": "Location: Browser. Sync setup review - VoiceOver label for one changed value; %1$@ is the field name, %2$@ the value on this Mac, %3$@ the account value"
@@ -1487,6 +1603,10 @@
         "message": "Check for Update...",
         "description": "Location: Browser. Phi menu - Menu item text when no update operation is active"
     },
+    "check_the_code": {
+        "message": "Check the code",
+        "description": "Location: Browser. Title of the step after Yes on another Mac's request to start sync over: compare the verification code with the one that Mac shows"
+    },
     "check_the_document_for_spelling_errors": {
         "message": "Check the document for spelling errors.",
         "description": "Location: Browser. Shortcuts settings - Description of the checkDocument command"
@@ -1506,6 +1626,10 @@
     "checking_sync_status": {
         "message": "Checking sync status…",
         "description": "Location: Browser. Sync status not yet known"
+    },
+    "checking_which_devices_are_set_up_for": {
+        "message": "Checking which devices are set up for sync…",
+        "description": "Location: Browser. Sync settings - Removal section while the device list is loading; no removal is offered until it loads"
     },
     "choose": {
         "message": "Choose",
@@ -1739,6 +1863,14 @@
         "message": "Close",
         "description": "Location: Browser. Tab context menu - Menu item to close the selected tab"
     },
+    "close_743cea": {
+        "message": "Close",
+        "description": "Location: Browser. Button that closes an alert about another Mac's request to start sync over"
+    },
+    "close_937694": {
+        "message": "Close",
+        "description": "Location: Browser. Sync setup - button that closes the window and keeps the pending request to start sync over"
+    },
     "close_9f9dbb": {
         "message": "Close",
         "description": "Location: Browser. Peek popup panel - Tooltip of the button that closes the floating page preview and its page"
@@ -1823,6 +1955,10 @@
         "message": "Close Tab",
         "description": "Location: Browser. Shortcuts settings - Command title for closing the current tab"
     },
+    "close_tab_dfa4db": {
+        "message": "Close Tab",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after closing one tab"
+    },
     "close_tab_f52cc8": {
         "message": "Close Tab",
         "description": "Location: Browser. Search Tabs - Close open tab button tooltip"
@@ -1834,6 +1970,10 @@
     "close_tabs": {
         "message": "Close Tabs",
         "description": "Location: Browser. Tab multi-selection context menu - close all selected tabs"
+    },
+    "close_tabs_0bb152": {
+        "message": "Close Tabs",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after closing several tabs"
     },
     "close_tabs_above": {
         "message": "Close Tabs Above",
@@ -2087,13 +2227,25 @@
         "message": "Continue",
         "description": "Location: Browser. Start sync setup"
     },
+    "continue_2bcbb5": {
+        "message": "Continue",
+        "description": "Location: Browser. Settings → Sync - button on the ready to start over row; opens sync setup, which deletes the account's old sync data and continues with setting up sync on this Mac"
+    },
     "continue_34b76e": {
         "message": "Continue",
         "description": "Location: Browser. Sync setup method step - button that moves on from choosing how this Mac syncs"
     },
+    "continue_dc162c": {
+        "message": "Continue",
+        "description": "Location: Browser. Sync setup - button on the start over explanation page that starts the fresh sign-in"
+    },
     "continue_setup": {
         "message": "Continue setup",
         "description": "Location: Browser. Reopen sync setup with fresh account data"
+    },
+    "continue_setup_d245": {
+        "message": "Continue setup",
+        "description": "Location: Browser. Settings → Sync - button on the request approved row; opens sync setup, which finishes joining the account"
     },
     "control_media_playing_in_background_tabs_from": {
         "message": "Control media playing in background tabs from the sidebar.",
@@ -2299,13 +2451,29 @@
         "message": "Couldn't be imported",
         "description": "Location: Browser. Browser migration wizard - shown when a migrated Profile's browser-data import came back failed: against its history, cookies and extensions rows in the detail grid, and as the outcome of the promoted failure"
     },
+    "couldn_t_cancel_the_request_check_your": {
+        "message": "Couldn’t cancel the request. Check your connection and try again.",
+        "description": "Location: Browser. Error shown when withdrawing this Mac's pending request to start sync over failed, on the setup waiting page and in Settings → Sync"
+    },
     "couldn_t_change_memory_collection": {
         "message": "Couldn’t Change Memory Collection",
         "description": "Location: Browser. Website menus - Error title when saving the website memory collection setting fails"
     },
+    "couldn_t_check_which_devices_are_set": {
+        "message": "Couldn’t check which devices are set up for sync",
+        "description": "Location: Browser. Sync settings - Removal section while the device list failed to load; no removal is offered until it loads"
+    },
     "couldn_t_clear_history": {
         "message": "Couldn't clear history: %@",
         "description": "Location: Browser. History - Clear History failed"
+    },
+    "couldn_t_confirm_a_recent_sign_in": {
+        "message": "Couldn’t confirm a recent sign-in. Try again in a few minutes.",
+        "description": "Location: Browser. Sync setup - error shown when the sync server still did not accept the fresh sign-in after signing in twice"
+    },
+    "couldn_t_confirm_your_sign_in_try": {
+        "message": "Couldn’t confirm your sign-in. Try again.",
+        "description": "Location: Browser. Sync setup - error on the start over explanation page when the fresh sign-in did not complete"
     },
     "couldn_t_connect_to_sync_check_your": {
         "message": "Couldn’t connect to sync. Check your connection and try again.",
@@ -2415,6 +2583,10 @@
         "message": "Couldn't save this page",
         "description": "Location: Browser. Folio - Toast shown when nothing could be written to the destination folder"
     },
+    "couldn_t_send_the_request_to_start": {
+        "message": "Couldn’t send the request to start over. Try again.",
+        "description": "Location: Browser. Sync setup - error shown when the request to start sync over could not be sent or was not accepted"
+    },
     "couldn_t_set_up_a_profile_for": {
         "message": "Couldn’t set up a profile for sync yet. Trying again automatically.",
         "description": "Location: Browser. Sync settings - line under Sync paused after setting up a browser profile for sync failed in a way that is retried on its own"
@@ -2422,6 +2594,10 @@
     "couldn_t_start_guest_mode": {
         "message": "Couldn’t start Guest Mode",
         "description": "Location: Browser. Guest mode - Alert title when authenticated credentials could not be cleared"
+    },
+    "couldn_t_start_sync_over_try_again": {
+        "message": "Couldn’t start sync over. Try again.",
+        "description": "Location: Browser. Sync setup - error shown when deleting the account's sync data at the end of the waiting period failed"
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "Couldn’t start sync. Try again later.",
@@ -2563,6 +2739,10 @@
         "message": "%d days ago",
         "description": "Location: Browser. Download item row - Relative time showing days since download completed"
     },
+    "decline": {
+        "message": "Decline",
+        "description": "Location: Browser. Settings → Sync - banner button that declines another Mac's request to start sync over"
+    },
     "decrease_the_zoom_level_of_the_current": {
         "message": "Decrease the zoom level of the current page.",
         "description": "Location: Browser. Shortcuts settings - Description of the zoomOut command"
@@ -2647,6 +2827,10 @@
         "message": "Delete %d Bookmark?",
         "description": "Location: Browser. Bookmark multi-selection delete confirmation title"
     },
+    "delete_bookmark_e9cb03": {
+        "message": "Delete Bookmark",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after deleting one bookmark or folder"
+    },
     "delete_bookmark_f13d41": {
         "message": "Delete %d Bookmark",
         "description": "Location: Browser. Tab multi-selection context menu - delete selected bookmark"
@@ -2654,6 +2838,10 @@
     "delete_bookmarks": {
         "message": "Delete %d Bookmarks?",
         "description": "Location: Browser. Bookmark multi-selection delete confirmation title"
+    },
+    "delete_bookmarks_1cadc3": {
+        "message": "Delete Bookmarks",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after deleting several bookmarks"
     },
     "delete_bookmarks_93bf2f": {
         "message": "Delete %d Bookmarks",
@@ -2738,6 +2926,10 @@
     "delete_space_601a1a": {
         "message": "Delete Space…",
         "description": "Location: Browser. Spaces menu - Delete the active Space"
+    },
+    "delete_space_b2246f": {
+        "message": "Delete Space",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after deleting a Space"
     },
     "delete_space_be8bb0": {
         "message": "Delete Space…",
@@ -2862,6 +3054,10 @@
     "dismiss_d97b3f": {
         "message": "Dismiss",
         "description": "Location: Browser. Shortcuts settings - Dismiss a shortcut recording message"
+    },
+    "dismiss_df320a": {
+        "message": "Dismiss",
+        "description": "Location: Browser. Settings → Sync - button that removes the row of a request to start sync over that ended on the server (declined, ran out or refused)"
     },
     "dismiss_fdb5c6": {
         "message": "Dismiss",
@@ -3090,6 +3286,10 @@
     "edit_bookmark": {
         "message": "Edit Bookmark",
         "description": "Location: Browser. Bookmark editor - Title of the sheet to edit a bookmark"
+    },
+    "edit_bookmark_1100e8": {
+        "message": "Edit Bookmark",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after changing a bookmark's address, or several of its fields at once in the Edit Bookmark dialog"
     },
     "edit_bookmark_9619a3": {
         "message": "Edit Bookmark",
@@ -3586,6 +3786,10 @@
     "finish_signing_in_in_your_browser": {
         "message": "Finish signing in in your browser",
         "description": "Location: Browser. Waiting view title shown during sign-in process in onboarding"
+    },
+    "finish_signing_in_in_your_browser_this": {
+        "message": "Finish signing in in your browser. This window continues when you’re done.",
+        "description": "Location: Browser. Sync setup - message shown while the user completes a fresh sign-in in the browser before asking to start over"
     },
     "finish_signing_out_in_your_browser": {
         "message": "Finish signing out in your browser.",
@@ -4107,6 +4311,10 @@
         "message": "Group Tab",
         "description": "Location: Browser. Shortcuts settings - Command title for changing the current tab's group"
     },
+    "group_tabs": {
+        "message": "Group Tabs",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after putting tabs in a new tab group"
+    },
     "group_tabs_opened_from_links": {
         "message": "Group tabs opened from links",
         "description": "Location: Browser. Advanced settings - Toggle for putting a link the user opens in a new tab into a tab group with the page it was opened from"
@@ -4306,6 +4514,10 @@
     "idle": {
         "message": "idle",
         "description": "Location: Browser. Agent console - status pill when no task is actively running"
+    },
+    "if_a_mac_set_up_for_sync": {
+        "message": "If a Mac set up for sync comes online before then, it’s asked whether this was you.",
+        "description": "Location: Browser. Sync setup - start over explanation, fifth statement: other Macs are asked first"
     },
     "if_you_allow_every_agent_that_connects": {
         "message": "If you allow, every agent that connects gets full control without asking you. Reverse it anytime in Settings ▸ Developer.",
@@ -4659,6 +4871,10 @@
         "message": "Layout selection",
         "description": "Location: Browser. Onboarding layout selection - Page title"
     },
+    "learn_more": {
+        "message": "Learn more",
+        "description": "Location: Browser. Sync setup - link on the start over explanation page; opens the Help Center article about starting over without the old data"
+    },
     "leave_empty_to_use_the_auto_generated": {
         "message": "Leave empty to use the auto-generated name.",
         "description": "Location: Browser. Tab group rename alert - Hint that empty title clears to auto-name"
@@ -4967,6 +5183,22 @@
         "message": "Move",
         "description": "Location: Browser. Screenshot editor - Undo action for moving an annotation"
     },
+    "move_bookmark": {
+        "message": "Move Bookmark",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving or reordering one bookmark or folder"
+    },
+    "move_bookmark_to_space": {
+        "message": "Move Bookmark to Space",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving a bookmark or folder to another Space"
+    },
+    "move_bookmarks": {
+        "message": "Move Bookmarks",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving several bookmarks"
+    },
+    "move_bookmarks_to_space": {
+        "message": "Move Bookmarks to Space",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving several bookmarks to another Space"
+    },
     "move_focus_to_an_open_popup": {
         "message": "Move focus to an open popup.",
         "description": "Location: Browser. Shortcuts settings - Description of the focusPopup command"
@@ -4986,6 +5218,10 @@
     "move_focus_to_the_previous_tab_group": {
         "message": "Move focus to the previous tab group.",
         "description": "Location: Browser. Shortcuts settings - Description of the previousTabGroup command"
+    },
+    "move_group": {
+        "message": "Move Group",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after dragging a tab group to another place in the tab list"
     },
     "move_pane": {
         "message": "Move Pane",
@@ -5007,6 +5243,10 @@
         "message": "Move Focused Pane Up",
         "description": "Location: Browser. Tab context menu - Move the focused pane one position up within a stacked split of three or four panes"
     },
+    "move_pinned_tab": {
+        "message": "Move Pinned Tab",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after reordering a pinned tab"
+    },
     "move_sidebar_to_left": {
         "message": "Move Sidebar to Left",
         "description": "Location: Browser. Sidebar context menu - Move vertical tabs to the left window edge"
@@ -5014,6 +5254,14 @@
     "move_sidebar_to_right": {
         "message": "Move Sidebar to Right",
         "description": "Location: Browser. Sidebar context menu - Move vertical tabs to the right window edge"
+    },
+    "move_split": {
+        "message": "Move Split",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after dragging a split to another place in the tab list"
+    },
+    "move_tab": {
+        "message": "Move Tab",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after dragging a tab to another place in the tab list"
     },
     "move_tab_left": {
         "message": "Move Tab Left",
@@ -5027,9 +5275,21 @@
         "message": "Move Tab to New Window",
         "description": "Location: Browser. Shortcuts settings - Command title for moving the current tab to a new window"
     },
+    "move_tab_to_space": {
+        "message": "Move Tab to Space",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving a tab to another Space"
+    },
+    "move_tabs": {
+        "message": "Move Tabs",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after dragging several tabs to another place in the tab list"
+    },
     "move_tabs_to_group": {
         "message": "Move Tabs to Group",
         "description": "Location: Browser. Tab multi-selection context menu - submenu to move selected tabs to an existing tab group"
+    },
+    "move_tabs_to_space": {
+        "message": "Move Tabs to Space",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving several tabs to another Space"
     },
     "move_the_current_tab_one_position_to": {
         "message": "Move the current tab one position to the left.",
@@ -5043,6 +5303,10 @@
         "message": "Move the current tab to a new window.",
         "description": "Location: Browser. Shortcuts settings - Description of the moveTabToWindow command"
     },
+    "move_to_bookmarks": {
+        "message": "Move to Bookmarks",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving tabs, pinned tabs or a tab group into bookmarks"
+    },
     "move_to_group": {
         "message": "Move to Group",
         "description": "Location: Browser. Tab context menu - Submenu to move this tab to another tab group"
@@ -5050,6 +5314,10 @@
     "move_to_new_group": {
         "message": "Move to New Group",
         "description": "Location: Browser. Tab context menu - Move this tab out of its current group into a newly created group"
+    },
+    "move_to_pinned_tabs": {
+        "message": "Move to Pinned Tabs",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving bookmarks or tabs into the pinned tabs"
     },
     "move_to_space": {
         "message": "Move to Space",
@@ -5059,6 +5327,10 @@
         "message": "Move to Space",
         "description": "Location: Browser. Tab context menu - Submenu to move this tab to another Space"
     },
+    "move_to_space_7299ae": {
+        "message": "Move to Space",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving selected tabs and bookmarks to another Space"
+    },
     "move_to_space_885ed6": {
         "message": "Move to Space",
         "description": "Location: Browser. Bookmark context menu - Submenu to move this bookmark or folder to another Space"
@@ -5066,6 +5338,10 @@
     "move_to_space_90b3a5": {
         "message": "Move to Space",
         "description": "Location: Browser. Library Space menu - move items to another Space"
+    },
+    "move_to_tabs": {
+        "message": "Move to Tabs",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving a bookmark into the tab list"
     },
     "move_to_the_next_matching_text_on": {
         "message": "Move to the next matching text on the page.",
@@ -5567,6 +5843,10 @@
         "message": "No History",
         "description": "Location: Browser. History - Empty Visits tab title"
     },
+    "no_it_wasn_t_me": {
+        "message": "No, it wasn’t me",
+        "description": "Location: Browser. Alert button: the user did not ask to start sync over; declines the request"
+    },
     "no_longer_existed": {
         "message": "%lld no longer existed",
         "description": "Location: Browser. History - Records already gone when deleting"
@@ -5711,6 +5991,10 @@
         "message": "Not Now",
         "description": "Location: Browser. General settings - Button that postpones restarting after changing the display language"
     },
+    "not_now_764338": {
+        "message": "Not Now",
+        "description": "Location: Browser. Alert button that closes the start over alert without answering; the request stays in Settings → Sync"
+    },
     "not_now_dbe7ce": {
         "message": "Not Now",
         "description": "Location: Browser. Phi & AI settings - Button that dismisses the Bitwarden extension install suggestion"
@@ -5746,6 +6030,10 @@
     "nothing_is_blocked_until_a_rule_set": {
         "message": "Nothing is blocked until a rule set is downloaded.",
         "description": "Location: Browser. Profile settings - Status line shown when a toggle is on but none of its filter lists has been downloaded"
+    },
+    "nothing_is_deleted_for_48_hours_after": {
+        "message": "Nothing is deleted for 48 hours after you ask. After that, you finish starting over on this Mac.",
+        "description": "Location: Browser. Sync setup - start over explanation, fourth statement: the waiting period before deletion, and that the user comes back to this Mac to finish"
     },
     "nothing_was_created": {
         "message": "Nothing was created.",
@@ -5810,6 +6098,10 @@
     "ok_31d947": {
         "message": "OK",
         "description": "Location: Browser. User data import - Failure alert dismiss button"
+    },
+    "ok_4593e0": {
+        "message": "OK",
+        "description": "Location: Browser. Button that closes the message shown after answering another Mac's request to start sync over"
     },
     "ok_47e119": {
         "message": "OK",
@@ -5947,6 +6239,10 @@
         "message": "Open a tab in Split View.",
         "description": "Location: Browser. Shortcuts settings - Description of the newSplitTab command"
     },
+    "open_account_page": {
+        "message": "Open Account Page",
+        "description": "Location: Browser. Button on the warning shown after declining a request to start sync over; opens the Phi account web page"
+    },
     "open_as_split": {
         "message": "Open as Split",
         "description": "Location: Browser. Tab multi-selection context menu - open the two to four selected items as the panes of one split"
@@ -6082,6 +6378,10 @@
     "open_source_software_d59d8c": {
         "message": "open source software",
         "description": "Location: Browser. About window - Link text to the browser's other open source software credits"
+    },
+    "open_sync_setup_to_see_when_you": {
+        "message": "Open sync setup to see when you can finish starting over.",
+        "description": "Location: Browser. Settings → Sync - detail of the start over pending row when the date is not known yet"
     },
     "open_tabs": {
         "message": "Open Tabs",
@@ -6435,9 +6735,21 @@
         "message": "Pin Split",
         "description": "Location: Browser. Tab context menu - Pin the split that contains this tab"
     },
+    "pin_split_9483bf": {
+        "message": "Pin Split",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after pinning a split"
+    },
     "pin_tab": {
         "message": "Pin Tab",
         "description": "Location: Browser. Shortcuts settings - Command title for pinning or unpinning the current tab"
+    },
+    "pin_tab_5af6b9": {
+        "message": "Pin Tab",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after pinning a tab"
+    },
+    "pin_tabs": {
+        "message": "Pin Tabs",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after pinning several tabs at once"
     },
     "pink": {
         "message": "Pink",
@@ -6739,6 +7051,10 @@
         "message": "Reader View is unavailable on this page",
         "description": "Location: Browser. Reader View - Toast shown when reader extraction could not run at all"
     },
+    "ready_to_start_over": {
+        "message": "Ready to start over",
+        "description": "Location: Browser. Settings → Sync - title of the row shown once the waiting period of this Mac's request to start sync over has ended"
+    },
     "reauthenticate": {
         "message": "Reauthenticate",
         "description": "Location: Browser. Auth reauthentication - Primary action to start Auth0 web authentication"
@@ -6786,6 +7102,10 @@
     "redo_75047e": {
         "message": "Redo",
         "description": "Location: Browser. Shortcuts settings - Command title for redoing the last undone edit"
+    },
+    "redo_8fbe30": {
+        "message": "Redo %@",
+        "description": "Location: Browser. Edit menu - Redo a Space action; %@ is the action name, such as Close Tab"
     },
     "redo_the_last_undone_edit": {
         "message": "Redo the last undone edit.",
@@ -6839,6 +7159,10 @@
         "message": "Removal",
         "description": "Location: Browser. Sync settings - header of the section that removes this Mac from sync"
     },
+    "removal_options_appear_once_the_device_list": {
+        "message": "Removal options appear once the device list loads.",
+        "description": "Location: Browser. Sync settings - hint under the Removal row while the device list failed to load"
+    },
     "remove": {
         "message": "Remove",
         "description": "Location: Browser. Bookmark editor - Remove bookmark button title (CMD+D toggle)"
@@ -6870,6 +7194,10 @@
     "remove_from_group": {
         "message": "Remove from Group",
         "description": "Location: Browser. Tab context menu - Remove this tab from its tab group"
+    },
+    "remove_from_group_ac50e6": {
+        "message": "Remove from Group",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after taking a tab out of its tab group"
     },
     "remove_from_list": {
         "message": "Remove from list",
@@ -6947,6 +7275,10 @@
         "message": "Rename",
         "description": "Location: Browser. Rename button"
     },
+    "rename_c3246b": {
+        "message": "Rename",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after renaming a bookmark or folder"
+    },
     "rename_e2b92b": {
         "message": "Rename...",
         "description": "Location: Browser. Bookmark Rename menu item"
@@ -6958,6 +7290,10 @@
     "rename_group_407ce6": {
         "message": "Rename Group",
         "description": "Location: Browser. Tab group rename alert - Title"
+    },
+    "rename_group_6bf50e": {
+        "message": "Rename Group",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after renaming a tab group"
     },
     "rename_selected_profile": {
         "message": "Rename selected profile",
@@ -7051,6 +7387,14 @@
         "message": "Request approval from another device",
         "description": "Location: Browser. Sync setup - option that asks another signed-in device to approve this one"
     },
+    "request_approved": {
+        "message": "Request approved",
+        "description": "Location: Browser. Settings → Sync - title of the row shown when a Mac set up for sync let this Mac join instead of starting sync over"
+    },
+    "request_declined": {
+        "message": "Request declined",
+        "description": "Location: Browser. Sync setup - title shown when a Mac set up for sync declined this Mac's request to start over"
+    },
     "request_denied": {
         "message": "Request denied",
         "description": "Location: Browser. Sync setup - title shown when another device denied this device's join request"
@@ -7058,6 +7402,10 @@
     "request_expired": {
         "message": "Request expired",
         "description": "Location: Browser. Sync setup - title shown when this device's join request timed out"
+    },
+    "request_ran_out": {
+        "message": "Request ran out",
+        "description": "Location: Browser. Sync setup - title shown when this Mac's request to start over expired before it was finished"
     },
     "requires_a_phi_account_and_sign_in": {
         "message": "Requires a Phi account and sign-in",
@@ -7278,6 +7626,10 @@
     "same_as_general": {
         "message": "Same as General",
         "description": "Location: Browser. Profiles settings - Folio folder shown when the profile has no override and follows the General settings folder"
+    },
+    "same_code_let_it_join": {
+        "message": "Same code, let it join",
+        "description": "Location: Browser. Button of the code step: the requesting Mac shows the same code; lets that Mac join sync"
     },
     "save": {
         "message": "Save",
@@ -7963,6 +8315,10 @@
         "message": "Show Visits Around This",
         "description": "Location: Browser. History - Show visits before and after this one"
     },
+    "shows_this_code_on_its_start_over": {
+        "message": "“%@” shows this code on its start-over page or in Settings → Sync. Let it join only if it shows the same code. If the codes are different, cancel, then decline the request in Settings → Sync.",
+        "description": "Location: Browser. Text of the code step after Yes on another Mac's request to start sync over; %@ is the requesting Mac's name; the code is shown below the text"
+    },
     "sidebar_media": {
         "message": "Mini Player",
         "description": "Location: Browser. General settings - Section title for Mini Player preferences"
@@ -8031,6 +8387,10 @@
         "message": "Sign in instead",
         "description": "Location: Browser. Guest confirmation - Button returning to the sign-in page"
     },
+    "sign_in_to_continue": {
+        "message": "Sign in to continue",
+        "description": "Location: Browser. Sync setup - title shown while the user completes a fresh sign-in in the browser before asking to start over"
+    },
     "sign_in_to_phi_or_continue_as": {
         "message": "Sign in to Phi — or continue as a guest — before migrating.",
         "description": "Location: Browser. Browser migration wizard - shown instead of starting when no account is bound"
@@ -8050,6 +8410,10 @@
     "sign_in_to_use_phi_ai": {
         "message": "Sign in to use Phi AI",
         "description": "Location: Browser. Account-required presentation - Title shown when a Guest opens a Phi AI feature"
+    },
+    "sign_in_with_the_account_you_re": {
+        "message": "Sign in with the account you’re setting up sync for.",
+        "description": "Location: Browser. Sync setup - error on the start over explanation page when the fresh sign-in used a different account"
     },
     "sign_out": {
         "message": "Sign out",
@@ -8166,6 +8530,10 @@
     "some_synced_data_couldn_t_be_read": {
         "message": "Some synced data couldn’t be read",
         "description": "Location: Browser. Sync settings - last sync problem: some data from the account could not be read on this Mac"
+    },
+    "someone_may_have_access_to_your_account": {
+        "message": "Someone may have access to your account.",
+        "description": "Location: Browser. Shown after the user declined a request to start sync over that they did not make"
     },
     "something_went_wrong": {
         "message": "Something went wrong? ",
@@ -8298,6 +8666,26 @@
     "start_migration": {
         "message": "Start Migration",
         "description": "Location: Browser. Browser migration wizard - button starting the migration run"
+    },
+    "start_over_again": {
+        "message": "Start over again",
+        "description": "Location: Browser. Sync setup - button on the expired start over request page that returns to the start over explanation"
+    },
+    "start_over_pending": {
+        "message": "Start over pending",
+        "description": "Location: Browser. Settings → Sync - title of the row shown while this Mac's request to start sync over is pending"
+    },
+    "start_over_requested": {
+        "message": "Start over requested",
+        "description": "Location: Browser. Sync setup - title of the page shown while a request to start sync over waits for its date"
+    },
+    "start_over_without_the_old_data": {
+        "message": "Start over without the old data?",
+        "description": "Location: Browser. Sync setup - title of the page that explains deleting the account's sync data so sync can start over from this Mac"
+    },
+    "start_over_without_the_old_data_cae731": {
+        "message": "Start over without the old data",
+        "description": "Location: Browser. Sync setup - third option on the page that asks how this Mac joins the account, shown when the account exists but no Mac can approve this one; opens the explanation of deleting the account's sync data"
     },
     "starting_restore": {
         "message": "Starting restore...",
@@ -8559,6 +8947,10 @@
         "message": "That export is no longer available. Try again to request a new one.",
         "description": "Location: Browser. Account data export - Error when a previously returned export task has ended without an available download"
     },
+    "that_mac_can_now_set_up_sync": {
+        "message": "That Mac can now set up sync. Nothing was deleted.",
+        "description": "Location: Browser. Shown after the user approved another Mac's request to start sync over"
+    },
     "that_request_already_expired": {
         "message": "That request already expired.",
         "description": "Location: Browser. Devices settings - error shown when approving a request that already expired"
@@ -8615,6 +9007,10 @@
         "message": "The data export service is temporarily unavailable. Please try again later.",
         "description": "Location: Browser. Account data export - Error when the service reports a server error"
     },
+    "the_data_stored_for_this_account_on": {
+        "message": "The data stored for this account on the sync server will be deleted. It can’t be recovered.",
+        "description": "Location: Browser. Sync setup - start over explanation, first statement: what is deleted and that it is permanent"
+    },
     "the_deletion_service_is_temporarily_unavailable_please": {
         "message": "The deletion service is temporarily unavailable. Please try again later.",
         "description": "Location: Browser. Account deletion - Error when the deletion service reports a server error"
@@ -8628,7 +9024,7 @@
         "description": "Location: Browser. History - Invalid custom date range"
     },
     "the_folder_and_its_contents_will_be": {
-        "message": "The folder and its contents will be deleted. This action cannot be undone.",
+        "message": "The folder and its contents will be deleted.",
         "description": "Location: Browser. Bookmark folder deletion - Confirmation message when deleting a single folder containing items"
     },
     "the_folio_folder_could_not_be_read": {
@@ -8714,6 +9110,10 @@
     "the_time_machine_backup_deletion_was_interrupted": {
         "message": "The Time Machine backup deletion was interrupted.",
         "description": "Location: Browser. Help menu - Time Machine backup deletion error when the deletion progress ends without a result"
+    },
+    "the_waiting_period_is_over_continue_to": {
+        "message": "The waiting period is over. Continue to delete the old sync data and set up sync on this Mac.",
+        "description": "Location: Browser. Settings → Sync - detail of the ready to start over row; Continue opens sync setup, which deletes the account's sync data and then sets up sync on this Mac"
     },
     "the_website_filter_matches_the_exact_domain": {
         "message": "The website filter matches the exact domain. Subdomains aren't included.",
@@ -8831,6 +9231,10 @@
         "message": "This finishes the reset you confirmed earlier: this Mac is removed from sync and all sync data stored for this account is deleted. Your local browsing data stays on this Mac.",
         "description": "Location: Browser. Confirmation before Set up sync again finishes an account reset the user confirmed earlier but that did not complete"
     },
+    "this_is_only_possible_when_every_mac": {
+        "message": "This is only possible when every Mac set up for sync has been unused for 30 days.",
+        "description": "Location: Browser. Sync setup - start over explanation, second statement: the inactivity condition"
+    },
     "this_is_the_last_device_set_up": {
         "message": "This is the last device set up for sync. You can remove it and delete all sync data stored for this account, or set up sync on another device first.",
         "description": "Location: Browser. Remove this device from sync - note shown when this is the account's last device, introducing the option to delete all sync data"
@@ -8890,6 +9294,10 @@
     "this_replaces_the_phi_user_data_folder": {
         "message": "This replaces the Phi user data folder with the archive and restarts Phi. Save your work first.",
         "description": "Location: Browser. User data import - Confirmation alert body warning data replacement and relaunch"
+    },
+    "this_request_ran_out_you_can_start": {
+        "message": "This request ran out. You can start over again.",
+        "description": "Location: Browser. Sync setup - shown when this Mac's request to start over expired before it was finished"
     },
     "this_request_timed_out_you_can_try": {
         "message": "This request timed out. You can try again.",
@@ -9135,6 +9543,10 @@
         "message": "Try Again",
         "description": "Location: Browser. Guest migration - Button that retries migration for the journal-bound account"
     },
+    "try_again_e38f62": {
+        "message": "Try again",
+        "description": "Location: Browser. Sync setup - button on a start over error page that retries the request"
+    },
     "try_again_fe49b5": {
         "message": "Try Again",
         "description": "Location: Browser. History - Retry a failed load"
@@ -9215,6 +9627,10 @@
         "message": "Undo",
         "description": "Location: Browser. Shortcuts settings - Command title for undoing the last edit"
     },
+    "undo_cb1961": {
+        "message": "Undo %@",
+        "description": "Location: Browser. Edit menu - Undo a Space action; %@ is the action name, such as Close Tab"
+    },
     "undo_the_last_edit": {
         "message": "Undo the last edit.",
         "description": "Location: Browser. Shortcuts settings - Description of the undo command"
@@ -9222,6 +9638,10 @@
     "ungroup": {
         "message": "Ungroup",
         "description": "Location: Browser. Tab group context menu - Dissolve the group, keeping the tabs"
+    },
+    "ungroup_tabs": {
+        "message": "Ungroup Tabs",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after ungrouping a tab group"
     },
     "uninstall": {
         "message": "Uninstall",
@@ -9306,6 +9726,14 @@
     "unpin_split_417f2c": {
         "message": "Unpin Split",
         "description": "Location: Browser. Tab context menu - Remove the pin from a live split"
+    },
+    "unpin_split_7d0974": {
+        "message": "Unpin Split",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after unpinning a split"
+    },
+    "unpin_tab": {
+        "message": "Unpin Tab",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after unpinning a tab"
     },
     "unsigned": {
         "message": "unsigned",
@@ -9595,6 +10023,10 @@
         "message": "“%@” wants to control Phi Browser",
         "description": "Location: Browser. CDP consent - title"
     },
+    "was_that_you": {
+        "message": "Was that you?",
+        "description": "Location: Browser. Alert title on a Mac set up for sync when another Mac has asked to delete the account's sync data and start sync over"
+    },
     "we_found_profiles_on_this_mac_and": {
         "message": "We found profiles on this Mac and on your account that we couldn’t match automatically. Pick which account profile each local profile belongs to.",
         "description": "Location: Browser. Sync setup profile matching - explanation above the list of profiles to match"
@@ -9691,6 +10123,10 @@
         "message": "Yellow",
         "description": "Location: Browser. Tab Groups - color name shown in auto-named group title and color picker"
     },
+    "yes_let_that_mac_join": {
+        "message": "Yes, let that Mac join",
+        "description": "Location: Browser. Alert button: the request to start sync over was the user's own; approves the requesting Mac so it joins sync and nothing is deleted"
+    },
     "yesterday": {
         "message": "Yesterday",
         "description": "Location: Browser. Download item row - Relative time when download completed yesterday"
@@ -9719,6 +10155,14 @@
         "message": "You already migrated from %@ for this account. Migrating again creates a second set of Profiles and Spaces — it doesn't update the first.",
         "description": "Location: Browser. Browser migration wizard - stated before Start that a run would be a second migration; %@ is the source browser's name"
     },
+    "you_can_finish_starting_over_from": {
+        "message": "You can finish starting over from %@.",
+        "description": "Location: Browser. Settings → Sync - detail of the start over pending row; %@ is the date and time from which the user can confirm deleting the account's sync data"
+    },
+    "you_can_finish_starting_over_on_this": {
+        "message": "You can finish starting over on this Mac from %@. Nothing is deleted until you do. Any Mac set up for sync that comes online before then is asked whether this was you.",
+        "description": "Location: Browser. Sync setup - message on the page shown while a request to start sync over waits; %@ is the date and time from which the user can come back and confirm deleting the account's sync data"
+    },
     "you_have_more_than_one_profile_so": {
         "message": "You have more than one profile, so each profile manages its own settings.",
         "description": "Location: Browser. General settings - Hint shown in place of the inline profile settings because multiple profiles exist"
@@ -9730,6 +10174,10 @@
     "you_ll_return_to_the_sign_in": {
         "message": "You’ll return to the sign-in screen.",
         "description": "Location: Browser. Account settings - Sign-out confirmation dialog message"
+    },
+    "you_ll_sign_in_again_to_confirm": {
+        "message": "You’ll sign in again to confirm it’s you.",
+        "description": "Location: Browser. Sync setup - start over explanation, third statement: a fresh sign-in is required"
     },
     "you_re_using_phi_without_signing_in": {
         "message": "You’re using Phi without signing in",

@@ -5,6 +5,24 @@
     "a_deletion_request_for_this_account_is": {
         "message": "このアカウントの削除リクエストはすでに処理中です。削除が完了すると、確認メールが届きます。\n\nPhiはこれからログアウトし、このMacからPhiのデータを削除して終了します。"
     },
+    "a_mac_asked_to_start_sync_over": {
+        "message": "Macが同期の始め直しをリクエストしました"
+    },
+    "a_mac_set_up_for_sync_is": {
+        "message": "同期が設定されているMacがまだ使用されています"
+    },
+    "a_mac_set_up_for_sync_let": {
+        "message": "同期が設定されているMacが、このMacの参加を許可しました。何も削除されませんでした。完了するには、設定を続けてください。"
+    },
+    "a_mac_set_up_for_sync_was": {
+        "message": "同期が設定されているMacが%@に使用されました。そのMacで、このMacを承認するか、そのMac自体を同期から削除してください。"
+    },
+    "a_mac_set_up_for_sync_was_9f1b1f": {
+        "message": "同期が設定されているMacが最近使用されました。そのMacで、このMacを承認するか、そのMac自体を同期から削除してください。"
+    },
+    "a_mac_set_up_for_sync_will": {
+        "message": "同期が設定されているMacに、ご自身によるリクエストかどうかの確認とこのコードが表示されます。コードが同じ場合にのみ、そのMacでこのMacを参加させてください。"
+    },
     "a_migration_is_already_running_try_again": {
         "message": "移行がすでに実行中です。移行が完了してから、もう一度お試しください。"
     },
@@ -68,6 +86,12 @@
     "add_as_new": {
         "message": "新規として追加"
     },
+    "add_bookmark": {
+        "message": "ブックマークを追加"
+    },
+    "add_bookmarks": {
+        "message": "ブックマークを追加"
+    },
     "add_bottom": {
         "message": "下に追加"
     },
@@ -79,6 +103,9 @@
     },
     "add_filter": {
         "message": "フィルタを追加…"
+    },
+    "add_folder": {
+        "message": "フォルダを追加"
     },
     "add_here": {
         "message": "ここに追加"
@@ -153,6 +180,9 @@
         "message": "フォルダに追加"
     },
     "add_to_group": {
+        "message": "グループに追加"
+    },
+    "add_to_group_49ebff": {
         "message": "グループに追加"
     },
     "add_top": {
@@ -458,6 +488,18 @@
     "another_device_has_joined_this_account_since": {
         "message": "その後、別のデバイスがこのアカウントに参加したため、何も削除されませんでした。代わりに、このMacを同期から削除できます。"
     },
+    "another_mac_already_asked": {
+        "message": "別のMacがすでにリクエストしています"
+    },
+    "another_mac_already_asked_to_start_over": {
+        "message": "別のMacがすでに始め直しをリクエストしています。そのMacは%1$@以降に完了できます。完了されなかった場合は、%2$@以降にもう一度リクエストできます。"
+    },
+    "another_mac_already_asked_to_start_over_db0d37": {
+        "message": "別のMacがすでに始め直しをリクエストしています。しばらくしてからもう一度お試しください。"
+    },
+    "another_mac_declined_this_request": {
+        "message": "別のMacがこのリクエストを拒否しました。"
+    },
     "answer_for": {
         "message": "回答の対象"
     },
@@ -512,6 +554,9 @@
     "approve_an_agent_request_for_10_minutes": {
         "message": "エージェントのリクエストを「10分間」または「常に」で承認すると、ここに表示されます。"
     },
+    "approve_bcbf2b": {
+        "message": "承認"
+    },
     "aqua": {
         "message": "アクア"
     },
@@ -550,6 +595,21 @@
     },
     "ask_every_time": {
         "message": "毎回確認する"
+    },
+    "asked_on_to_delete_the_sync_data": {
+        "message": "「%1$@」（%2$@）が%3$@に、このアカウント用に保存されている同期データを削除して同期を始め直すことをリクエストしました。そのMacは%4$@以降にデータを削除できます。\n\nそのMacでご自身がリクエストした場合にのみ「はい」を選択してください。その場合、そのMacは同期済みのデータにアクセスできるようになり、何も削除されません。そのMacに心当たりがない場合は、「いいえ」を選択してください。"
+    },
+    "asked_on_to_delete_this_account_s": {
+        "message": "「%1$@」（%2$@）が%3$@に、このアカウントの同期データを削除して始め直すことをリクエストしました。そのMacは%4$@以降にデータを削除できます。そのMacでご自身がリクエストした場合にのみ承認してください。承認すると、そのMacは同期済みのデータにアクセスできるようになります。"
+    },
+    "asked_to_start_sync_over_and_the": {
+        "message": "「%@」が同期の始め直しをリクエストし、このMacから参加させることができる期限が過ぎました。ご自身によるリクエストでない場合は、同期済みのデータを保持するために今すぐ拒否してください。ご自身によるリクエストで、データを保持したい場合は、そのMacでリクエストをキャンセルしてから、そのMacでもう一度同期を設定し、このMacの設定 → 同期で承認してください。"
+    },
+    "asked_to_start_sync_over_answer_above": {
+        "message": "同期の始め直しをリクエストしました。上で回答してください。"
+    },
+    "asked_to_start_sync_over_it_can": {
+        "message": "「%@」が同期の始め直しをリクエストしました。ここからは参加させることができなくなりました。ご自身によるリクエストでない場合は、拒否してください。"
     },
     "assign": {
         "message": "割り当てる"
@@ -609,6 +669,9 @@
         "message": "戻る"
     },
     "back_3ac993": {
+        "message": "戻る"
+    },
+    "back_3d0bd6": {
         "message": "戻る"
     },
     "back_6817d2": {
@@ -857,6 +920,12 @@
     "can_t_import_browser_data": {
         "message": "ブラウザデータをインポートできません"
     },
+    "can_t_redo_it_changed_since_then": {
+        "message": "「%@」をやり直せません。その後、変更がありました。"
+    },
+    "can_t_undo_it_changed_since_then": {
+        "message": "「%@」を取り消せません。その後、変更がありました。"
+    },
     "cancel": {
         "message": "キャンセル"
     },
@@ -897,6 +966,9 @@
         "message": "キャンセル"
     },
     "cancel_5b5aee": {
+        "message": "キャンセル"
+    },
+    "cancel_5b9b53": {
         "message": "キャンセル"
     },
     "cancel_631f16": {
@@ -1007,6 +1079,12 @@
     "cancel_f86af4": {
         "message": "キャンセル"
     },
+    "cancel_fce0ec": {
+        "message": "キャンセル"
+    },
+    "cancel_request": {
+        "message": "リクエストをキャンセル"
+    },
     "canceled": {
         "message": "キャンセル済み"
     },
@@ -1037,6 +1115,9 @@
     "change_folder_icon": {
         "message": "フォルダアイコンを変更"
     },
+    "change_group_color": {
+        "message": "グループのカラーを変更"
+    },
     "change_icon": {
         "message": "アイコンを変更…"
     },
@@ -1051,6 +1132,9 @@
     },
     "change_icon_78ac45": {
         "message": "アイコンを変更…"
+    },
+    "change_icon_7c7e9b": {
+        "message": "アイコンを変更"
     },
     "change_pinned_tab_scope": {
         "message": "固定タブの適用範囲を変更しますか？"
@@ -1094,6 +1178,9 @@
     "change_theme_c8cd55": {
         "message": "テーマを変更"
     },
+    "change_your_password_and_review_your_signed": {
+        "message": "パスワードを変更し、サインインしているデバイスを確認してください。"
+    },
     "changes_from_to": {
         "message": "%1$@が%2$@から%3$@に変わります"
     },
@@ -1115,6 +1202,9 @@
     "check_for_update_9e397e": {
         "message": "アップデートを確認…"
     },
+    "check_the_code": {
+        "message": "コードを確認"
+    },
     "check_the_document_for_spelling_errors": {
         "message": "書類のスペルミスをチェックします。"
     },
@@ -1129,6 +1219,9 @@
     },
     "checking_sync_status": {
         "message": "同期状況を確認中…"
+    },
+    "checking_which_devices_are_set_up_for": {
+        "message": "同期が設定されているデバイスを確認中…"
     },
     "choose": {
         "message": "選択"
@@ -1304,6 +1397,12 @@
     "close_412a1b": {
         "message": "閉じる"
     },
+    "close_743cea": {
+        "message": "閉じる"
+    },
+    "close_937694": {
+        "message": "閉じる"
+    },
     "close_9f9dbb": {
         "message": "閉じる"
     },
@@ -1367,6 +1466,9 @@
     "close_tab_c9edce": {
         "message": "タブを閉じる"
     },
+    "close_tab_dfa4db": {
+        "message": "タブを閉じる"
+    },
     "close_tab_f52cc8": {
         "message": "タブを閉じる"
     },
@@ -1374,6 +1476,9 @@
         "message": "タブグループを閉じる"
     },
     "close_tabs": {
+        "message": "タブを閉じる"
+    },
+    "close_tabs_0bb152": {
         "message": "タブを閉じる"
     },
     "close_tabs_above": {
@@ -1565,10 +1670,19 @@
     "continue_00d1c8": {
         "message": "続ける"
     },
+    "continue_2bcbb5": {
+        "message": "続ける"
+    },
     "continue_34b76e": {
         "message": "続ける"
     },
+    "continue_dc162c": {
+        "message": "続ける"
+    },
     "continue_setup": {
+        "message": "設定を続ける"
+    },
+    "continue_setup_d245": {
         "message": "設定を続ける"
     },
     "control_media_playing_in_background_tabs_from": {
@@ -1724,11 +1838,23 @@
     "couldn_t_be_imported": {
         "message": "インポートできませんでした"
     },
+    "couldn_t_cancel_the_request_check_your": {
+        "message": "リクエストをキャンセルできませんでした。接続を確認して、もう一度お試しください。"
+    },
     "couldn_t_change_memory_collection": {
         "message": "メモリの収集を変更できませんでした"
     },
+    "couldn_t_check_which_devices_are_set": {
+        "message": "同期が設定されているデバイスを確認できませんでした"
+    },
     "couldn_t_clear_history": {
         "message": "履歴を消去できませんでした: %@"
+    },
+    "couldn_t_confirm_a_recent_sign_in": {
+        "message": "最近のサインインを確認できませんでした。数分後にもう一度お試しください。"
+    },
+    "couldn_t_confirm_your_sign_in_try": {
+        "message": "サインインを確認できませんでした。もう一度お試しください。"
     },
     "couldn_t_connect_to_sync_check_your": {
         "message": "同期に接続できませんでした。接続を確認して、もう一度お試しください。"
@@ -1811,11 +1937,17 @@
     "couldn_t_save_this_page": {
         "message": "このページを保存できませんでした"
     },
+    "couldn_t_send_the_request_to_start": {
+        "message": "始め直しのリクエストを送信できませんでした。もう一度お試しください。"
+    },
     "couldn_t_set_up_a_profile_for": {
         "message": "プロファイルの同期をまだ設定できていません。自動的にもう一度試します。"
     },
     "couldn_t_start_guest_mode": {
         "message": "ゲストモードを開始できませんでした"
+    },
+    "couldn_t_start_sync_over_try_again": {
+        "message": "同期を始め直せませんでした。もう一度お試しください。"
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "同期を開始できませんでした。しばらくしてからもう一度お試しください。"
@@ -1922,6 +2054,9 @@
     "days_ago": {
         "message": "%d日前"
     },
+    "decline": {
+        "message": "拒否"
+    },
     "decrease_the_zoom_level_of_the_current": {
         "message": "現在のページのズームレベルを下げます。"
     },
@@ -1985,11 +2120,17 @@
     "delete_bookmark": {
         "message": "%d件のブックマークを削除しますか？"
     },
+    "delete_bookmark_e9cb03": {
+        "message": "ブックマークを削除"
+    },
     "delete_bookmark_f13d41": {
         "message": "%d件のブックマークを削除"
     },
     "delete_bookmarks": {
         "message": "%d件のブックマークを削除しますか？"
+    },
+    "delete_bookmarks_1cadc3": {
+        "message": "ブックマークを削除"
     },
     "delete_bookmarks_93bf2f": {
         "message": "%d件のブックマークを削除"
@@ -2053,6 +2194,9 @@
     },
     "delete_space_601a1a": {
         "message": "スペースを削除…"
+    },
+    "delete_space_b2246f": {
+        "message": "スペースを削除"
     },
     "delete_space_be8bb0": {
         "message": "スペースを削除…"
@@ -2145,6 +2289,9 @@
         "message": "閉じる"
     },
     "dismiss_d97b3f": {
+        "message": "閉じる"
+    },
+    "dismiss_df320a": {
         "message": "閉じる"
     },
     "dismiss_fdb5c6": {
@@ -2316,6 +2463,9 @@
         "message": "注釈の編集"
     },
     "edit_bookmark": {
+        "message": "ブックマークを編集"
+    },
+    "edit_bookmark_1100e8": {
         "message": "ブックマークを編集"
     },
     "edit_bookmark_9619a3": {
@@ -2689,6 +2839,9 @@
     },
     "finish_signing_in_in_your_browser": {
         "message": "ブラウザでログインを完了してください"
+    },
+    "finish_signing_in_in_your_browser_this": {
+        "message": "ブラウザでサインインを完了してください。完了すると、このウインドウが先に進みます。"
     },
     "finish_signing_out_in_your_browser": {
         "message": "ブラウザでログアウトを完了してください。"
@@ -3080,6 +3233,9 @@
     "group_tab": {
         "message": "タブをグループ化"
     },
+    "group_tabs": {
+        "message": "タブをグループ化"
+    },
     "group_tabs_opened_from_links": {
         "message": "リンクから開いたタブをグループ化"
     },
@@ -3229,6 +3385,9 @@
     },
     "idle": {
         "message": "待機中"
+    },
+    "if_a_mac_set_up_for_sync": {
+        "message": "それまでに同期が設定されているMacがオンラインになると、そのMacに、ご自身によるリクエストかどうかの確認が表示されます。"
     },
     "if_you_allow_every_agent_that_connects": {
         "message": "許可すると、接続するすべてのエージェントが確認なしに完全な制御権を得ます。「設定」▸「開発者」でいつでも元に戻せます。"
@@ -3494,6 +3653,9 @@
     "layout_selection": {
         "message": "レイアウトの選択"
     },
+    "learn_more": {
+        "message": "詳細"
+    },
     "leave_empty_to_use_the_auto_generated": {
         "message": "空欄のままにすると、自動生成された名前が使用されます。"
     },
@@ -3725,6 +3887,18 @@
     "move": {
         "message": "移動"
     },
+    "move_bookmark": {
+        "message": "ブックマークを移動"
+    },
+    "move_bookmark_to_space": {
+        "message": "ブックマークをスペースに移動"
+    },
+    "move_bookmarks": {
+        "message": "ブックマークを移動"
+    },
+    "move_bookmarks_to_space": {
+        "message": "ブックマークをスペースに移動"
+    },
     "move_focus_to_an_open_popup": {
         "message": "開いているポップアップにフォーカスを移動します。"
     },
@@ -3739,6 +3913,9 @@
     },
     "move_focus_to_the_previous_tab_group": {
         "message": "前のタブグループにフォーカスを移動します。"
+    },
+    "move_group": {
+        "message": "グループを移動"
     },
     "move_pane": {
         "message": "ペインを移動"
@@ -3755,11 +3932,20 @@
     "move_pane_up": {
         "message": "フォーカス中のペインを上に移動"
     },
+    "move_pinned_tab": {
+        "message": "固定タブを移動"
+    },
     "move_sidebar_to_left": {
         "message": "サイドバーを左に移動"
     },
     "move_sidebar_to_right": {
         "message": "サイドバーを右に移動"
+    },
+    "move_split": {
+        "message": "分割表示を移動"
+    },
+    "move_tab": {
+        "message": "タブを移動"
     },
     "move_tab_left": {
         "message": "タブを左に移動"
@@ -3770,8 +3956,17 @@
     "move_tab_to_new_window": {
         "message": "タブを新しいウインドウに移動"
     },
+    "move_tab_to_space": {
+        "message": "タブをスペースに移動"
+    },
+    "move_tabs": {
+        "message": "タブを移動"
+    },
     "move_tabs_to_group": {
         "message": "タブをグループに移動"
+    },
+    "move_tabs_to_space": {
+        "message": "タブをスペースに移動"
     },
     "move_the_current_tab_one_position_to": {
         "message": "現在のタブを1つ左に移動します。"
@@ -3782,11 +3977,17 @@
     "move_the_current_tab_to_a_new": {
         "message": "現在のタブを新しいウインドウに移動します。"
     },
+    "move_to_bookmarks": {
+        "message": "ブックマークに移動"
+    },
     "move_to_group": {
         "message": "グループに移動"
     },
     "move_to_new_group": {
         "message": "新しいグループに移動"
+    },
+    "move_to_pinned_tabs": {
+        "message": "固定タブに移動"
     },
     "move_to_space": {
         "message": "スペースに移動"
@@ -3794,11 +3995,17 @@
     "move_to_space_0e9fa0": {
         "message": "スペースに移動"
     },
+    "move_to_space_7299ae": {
+        "message": "スペースに移動"
+    },
     "move_to_space_885ed6": {
         "message": "スペースに移動"
     },
     "move_to_space_90b3a5": {
         "message": "スペースに移動"
+    },
+    "move_to_tabs": {
+        "message": "タブに移動"
     },
     "move_to_the_next_matching_text_on": {
         "message": "ページ内の次に一致するテキストに移動します。"
@@ -4175,6 +4382,9 @@
     "no_history": {
         "message": "履歴がありません"
     },
+    "no_it_wasn_t_me": {
+        "message": "いいえ、自分ではありません"
+    },
     "no_longer_existed": {
         "message": "%lld件はすでに存在せず"
     },
@@ -4283,6 +4493,9 @@
     "not_now_65c5ec": {
         "message": "今はしない"
     },
+    "not_now_764338": {
+        "message": "今はしない"
+    },
     "not_now_dbe7ce": {
         "message": "今はしない"
     },
@@ -4309,6 +4522,9 @@
     },
     "nothing_is_blocked_until_a_rule_set": {
         "message": "ルールセットがダウンロードされるまで、何もブロックされません。"
+    },
+    "nothing_is_deleted_for_48_hours_after": {
+        "message": "リクエストしてから48時間は、何も削除されません。その後、このMacで始め直しを完了します。"
     },
     "nothing_was_created": {
         "message": "何も作成されませんでした。"
@@ -4356,6 +4572,9 @@
         "message": "OK"
     },
     "ok_31d947": {
+        "message": "OK"
+    },
+    "ok_4593e0": {
         "message": "OK"
     },
     "ok_47e119": {
@@ -4460,6 +4679,9 @@
     "open_a_tab_in_split_view": {
         "message": "タブを分割表示で開きます。"
     },
+    "open_account_page": {
+        "message": "アカウントページを開く"
+    },
     "open_as_split": {
         "message": "分割表示で開く"
     },
@@ -4561,6 +4783,9 @@
     },
     "open_source_software_d59d8c": {
         "message": "オープンソースソフトウェア"
+    },
+    "open_sync_setup_to_see_when_you": {
+        "message": "始め直しを完了できる日時は、同期の設定を開いて確認してください。"
     },
     "open_tabs": {
         "message": "開いているタブ"
@@ -4826,7 +5051,16 @@
     "pin_split": {
         "message": "分割表示を固定"
     },
+    "pin_split_9483bf": {
+        "message": "分割表示を固定"
+    },
     "pin_tab": {
+        "message": "タブを固定"
+    },
+    "pin_tab_5af6b9": {
+        "message": "タブを固定"
+    },
+    "pin_tabs": {
         "message": "タブを固定"
     },
     "pink": {
@@ -5054,6 +5288,9 @@
     "reader_view_is_unavailable_on_this_page": {
         "message": "このページではリーダー表示を利用できません"
     },
+    "ready_to_start_over": {
+        "message": "始め直す準備ができました"
+    },
     "reauthenticate": {
         "message": "再認証"
     },
@@ -5089,6 +5326,9 @@
     },
     "redo_75047e": {
         "message": "やり直す"
+    },
+    "redo_8fbe30": {
+        "message": "やり直す- %@"
     },
     "redo_the_last_undone_edit": {
         "message": "最後に取り消した編集をやり直します。"
@@ -5129,6 +5369,9 @@
     "removal": {
         "message": "削除"
     },
+    "removal_options_appear_once_the_device_list": {
+        "message": "デバイスリストが読み込まれると、削除オプションが表示されます。"
+    },
     "remove": {
         "message": "削除"
     },
@@ -5151,6 +5394,9 @@
         "message": "削除"
     },
     "remove_from_group": {
+        "message": "グループから削除"
+    },
+    "remove_from_group_ac50e6": {
         "message": "グループから削除"
     },
     "remove_from_list": {
@@ -5210,6 +5456,9 @@
     "rename_79564a": {
         "message": "名前を変更"
     },
+    "rename_c3246b": {
+        "message": "名前を変更"
+    },
     "rename_e2b92b": {
         "message": "名前を変更…"
     },
@@ -5217,6 +5466,9 @@
         "message": "グループの名前を変更"
     },
     "rename_group_407ce6": {
+        "message": "グループの名前を変更"
+    },
+    "rename_group_6bf50e": {
         "message": "グループの名前を変更"
     },
     "rename_selected_profile": {
@@ -5288,10 +5540,19 @@
     "request_approval_from_another_device": {
         "message": "別のデバイスに承認をリクエスト"
     },
+    "request_approved": {
+        "message": "リクエストが承認されました"
+    },
+    "request_declined": {
+        "message": "リクエストが拒否されました"
+    },
     "request_denied": {
         "message": "リクエストが拒否されました"
     },
     "request_expired": {
+        "message": "リクエストの期限が切れました"
+    },
+    "request_ran_out": {
         "message": "リクエストの期限が切れました"
     },
     "requires_a_phi_account_and_sign_in": {
@@ -5458,6 +5719,9 @@
     },
     "same_as_general": {
         "message": "「一般」と同じ"
+    },
+    "same_code_let_it_join": {
+        "message": "同じコードなので参加させる"
     },
     "save": {
         "message": "保存"
@@ -5972,6 +6236,9 @@
     "show_visits_around_this": {
         "message": "この訪問の前後を表示"
     },
+    "shows_this_code_on_its_start_over": {
+        "message": "「%@」の始め直しのページまたは設定 → 同期に、このコードが表示されます。同じコードが表示されている場合にのみ、参加させてください。コードが異なる場合は、キャンセルしてから、設定 → 同期でリクエストを拒否してください。"
+    },
     "sidebar_media": {
         "message": "ミニプレーヤー"
     },
@@ -6023,6 +6290,9 @@
     "sign_in_instead": {
         "message": "ログインに戻る"
     },
+    "sign_in_to_continue": {
+        "message": "続けるにはサインインしてください"
+    },
     "sign_in_to_phi_or_continue_as": {
         "message": "移行する前に、Phiにログインするか、ゲストとして続けてください。"
     },
@@ -6037,6 +6307,9 @@
     },
     "sign_in_to_use_phi_ai": {
         "message": "Phi AIを使うにはログインしてください"
+    },
+    "sign_in_with_the_account_you_re": {
+        "message": "同期を設定しようとしているアカウントでサインインしてください。"
     },
     "sign_out": {
         "message": "ログアウト"
@@ -6124,6 +6397,9 @@
     },
     "some_synced_data_couldn_t_be_read": {
         "message": "一部の同期データを読み取れませんでした"
+    },
+    "someone_may_have_access_to_your_account": {
+        "message": "誰かがあなたのアカウントにアクセスできる可能性があります。"
     },
     "something_went_wrong": {
         "message": "問題が発生しましたか？ "
@@ -6223,6 +6499,21 @@
     },
     "start_migration": {
         "message": "移行を開始"
+    },
+    "start_over_again": {
+        "message": "もう一度始め直す"
+    },
+    "start_over_pending": {
+        "message": "始め直しを保留中"
+    },
+    "start_over_requested": {
+        "message": "始め直しをリクエストしました"
+    },
+    "start_over_without_the_old_data": {
+        "message": "古いデータを使わずに始め直しますか？"
+    },
+    "start_over_without_the_old_data_cae731": {
+        "message": "古いデータを使わずに始め直す"
     },
     "starting_restore": {
         "message": "復元を開始しています…"
@@ -6419,6 +6710,9 @@
     "that_export_is_no_longer_available_try": {
         "message": "このエクスポートは利用できなくなりました。もう一度新しいエクスポートをリクエストしてください。"
     },
+    "that_mac_can_now_set_up_sync": {
+        "message": "そのMacで同期を設定できるようになりました。何も削除されませんでした。"
+    },
     "that_request_already_expired": {
         "message": "そのリクエストはすでに期限切れです。"
     },
@@ -6461,6 +6755,9 @@
     "the_data_export_service_is_temporarily_unavailable": {
         "message": "データエクスポートサービスは一時的に利用できません。しばらくしてからもう一度お試しください。"
     },
+    "the_data_stored_for_this_account_on": {
+        "message": "同期サーバにこのアカウント用に保存されているデータが削除されます。復元することはできません。"
+    },
     "the_deletion_service_is_temporarily_unavailable_please": {
         "message": "削除サービスが一時的に利用できません。しばらくしてからもう一度お試しください。"
     },
@@ -6471,7 +6768,7 @@
         "message": "終了日は開始日以降にしてください。"
     },
     "the_folder_and_its_contents_will_be": {
-        "message": "このフォルダとその内容が削除されます。この操作は取り消せません。"
+        "message": "このフォルダとその内容が削除されます。"
     },
     "the_folio_folder_could_not_be_read": {
         "message": "Folioフォルダを読み込めませんでした。"
@@ -6535,6 +6832,9 @@
     },
     "the_time_machine_backup_deletion_was_interrupted": {
         "message": "Time Machineバックアップの削除が中断されました。"
+    },
+    "the_waiting_period_is_over_continue_to": {
+        "message": "待機期間が終了しました。続けると、古い同期データを削除して、このMacで同期を設定します。"
     },
     "the_website_filter_matches_the_exact_domain": {
         "message": "Webサイトのフィルタは、ドメインと完全に一致するものだけが対象です。サブドメインは含まれません。"
@@ -6623,6 +6923,9 @@
     "this_finishes_the_reset_you_confirmed_earlier": {
         "message": "先ほど確認したリセットを完了します。このMacが同期から削除され、このアカウントの同期データがすべて削除されます。ローカルの閲覧データはこのMacに残ります。"
     },
+    "this_is_only_possible_when_every_mac": {
+        "message": "これは、同期が設定されているMacがすべて30日間使用されていない場合にのみ可能です。"
+    },
     "this_is_the_last_device_set_up": {
         "message": "同期が設定されている最後のデバイスです。このデバイスを削除してこのアカウントの同期データをすべて削除することも、先に別のデバイスで同期を設定することもできます。"
     },
@@ -6667,6 +6970,9 @@
     },
     "this_replaces_the_phi_user_data_folder": {
         "message": "Phiのユーザーデータフォルダをアーカイブの内容で置き換えて、Phiを再起動します。先に作業内容を保存してください。"
+    },
+    "this_request_ran_out_you_can_start": {
+        "message": "このリクエストは期限が切れました。もう一度始め直すことができます。"
     },
     "this_request_timed_out_you_can_try": {
         "message": "このリクエストはタイムアウトしました。もう一度お試しいただけます。"
@@ -6851,6 +7157,9 @@
     "try_again_ba7845": {
         "message": "再試行"
     },
+    "try_again_e38f62": {
+        "message": "もう一度試す"
+    },
     "try_again_fe49b5": {
         "message": "再試行"
     },
@@ -6911,11 +7220,17 @@
     "undo_55da45": {
         "message": "取り消す"
     },
+    "undo_cb1961": {
+        "message": "取り消す- %@"
+    },
     "undo_the_last_edit": {
         "message": "最後の編集を取り消します。"
     },
     "ungroup": {
         "message": "グループを解除"
+    },
+    "ungroup_tabs": {
+        "message": "タブのグループを解除"
     },
     "uninstall": {
         "message": "アンインストール"
@@ -6979,6 +7294,12 @@
     },
     "unpin_split_417f2c": {
         "message": "分割表示の固定を解除"
+    },
+    "unpin_split_7d0974": {
+        "message": "分割表示の固定を解除"
+    },
+    "unpin_tab": {
+        "message": "タブの固定を解除"
     },
     "unsigned": {
         "message": "未署名"
@@ -7196,6 +7517,9 @@
     "wants_to_control_phi_browser": {
         "message": "「%@」がPhi Browserを制御しようとしています"
     },
+    "was_that_you": {
+        "message": "ご自身によるリクエストですか？"
+    },
     "we_found_profiles_on_this_mac_and": {
         "message": "このMacとアカウントに、自動的に対応付けできなかったプロファイルが見つかりました。このMac上の各プロファイルがどのアカウントのプロファイルに属するかを選択してください。"
     },
@@ -7268,6 +7592,9 @@
     "yellow": {
         "message": "イエロー"
     },
+    "yes_let_that_mac_join": {
+        "message": "はい、そのMacを参加させる"
+    },
     "yesterday": {
         "message": "昨日"
     },
@@ -7289,6 +7616,12 @@
     "you_already_migrated_from_for_this_account": {
         "message": "このアカウントでは、%@からすでに移行しています。もう一度移行すると、プロファイルとスペースがもう1セット作成されます。最初のセットが更新されるわけではありません。"
     },
+    "you_can_finish_starting_over_from": {
+        "message": "%@以降に始め直しを完了できます。"
+    },
+    "you_can_finish_starting_over_on_this": {
+        "message": "%@以降に、このMacで始め直しを完了できます。完了するまで、何も削除されません。それまでに同期が設定されているMacがオンラインになると、そのMacに、ご自身によるリクエストかどうかの確認が表示されます。"
+    },
     "you_have_more_than_one_profile_so": {
         "message": "プロファイルが複数あるため、設定はプロファイルごとに管理されます。"
     },
@@ -7297,6 +7630,9 @@
     },
     "you_ll_return_to_the_sign_in": {
         "message": "ログイン画面に戻ります。"
+    },
+    "you_ll_sign_in_again_to_confirm": {
+        "message": "本人確認のため、もう一度サインインします。"
     },
     "you_re_using_phi_without_signing_in": {
         "message": "ログインせずにPhiを使用しています"

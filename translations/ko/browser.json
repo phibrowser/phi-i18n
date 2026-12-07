@@ -5,6 +5,24 @@
     "a_deletion_request_for_this_account_is": {
         "message": "이 계정의 삭제 요청이 이미 처리되고 있어요. 삭제가 완료되면 확인 이메일을 받게 돼요.\n\n이제 Phi에서 로그아웃되고, 이 Mac에서 Phi 데이터가 제거된 후 앱이 종료돼요."
     },
+    "a_mac_asked_to_start_sync_over": {
+        "message": "어떤 Mac에서 동기화 새로 시작을 요청했어요"
+    },
+    "a_mac_set_up_for_sync_is": {
+        "message": "동기화가 설정된 Mac이 아직 사용 중이에요"
+    },
+    "a_mac_set_up_for_sync_let": {
+        "message": "동기화가 설정된 Mac이 이 Mac의 참여를 허용했어요. 아무것도 삭제되지 않았어요. 완료하려면 설정을 계속하세요."
+    },
+    "a_mac_set_up_for_sync_was": {
+        "message": "동기화가 설정된 Mac이 %@에 사용되었어요. 그 Mac을 사용해 이 Mac을 승인하거나, 그 Mac에서 그 Mac을 제거하세요."
+    },
+    "a_mac_set_up_for_sync_was_9f1b1f": {
+        "message": "동기화가 설정된 Mac이 최근에 사용되었어요. 그 Mac을 사용해 이 Mac을 승인하거나, 그 Mac에서 그 Mac을 제거하세요."
+    },
+    "a_mac_set_up_for_sync_will": {
+        "message": "동기화가 설정된 Mac에서 본인이 요청했는지 묻고 이 코드를 표시해요. 코드가 서로 같은 경우에만 그 Mac에서 이 Mac의 참여를 허용하세요."
+    },
     "a_migration_is_already_running_try_again": {
         "message": "마이그레이션이 이미 진행 중이에요. 마이그레이션이 끝난 후 다시 시도해 주세요."
     },
@@ -68,6 +86,12 @@
     "add_as_new": {
         "message": "새로 추가"
     },
+    "add_bookmark": {
+        "message": "북마크 추가"
+    },
+    "add_bookmarks": {
+        "message": "북마크 추가"
+    },
     "add_bottom": {
         "message": "아래쪽 추가"
     },
@@ -79,6 +103,9 @@
     },
     "add_filter": {
         "message": "필터 추가…"
+    },
+    "add_folder": {
+        "message": "폴더 추가"
     },
     "add_here": {
         "message": "여기에 추가"
@@ -153,6 +180,9 @@
         "message": "폴더에 추가"
     },
     "add_to_group": {
+        "message": "그룹에 추가"
+    },
+    "add_to_group_49ebff": {
         "message": "그룹에 추가"
     },
     "add_top": {
@@ -458,6 +488,18 @@
     "another_device_has_joined_this_account_since": {
         "message": "그 사이에 다른 기기가 이 계정에 참여해서 아무것도 삭제되지 않았어요. 대신 동기화에서 이 Mac을 제거할 수 있어요."
     },
+    "another_mac_already_asked": {
+        "message": "다른 Mac에서 이미 요청했어요"
+    },
+    "another_mac_already_asked_to_start_over": {
+        "message": "다른 Mac에서 이미 새로 시작을 요청했어요. 그 Mac은 %1$@부터 완료할 수 있어요. 끝내 완료하지 않으면 %2$@부터 다시 요청할 수 있어요."
+    },
+    "another_mac_already_asked_to_start_over_db0d37": {
+        "message": "다른 Mac에서 이미 새로 시작을 요청했어요. 나중에 다시 시도해 주세요."
+    },
+    "another_mac_declined_this_request": {
+        "message": "다른 Mac이 이 요청을 거부했어요."
+    },
     "answer_for": {
         "message": "답변 대상"
     },
@@ -512,6 +554,9 @@
     "approve_an_agent_request_for_10_minutes": {
         "message": "에이전트 요청을 10분 또는 항상으로 승인하면 여기에 표시돼요."
     },
+    "approve_bcbf2b": {
+        "message": "승인"
+    },
     "aqua": {
         "message": "아쿠아"
     },
@@ -550,6 +595,21 @@
     },
     "ask_every_time": {
         "message": "매번 묻기"
+    },
+    "asked_on_to_delete_the_sync_data": {
+        "message": "“%1$@” (%2$@)에서 %3$@에 이 계정에 저장된 동기화 데이터를 삭제하고 동기화를 새로 시작하겠다고 요청했어요. 그 Mac은 %4$@부터 데이터를 삭제할 수 있어요.\n\n그 Mac에서 직접 요청한 경우에만 “예”를 선택하세요. 그러면 그 Mac이 동기화된 데이터에 접근할 수 있게 되고, 아무것도 삭제되지 않아요. 모르는 Mac이라면 “아니요”를 선택하세요."
+    },
+    "asked_on_to_delete_this_account_s": {
+        "message": "“%1$@” (%2$@)에서 %3$@에 이 계정의 동기화 데이터를 삭제하고 새로 시작하겠다고 요청했어요. 그 Mac은 %4$@부터 데이터를 삭제할 수 있어요. 그 Mac에서 직접 요청한 경우에만 승인하세요. 승인하면 그 Mac이 동기화된 데이터에 접근할 수 있게 돼요."
+    },
+    "asked_to_start_sync_over_and_the": {
+        "message": "“%@”에서 동기화 새로 시작을 요청했고, 이 Mac에서 참여를 허용할 수 있는 기간이 지났어요. 본인이 요청한 것이 아니라면 지금 거부해서 동기화된 데이터를 지키세요. 본인이 요청했고 데이터를 유지하고 싶다면 그 Mac에서 요청을 취소한 다음, 그 Mac에서 동기화를 다시 설정하고 이 Mac의 설정 → 동기화에서 승인하세요."
+    },
+    "asked_to_start_sync_over_answer_above": {
+        "message": "동기화 새로 시작을 요청했어요. 위에서 응답하세요."
+    },
+    "asked_to_start_sync_over_it_can": {
+        "message": "“%@”에서 동기화 새로 시작을 요청했어요. 이제 여기서는 참여를 허용할 수 없어요. 본인이 요청한 것이 아니라면 거부하세요."
     },
     "assign": {
         "message": "할당"
@@ -609,6 +669,9 @@
         "message": "뒤로"
     },
     "back_3ac993": {
+        "message": "뒤로"
+    },
+    "back_3d0bd6": {
         "message": "뒤로"
     },
     "back_6817d2": {
@@ -857,6 +920,12 @@
     "can_t_import_browser_data": {
         "message": "브라우저 데이터를 가져올 수 없어요"
     },
+    "can_t_redo_it_changed_since_then": {
+        "message": "%@ 작업을 다시 실행할 수 없어요. 그 이후에 변경됐어요."
+    },
+    "can_t_undo_it_changed_since_then": {
+        "message": "%@ 작업을 실행 취소할 수 없어요. 그 이후에 변경됐어요."
+    },
     "cancel": {
         "message": "취소"
     },
@@ -897,6 +966,9 @@
         "message": "취소"
     },
     "cancel_5b5aee": {
+        "message": "취소"
+    },
+    "cancel_5b9b53": {
         "message": "취소"
     },
     "cancel_631f16": {
@@ -1007,6 +1079,12 @@
     "cancel_f86af4": {
         "message": "취소"
     },
+    "cancel_fce0ec": {
+        "message": "취소"
+    },
+    "cancel_request": {
+        "message": "요청 취소"
+    },
     "canceled": {
         "message": "취소됨"
     },
@@ -1037,6 +1115,9 @@
     "change_folder_icon": {
         "message": "폴더 아이콘 변경"
     },
+    "change_group_color": {
+        "message": "그룹 색상 변경"
+    },
     "change_icon": {
         "message": "아이콘 변경…"
     },
@@ -1051,6 +1132,9 @@
     },
     "change_icon_78ac45": {
         "message": "아이콘 변경…"
+    },
+    "change_icon_7c7e9b": {
+        "message": "아이콘 변경"
     },
     "change_pinned_tab_scope": {
         "message": "고정 탭 범위를 변경할까요?"
@@ -1094,6 +1178,9 @@
     "change_theme_c8cd55": {
         "message": "테마 변경"
     },
+    "change_your_password_and_review_your_signed": {
+        "message": "비밀번호를 변경하고 로그인된 기기를 검토하세요."
+    },
     "changes_from_to": {
         "message": "%1$@이(가) %2$@에서 %3$@(으)로 변경됨"
     },
@@ -1115,6 +1202,9 @@
     "check_for_update_9e397e": {
         "message": "업데이트 확인…"
     },
+    "check_the_code": {
+        "message": "코드 확인"
+    },
     "check_the_document_for_spelling_errors": {
         "message": "문서의 맞춤법 오류를 확인해요."
     },
@@ -1129,6 +1219,9 @@
     },
     "checking_sync_status": {
         "message": "동기화 상태 확인 중…"
+    },
+    "checking_which_devices_are_set_up_for": {
+        "message": "동기화가 설정된 기기 확인 중…"
     },
     "choose": {
         "message": "선택"
@@ -1304,6 +1397,12 @@
     "close_412a1b": {
         "message": "닫기"
     },
+    "close_743cea": {
+        "message": "닫기"
+    },
+    "close_937694": {
+        "message": "닫기"
+    },
     "close_9f9dbb": {
         "message": "닫기"
     },
@@ -1367,6 +1466,9 @@
     "close_tab_c9edce": {
         "message": "탭 닫기"
     },
+    "close_tab_dfa4db": {
+        "message": "탭 닫기"
+    },
     "close_tab_f52cc8": {
         "message": "탭 닫기"
     },
@@ -1374,6 +1476,9 @@
         "message": "탭 그룹 닫기"
     },
     "close_tabs": {
+        "message": "탭 닫기"
+    },
+    "close_tabs_0bb152": {
         "message": "탭 닫기"
     },
     "close_tabs_above": {
@@ -1565,10 +1670,19 @@
     "continue_00d1c8": {
         "message": "계속"
     },
+    "continue_2bcbb5": {
+        "message": "계속"
+    },
     "continue_34b76e": {
         "message": "계속"
     },
+    "continue_dc162c": {
+        "message": "계속"
+    },
     "continue_setup": {
+        "message": "설정 계속하기"
+    },
+    "continue_setup_d245": {
         "message": "설정 계속하기"
     },
     "control_media_playing_in_background_tabs_from": {
@@ -1724,11 +1838,23 @@
     "couldn_t_be_imported": {
         "message": "가져오지 못함"
     },
+    "couldn_t_cancel_the_request_check_your": {
+        "message": "요청을 취소하지 못했어요. 연결 상태를 확인하고 다시 시도해 주세요."
+    },
     "couldn_t_change_memory_collection": {
         "message": "메모리 수집을 변경하지 못했어요"
     },
+    "couldn_t_check_which_devices_are_set": {
+        "message": "동기화가 설정된 기기를 확인하지 못했어요"
+    },
     "couldn_t_clear_history": {
         "message": "방문 기록을 지우지 못했어요: %@"
+    },
+    "couldn_t_confirm_a_recent_sign_in": {
+        "message": "최근 로그인을 확인하지 못했어요. 몇 분 후에 다시 시도해 주세요."
+    },
+    "couldn_t_confirm_your_sign_in_try": {
+        "message": "로그인을 확인하지 못했어요. 다시 시도해 주세요."
     },
     "couldn_t_connect_to_sync_check_your": {
         "message": "동기화에 연결하지 못했어요. 연결 상태를 확인하고 다시 시도해 주세요."
@@ -1811,11 +1937,17 @@
     "couldn_t_save_this_page": {
         "message": "이 페이지를 저장하지 못했어요"
     },
+    "couldn_t_send_the_request_to_start": {
+        "message": "새로 시작 요청을 보내지 못했어요. 다시 시도해 주세요."
+    },
     "couldn_t_set_up_a_profile_for": {
         "message": "아직 프로필을 동기화용으로 설정하지 못했어요. 자동으로 다시 시도해요."
     },
     "couldn_t_start_guest_mode": {
         "message": "게스트 모드를 시작하지 못했어요"
+    },
+    "couldn_t_start_sync_over_try_again": {
+        "message": "동기화를 새로 시작하지 못했어요. 다시 시도해 주세요."
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "동기화를 시작하지 못했어요. 나중에 다시 시도해 주세요."
@@ -1922,6 +2054,9 @@
     "days_ago": {
         "message": "%d일 전"
     },
+    "decline": {
+        "message": "거부"
+    },
     "decrease_the_zoom_level_of_the_current": {
         "message": "현재 페이지의 확대/축소 수준을 낮춰요."
     },
@@ -1985,11 +2120,17 @@
     "delete_bookmark": {
         "message": "북마크 %d개를 삭제할까요?"
     },
+    "delete_bookmark_e9cb03": {
+        "message": "북마크 삭제"
+    },
     "delete_bookmark_f13d41": {
         "message": "북마크 %d개 삭제"
     },
     "delete_bookmarks": {
         "message": "북마크 %d개를 삭제할까요?"
+    },
+    "delete_bookmarks_1cadc3": {
+        "message": "북마크 삭제"
     },
     "delete_bookmarks_93bf2f": {
         "message": "북마크 %d개 삭제"
@@ -2053,6 +2194,9 @@
     },
     "delete_space_601a1a": {
         "message": "스페이스 삭제…"
+    },
+    "delete_space_b2246f": {
+        "message": "스페이스 삭제"
     },
     "delete_space_be8bb0": {
         "message": "스페이스 삭제…"
@@ -2145,6 +2289,9 @@
         "message": "닫기"
     },
     "dismiss_d97b3f": {
+        "message": "닫기"
+    },
+    "dismiss_df320a": {
         "message": "닫기"
     },
     "dismiss_fdb5c6": {
@@ -2316,6 +2463,9 @@
         "message": "주석 편집"
     },
     "edit_bookmark": {
+        "message": "북마크 편집"
+    },
+    "edit_bookmark_1100e8": {
         "message": "북마크 편집"
     },
     "edit_bookmark_9619a3": {
@@ -2689,6 +2839,9 @@
     },
     "finish_signing_in_in_your_browser": {
         "message": "브라우저에서 로그인을 완료해 주세요"
+    },
+    "finish_signing_in_in_your_browser_this": {
+        "message": "브라우저에서 로그인을 완료하세요. 완료하면 이 윈도우가 이어서 진행돼요."
     },
     "finish_signing_out_in_your_browser": {
         "message": "브라우저에서 로그아웃을 완료해 주세요."
@@ -3080,6 +3233,9 @@
     "group_tab": {
         "message": "탭 그룹 지정"
     },
+    "group_tabs": {
+        "message": "탭을 그룹으로 묶기"
+    },
     "group_tabs_opened_from_links": {
         "message": "링크에서 연 탭을 그룹으로 묶기"
     },
@@ -3229,6 +3385,9 @@
     },
     "idle": {
         "message": "대기 중"
+    },
+    "if_a_mac_set_up_for_sync": {
+        "message": "그 전에 동기화가 설정된 Mac이 온라인 상태가 되면, 그 Mac에서 본인이 요청했는지 물어요."
     },
     "if_you_allow_every_agent_that_connects": {
         "message": "허용하면 연결하는 모든 에이전트가 따로 묻지 않고 전체 제어 권한을 갖게 돼요. 설정 ▸ 개발자에서 언제든지 되돌릴 수 있어요."
@@ -3494,6 +3653,9 @@
     "layout_selection": {
         "message": "레이아웃 선택"
     },
+    "learn_more": {
+        "message": "자세히 알아보기"
+    },
     "leave_empty_to_use_the_auto_generated": {
         "message": "비워 두면 자동 생성된 이름이 사용돼요."
     },
@@ -3725,6 +3887,18 @@
     "move": {
         "message": "이동"
     },
+    "move_bookmark": {
+        "message": "북마크 이동"
+    },
+    "move_bookmark_to_space": {
+        "message": "북마크를 스페이스로 이동"
+    },
+    "move_bookmarks": {
+        "message": "북마크 이동"
+    },
+    "move_bookmarks_to_space": {
+        "message": "북마크를 스페이스로 이동"
+    },
     "move_focus_to_an_open_popup": {
         "message": "열린 팝업으로 포커스를 이동해요."
     },
@@ -3739,6 +3913,9 @@
     },
     "move_focus_to_the_previous_tab_group": {
         "message": "이전 탭 그룹으로 포커스를 이동해요."
+    },
+    "move_group": {
+        "message": "그룹 이동"
     },
     "move_pane": {
         "message": "패널 이동"
@@ -3755,11 +3932,20 @@
     "move_pane_up": {
         "message": "포커스된 패널 위로 이동"
     },
+    "move_pinned_tab": {
+        "message": "고정 탭 이동"
+    },
     "move_sidebar_to_left": {
         "message": "사이드바 왼쪽으로 이동"
     },
     "move_sidebar_to_right": {
         "message": "사이드바 오른쪽으로 이동"
+    },
+    "move_split": {
+        "message": "분할 이동"
+    },
+    "move_tab": {
+        "message": "탭 이동"
     },
     "move_tab_left": {
         "message": "탭 왼쪽으로 이동"
@@ -3770,8 +3956,17 @@
     "move_tab_to_new_window": {
         "message": "탭을 새 윈도우로 이동"
     },
+    "move_tab_to_space": {
+        "message": "탭을 스페이스로 이동"
+    },
+    "move_tabs": {
+        "message": "탭 이동"
+    },
     "move_tabs_to_group": {
         "message": "탭을 그룹으로 이동"
+    },
+    "move_tabs_to_space": {
+        "message": "탭을 스페이스로 이동"
     },
     "move_the_current_tab_one_position_to": {
         "message": "현재 탭을 왼쪽으로 한 칸 이동해요."
@@ -3782,11 +3977,17 @@
     "move_the_current_tab_to_a_new": {
         "message": "현재 탭을 새 윈도우로 이동해요."
     },
+    "move_to_bookmarks": {
+        "message": "북마크로 이동"
+    },
     "move_to_group": {
         "message": "그룹으로 이동"
     },
     "move_to_new_group": {
         "message": "새 그룹으로 이동"
+    },
+    "move_to_pinned_tabs": {
+        "message": "고정된 탭으로 이동"
     },
     "move_to_space": {
         "message": "스페이스로 이동"
@@ -3794,11 +3995,17 @@
     "move_to_space_0e9fa0": {
         "message": "스페이스로 이동"
     },
+    "move_to_space_7299ae": {
+        "message": "스페이스로 이동"
+    },
     "move_to_space_885ed6": {
         "message": "스페이스로 이동"
     },
     "move_to_space_90b3a5": {
         "message": "스페이스로 이동"
+    },
+    "move_to_tabs": {
+        "message": "탭으로 이동"
     },
     "move_to_the_next_matching_text_on": {
         "message": "페이지에서 다음으로 일치하는 텍스트로 이동해요."
@@ -4175,6 +4382,9 @@
     "no_history": {
         "message": "방문 기록 없음"
     },
+    "no_it_wasn_t_me": {
+        "message": "아니요, 내가 요청하지 않았어요"
+    },
     "no_longer_existed": {
         "message": "%lld개는 이미 없음"
     },
@@ -4283,6 +4493,9 @@
     "not_now_65c5ec": {
         "message": "나중에"
     },
+    "not_now_764338": {
+        "message": "나중에"
+    },
     "not_now_dbe7ce": {
         "message": "나중에"
     },
@@ -4309,6 +4522,9 @@
     },
     "nothing_is_blocked_until_a_rule_set": {
         "message": "규칙 세트를 다운로드하기 전에는 아무것도 차단되지 않아요."
+    },
+    "nothing_is_deleted_for_48_hours_after": {
+        "message": "요청한 후 48시간 동안은 아무것도 삭제되지 않아요. 그 후에 이 Mac에서 새로 시작을 완료해요."
     },
     "nothing_was_created": {
         "message": "만들어진 항목이 없어요."
@@ -4356,6 +4572,9 @@
         "message": "확인"
     },
     "ok_31d947": {
+        "message": "확인"
+    },
+    "ok_4593e0": {
         "message": "확인"
     },
     "ok_47e119": {
@@ -4460,6 +4679,9 @@
     "open_a_tab_in_split_view": {
         "message": "분할 보기로 탭을 열어요."
     },
+    "open_account_page": {
+        "message": "계정 페이지 열기"
+    },
     "open_as_split": {
         "message": "분할로 열기"
     },
@@ -4561,6 +4783,9 @@
     },
     "open_source_software_d59d8c": {
         "message": "오픈 소스 소프트웨어"
+    },
+    "open_sync_setup_to_see_when_you": {
+        "message": "새로 시작을 언제 완료할 수 있는지 보려면 동기화 설정을 여세요."
     },
     "open_tabs": {
         "message": "열린 탭"
@@ -4826,7 +5051,16 @@
     "pin_split": {
         "message": "분할 고정"
     },
+    "pin_split_9483bf": {
+        "message": "분할 고정"
+    },
     "pin_tab": {
+        "message": "탭 고정"
+    },
+    "pin_tab_5af6b9": {
+        "message": "탭 고정"
+    },
+    "pin_tabs": {
         "message": "탭 고정"
     },
     "pink": {
@@ -5054,6 +5288,9 @@
     "reader_view_is_unavailable_on_this_page": {
         "message": "이 페이지에서는 읽기 모드를 사용할 수 없어요"
     },
+    "ready_to_start_over": {
+        "message": "새로 시작 준비 완료"
+    },
     "reauthenticate": {
         "message": "다시 인증"
     },
@@ -5089,6 +5326,9 @@
     },
     "redo_75047e": {
         "message": "실행 복귀"
+    },
+    "redo_8fbe30": {
+        "message": "%@ 실행 복귀"
     },
     "redo_the_last_undone_edit": {
         "message": "마지막으로 실행 취소한 편집을 다시 실행해요."
@@ -5129,6 +5369,9 @@
     "removal": {
         "message": "제거"
     },
+    "removal_options_appear_once_the_device_list": {
+        "message": "기기 목록을 불러오면 제거 옵션이 표시돼요."
+    },
     "remove": {
         "message": "제거"
     },
@@ -5151,6 +5394,9 @@
         "message": "제거"
     },
     "remove_from_group": {
+        "message": "그룹에서 제거"
+    },
+    "remove_from_group_ac50e6": {
         "message": "그룹에서 제거"
     },
     "remove_from_list": {
@@ -5210,6 +5456,9 @@
     "rename_79564a": {
         "message": "이름 변경"
     },
+    "rename_c3246b": {
+        "message": "이름 변경"
+    },
     "rename_e2b92b": {
         "message": "이름 변경…"
     },
@@ -5217,6 +5466,9 @@
         "message": "그룹 이름 변경"
     },
     "rename_group_407ce6": {
+        "message": "그룹 이름 변경"
+    },
+    "rename_group_6bf50e": {
         "message": "그룹 이름 변경"
     },
     "rename_selected_profile": {
@@ -5288,10 +5540,19 @@
     "request_approval_from_another_device": {
         "message": "다른 기기에 승인 요청"
     },
+    "request_approved": {
+        "message": "요청 승인됨"
+    },
+    "request_declined": {
+        "message": "요청 거부됨"
+    },
     "request_denied": {
         "message": "요청 거부됨"
     },
     "request_expired": {
+        "message": "요청 만료됨"
+    },
+    "request_ran_out": {
         "message": "요청 만료됨"
     },
     "requires_a_phi_account_and_sign_in": {
@@ -5458,6 +5719,9 @@
     },
     "same_as_general": {
         "message": "일반 설정과 동일"
+    },
+    "same_code_let_it_join": {
+        "message": "코드 일치, 참여 허용"
     },
     "save": {
         "message": "저장"
@@ -5972,6 +6236,9 @@
     "show_visits_around_this": {
         "message": "이 방문 전후 보기"
     },
+    "shows_this_code_on_its_start_over": {
+        "message": "“%@”의 새로 시작 페이지 또는 설정 → 동기화에 이 코드가 표시돼요. 같은 코드가 표시된 경우에만 참여를 허용하세요. 코드가 다르면 취소한 다음, 설정 → 동기화에서 요청을 거부하세요."
+    },
     "sidebar_media": {
         "message": "미니 플레이어"
     },
@@ -6023,6 +6290,9 @@
     "sign_in_instead": {
         "message": "대신 로그인하기"
     },
+    "sign_in_to_continue": {
+        "message": "계속하려면 로그인하세요"
+    },
     "sign_in_to_phi_or_continue_as": {
         "message": "마이그레이션하기 전에 Phi에 로그인하거나 게스트로 계속해 주세요."
     },
@@ -6037,6 +6307,9 @@
     },
     "sign_in_to_use_phi_ai": {
         "message": "Phi AI를 사용하려면 로그인해 주세요"
+    },
+    "sign_in_with_the_account_you_re": {
+        "message": "동기화를 설정하려는 계정으로 로그인하세요."
     },
     "sign_out": {
         "message": "로그아웃"
@@ -6124,6 +6397,9 @@
     },
     "some_synced_data_couldn_t_be_read": {
         "message": "일부 동기화된 데이터를 읽을 수 없음"
+    },
+    "someone_may_have_access_to_your_account": {
+        "message": "누군가 계정에 접근할 수 있는 상태일 수 있어요."
     },
     "something_went_wrong": {
         "message": "문제가 생겼나요? "
@@ -6223,6 +6499,21 @@
     },
     "start_migration": {
         "message": "마이그레이션 시작"
+    },
+    "start_over_again": {
+        "message": "다시 새로 시작하기"
+    },
+    "start_over_pending": {
+        "message": "새로 시작 대기 중"
+    },
+    "start_over_requested": {
+        "message": "새로 시작 요청됨"
+    },
+    "start_over_without_the_old_data": {
+        "message": "이전 데이터 없이 새로 시작할까요?"
+    },
+    "start_over_without_the_old_data_cae731": {
+        "message": "이전 데이터 없이 새로 시작"
     },
     "starting_restore": {
         "message": "복원 시작 중…"
@@ -6419,6 +6710,9 @@
     "that_export_is_no_longer_available_try": {
         "message": "해당 내보내기는 더 이상 사용할 수 없어요. 다시 시도해 새 내보내기를 요청해 주세요."
     },
+    "that_mac_can_now_set_up_sync": {
+        "message": "이제 그 Mac에서 동기화를 설정할 수 있어요. 아무것도 삭제되지 않았어요."
+    },
     "that_request_already_expired": {
         "message": "해당 요청은 이미 만료되었어요."
     },
@@ -6461,6 +6755,9 @@
     "the_data_export_service_is_temporarily_unavailable": {
         "message": "데이터 내보내기 서비스를 일시적으로 사용할 수 없어요. 나중에 다시 시도해 주세요."
     },
+    "the_data_stored_for_this_account_on": {
+        "message": "동기화 서버에 이 계정으로 저장된 데이터가 삭제돼요. 삭제된 데이터는 복구할 수 없어요."
+    },
     "the_deletion_service_is_temporarily_unavailable_please": {
         "message": "삭제 서비스를 일시적으로 사용할 수 없어요. 잠시 후 다시 시도해 주세요."
     },
@@ -6471,7 +6768,7 @@
         "message": "종료일은 시작일과 같거나 그 이후여야 해요."
     },
     "the_folder_and_its_contents_will_be": {
-        "message": "폴더와 포함된 항목이 삭제돼요. 이 작업은 되돌릴 수 없어요."
+        "message": "폴더와 포함된 항목이 삭제돼요."
     },
     "the_folio_folder_could_not_be_read": {
         "message": "Folio 폴더를 읽을 수 없었어요."
@@ -6535,6 +6832,9 @@
     },
     "the_time_machine_backup_deletion_was_interrupted": {
         "message": "Time Machine 백업 삭제가 중단됐어요."
+    },
+    "the_waiting_period_is_over_continue_to": {
+        "message": "대기 기간이 끝났어요. 계속을 선택하면 이전 동기화 데이터가 삭제되고 이 Mac에 동기화가 설정돼요."
     },
     "the_website_filter_matches_the_exact_domain": {
         "message": "웹사이트 필터는 정확히 일치하는 도메인만 찾아요. 하위 도메인은 포함되지 않아요."
@@ -6623,6 +6923,9 @@
     "this_finishes_the_reset_you_confirmed_earlier": {
         "message": "앞서 확인한 재설정을 완료해요: 이 Mac이 동기화에서 제거되고 이 계정에 저장된 모든 동기화 데이터가 삭제돼요. 로컬 브라우징 데이터는 이 Mac에 그대로 남아요."
     },
+    "this_is_only_possible_when_every_mac": {
+        "message": "동기화가 설정된 모든 Mac이 30일 동안 사용되지 않은 경우에만 가능해요."
+    },
     "this_is_the_last_device_set_up": {
         "message": "이 기기는 동기화가 설정된 마지막 기기예요. 이 기기를 제거하고 이 계정에 저장된 모든 동기화 데이터를 삭제하거나, 먼저 다른 기기에서 동기화를 설정할 수 있어요."
     },
@@ -6667,6 +6970,9 @@
     },
     "this_replaces_the_phi_user_data_folder": {
         "message": "Phi 사용자 데이터 폴더를 아카이브로 교체하고 Phi를 다시 시작해요. 먼저 작업 내용을 저장해 주세요."
+    },
+    "this_request_ran_out_you_can_start": {
+        "message": "이 요청은 만료되었어요. 다시 새로 시작할 수 있어요."
     },
     "this_request_timed_out_you_can_try": {
         "message": "요청 시간이 초과되었어요. 다시 시도할 수 있어요."
@@ -6851,6 +7157,9 @@
     "try_again_ba7845": {
         "message": "다시 시도"
     },
+    "try_again_e38f62": {
+        "message": "다시 시도"
+    },
     "try_again_fe49b5": {
         "message": "다시 시도"
     },
@@ -6911,11 +7220,17 @@
     "undo_55da45": {
         "message": "실행 취소"
     },
+    "undo_cb1961": {
+        "message": "%@ 실행 취소"
+    },
     "undo_the_last_edit": {
         "message": "마지막 편집을 실행 취소해요."
     },
     "ungroup": {
         "message": "그룹 해제"
+    },
+    "ungroup_tabs": {
+        "message": "탭 그룹 해제"
     },
     "uninstall": {
         "message": "제거"
@@ -6979,6 +7294,12 @@
     },
     "unpin_split_417f2c": {
         "message": "분할 고정 해제"
+    },
+    "unpin_split_7d0974": {
+        "message": "분할 고정 해제"
+    },
+    "unpin_tab": {
+        "message": "탭 고정 해제"
     },
     "unsigned": {
         "message": "서명 없음"
@@ -7196,6 +7517,9 @@
     "wants_to_control_phi_browser": {
         "message": "“%@”이(가) Phi Browser를 제어하려고 해요"
     },
+    "was_that_you": {
+        "message": "본인이 요청한 것이 맞나요?"
+    },
     "we_found_profiles_on_this_mac_and": {
         "message": "이 Mac과 계정에서 자동으로 연결되지 않는 프로필을 발견했어요. 각 로컬 프로필이 속할 계정 프로필을 선택하세요."
     },
@@ -7268,6 +7592,9 @@
     "yellow": {
         "message": "노랑"
     },
+    "yes_let_that_mac_join": {
+        "message": "예, 그 Mac의 참여 허용"
+    },
     "yesterday": {
         "message": "어제"
     },
@@ -7289,6 +7616,12 @@
     "you_already_migrated_from_for_this_account": {
         "message": "이 계정에서는 이미 %@에서 마이그레이션한 적이 있어요. 다시 마이그레이션하면 프로필과 스페이스 세트가 하나 더 만들어지며, 기존 세트는 업데이트되지 않아요."
     },
+    "you_can_finish_starting_over_from": {
+        "message": "%@부터 새로 시작을 완료할 수 있어요."
+    },
+    "you_can_finish_starting_over_on_this": {
+        "message": "%@부터 이 Mac에서 새로 시작을 완료할 수 있어요. 완료하기 전까지는 아무것도 삭제되지 않아요. 그 전에 온라인 상태가 되는 동기화가 설정된 Mac에서는 본인이 요청했는지 물어요."
+    },
     "you_have_more_than_one_profile_so": {
         "message": "프로필이 여러 개라서 각 프로필이 자체 설정을 관리해요."
     },
@@ -7297,6 +7630,9 @@
     },
     "you_ll_return_to_the_sign_in": {
         "message": "로그인 화면으로 돌아가요."
+    },
+    "you_ll_sign_in_again_to_confirm": {
+        "message": "본인 확인을 위해 다시 로그인해야 해요."
     },
     "you_re_using_phi_without_signing_in": {
         "message": "로그인하지 않고 Phi를 사용하고 있어요"

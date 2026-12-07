@@ -5,6 +5,24 @@
     "a_deletion_request_for_this_account_is": {
         "message": "Ya se está procesando una solicitud de eliminación para esta cuenta. Recibirás un comprobante por correo electrónico cuando se complete la eliminación.\n\nPhi cerrará tu sesión, eliminará sus datos de este Mac y se cerrará."
     },
+    "a_mac_asked_to_start_sync_over": {
+        "message": "Un Mac solicitó empezar la sincronización de cero"
+    },
+    "a_mac_set_up_for_sync_is": {
+        "message": "Un Mac configurado para la sincronización sigue en uso"
+    },
+    "a_mac_set_up_for_sync_let": {
+        "message": "Un Mac configurado para la sincronización permitió que este Mac se uniera. No se eliminó nada. Continúa la configuración para terminar."
+    },
+    "a_mac_set_up_for_sync_was": {
+        "message": "Un Mac configurado para la sincronización se usó el %@. Usa ese Mac para aprobar este, o elimínalo allí."
+    },
+    "a_mac_set_up_for_sync_was_9f1b1f": {
+        "message": "Un Mac configurado para la sincronización se usó hace poco. Usa ese Mac para aprobar este, o elimínalo allí."
+    },
+    "a_mac_set_up_for_sync_will": {
+        "message": "Un Mac configurado para la sincronización preguntará si fuiste tú y mostrará este código. Permite allí que este Mac se una solo si los códigos son iguales."
+    },
     "a_migration_is_already_running_try_again": {
         "message": "Ya hay una migración en curso. Inténtalo de nuevo cuando haya terminado."
     },
@@ -68,6 +86,12 @@
     "add_as_new": {
         "message": "Agregar como nuevo"
     },
+    "add_bookmark": {
+        "message": "Agregar marcador"
+    },
+    "add_bookmarks": {
+        "message": "Agregar marcadores"
+    },
     "add_bottom": {
         "message": "Agregar abajo"
     },
@@ -79,6 +103,9 @@
     },
     "add_filter": {
         "message": "Agregar filtro…"
+    },
+    "add_folder": {
+        "message": "Agregar carpeta"
     },
     "add_here": {
         "message": "Agregar aquí"
@@ -153,6 +180,9 @@
         "message": "Agregar a carpeta"
     },
     "add_to_group": {
+        "message": "Agregar a grupo"
+    },
+    "add_to_group_49ebff": {
         "message": "Agregar a grupo"
     },
     "add_top": {
@@ -458,6 +488,18 @@
     "another_device_has_joined_this_account_since": {
         "message": "Otro dispositivo se ha unido a esta cuenta desde entonces, así que no se eliminó nada. En su lugar, puedes eliminar este Mac de la sincronización."
     },
+    "another_mac_already_asked": {
+        "message": "Otro Mac ya lo solicitó"
+    },
+    "another_mac_already_asked_to_start_over": {
+        "message": "Otro Mac ya solicitó empezar de cero. Podrá terminar a partir del %1$@; si nunca lo hace, podrás volver a solicitarlo a partir del %2$@."
+    },
+    "another_mac_already_asked_to_start_over_db0d37": {
+        "message": "Otro Mac ya solicitó empezar de cero. Inténtalo de nuevo más tarde."
+    },
+    "another_mac_declined_this_request": {
+        "message": "Otro Mac rechazó esta solicitud."
+    },
     "answer_for": {
         "message": "Respuesta para"
     },
@@ -512,6 +554,9 @@
     "approve_an_agent_request_for_10_minutes": {
         "message": "Aprueba una solicitud de un agente durante 10 minutos o siempre, y aparecerá aquí."
     },
+    "approve_bcbf2b": {
+        "message": "Aprobar"
+    },
     "aqua": {
         "message": "Aqua"
     },
@@ -550,6 +595,21 @@
     },
     "ask_every_time": {
         "message": "Preguntar cada vez"
+    },
+    "asked_on_to_delete_the_sync_data": {
+        "message": "“%1$@” (%2$@) solicitó el %3$@ eliminar los datos de sincronización almacenados para esta cuenta y empezar la sincronización de cero. Ese Mac podrá eliminarlos a partir del %4$@.\n\nElige Sí solo si lo solicitaste tú en ese Mac: ese Mac obtendrá entonces acceso a tus datos sincronizados y no se eliminará nada. Si no reconoces ese Mac, elige No."
+    },
+    "asked_on_to_delete_this_account_s": {
+        "message": "“%1$@” (%2$@) solicitó el %3$@ eliminar los datos de sincronización de esta cuenta y empezar de cero. Ese Mac podrá eliminarlos a partir del %4$@. Elige Aprobar solo si lo solicitaste tú en ese Mac: ese Mac obtendrá entonces acceso a tus datos sincronizados."
+    },
+    "asked_to_start_sync_over_and_the": {
+        "message": "“%@” solicitó empezar la sincronización de cero, y ya pasó el plazo para permitir que se una desde este Mac. Si no fuiste tú, rechaza la solicitud ahora para conservar tus datos sincronizados. Si fuiste tú y quieres conservar tus datos, cancela la solicitud en ese Mac, luego vuelve a configurar allí la sincronización y apruébalo en Configuración → Sincronización en este Mac."
+    },
+    "asked_to_start_sync_over_answer_above": {
+        "message": "Solicitó empezar la sincronización de cero. Responde arriba."
+    },
+    "asked_to_start_sync_over_it_can": {
+        "message": "“%@” solicitó empezar la sincronización de cero. Ya no puede unirse desde aquí. Rechaza la solicitud si no fuiste tú."
     },
     "assign": {
         "message": "Asignar"
@@ -609,6 +669,9 @@
         "message": "Atrás"
     },
     "back_3ac993": {
+        "message": "Atrás"
+    },
+    "back_3d0bd6": {
         "message": "Atrás"
     },
     "back_6817d2": {
@@ -857,6 +920,12 @@
     "can_t_import_browser_data": {
         "message": "No se pueden importar los datos del navegador"
     },
+    "can_t_redo_it_changed_since_then": {
+        "message": "No se puede rehacer “%@”. Hubo cambios desde entonces."
+    },
+    "can_t_undo_it_changed_since_then": {
+        "message": "No se puede deshacer “%@”. Hubo cambios desde entonces."
+    },
     "cancel": {
         "message": "Cancelar"
     },
@@ -897,6 +966,9 @@
         "message": "Cancelar"
     },
     "cancel_5b5aee": {
+        "message": "Cancelar"
+    },
+    "cancel_5b9b53": {
         "message": "Cancelar"
     },
     "cancel_631f16": {
@@ -1007,6 +1079,12 @@
     "cancel_f86af4": {
         "message": "Cancelar"
     },
+    "cancel_fce0ec": {
+        "message": "Cancelar"
+    },
+    "cancel_request": {
+        "message": "Cancelar solicitud"
+    },
     "canceled": {
         "message": "Cancelado"
     },
@@ -1037,6 +1115,9 @@
     "change_folder_icon": {
         "message": "Cambiar el icono de la carpeta"
     },
+    "change_group_color": {
+        "message": "Cambiar color del grupo"
+    },
     "change_icon": {
         "message": "Cambiar icono…"
     },
@@ -1051,6 +1132,9 @@
     },
     "change_icon_78ac45": {
         "message": "Cambiar icono…"
+    },
+    "change_icon_7c7e9b": {
+        "message": "Cambiar icono"
     },
     "change_pinned_tab_scope": {
         "message": "¿Cambiar el ámbito de las pestañas fijadas?"
@@ -1094,6 +1178,9 @@
     "change_theme_c8cd55": {
         "message": "Cambiar tema"
     },
+    "change_your_password_and_review_your_signed": {
+        "message": "Cambia tu contraseña y revisa los dispositivos con sesión iniciada."
+    },
     "changes_from_to": {
         "message": "%1$@ cambia de %2$@ a %3$@"
     },
@@ -1115,6 +1202,9 @@
     "check_for_update_9e397e": {
         "message": "Buscar actualizaciones…"
     },
+    "check_the_code": {
+        "message": "Comprueba el código"
+    },
     "check_the_document_for_spelling_errors": {
         "message": "Comprueba si el documento tiene errores de ortografía."
     },
@@ -1129,6 +1219,9 @@
     },
     "checking_sync_status": {
         "message": "Comprobando el estado de la sincronización…"
+    },
+    "checking_which_devices_are_set_up_for": {
+        "message": "Comprobando qué dispositivos están configurados para la sincronización…"
     },
     "choose": {
         "message": "Seleccionar"
@@ -1304,6 +1397,12 @@
     "close_412a1b": {
         "message": "Cerrar"
     },
+    "close_743cea": {
+        "message": "Cerrar"
+    },
+    "close_937694": {
+        "message": "Cerrar"
+    },
     "close_9f9dbb": {
         "message": "Cerrar"
     },
@@ -1367,6 +1466,9 @@
     "close_tab_c9edce": {
         "message": "Cerrar pestaña"
     },
+    "close_tab_dfa4db": {
+        "message": "Cerrar pestaña"
+    },
     "close_tab_f52cc8": {
         "message": "Cerrar pestaña"
     },
@@ -1374,6 +1476,9 @@
         "message": "Cerrar grupo de pestañas"
     },
     "close_tabs": {
+        "message": "Cerrar pestañas"
+    },
+    "close_tabs_0bb152": {
         "message": "Cerrar pestañas"
     },
     "close_tabs_above": {
@@ -1565,10 +1670,19 @@
     "continue_00d1c8": {
         "message": "Continuar"
     },
+    "continue_2bcbb5": {
+        "message": "Continuar"
+    },
     "continue_34b76e": {
         "message": "Continuar"
     },
+    "continue_dc162c": {
+        "message": "Continuar"
+    },
     "continue_setup": {
+        "message": "Continuar la configuración"
+    },
+    "continue_setup_d245": {
         "message": "Continuar la configuración"
     },
     "control_media_playing_in_background_tabs_from": {
@@ -1724,11 +1838,23 @@
     "couldn_t_be_imported": {
         "message": "No se pudo importar"
     },
+    "couldn_t_cancel_the_request_check_your": {
+        "message": "No se pudo cancelar la solicitud. Revisa tu conexión y vuelve a intentarlo."
+    },
     "couldn_t_change_memory_collection": {
         "message": "No se pudo cambiar la recopilación de recuerdos"
     },
+    "couldn_t_check_which_devices_are_set": {
+        "message": "No se pudo comprobar qué dispositivos están configurados para la sincronización"
+    },
     "couldn_t_clear_history": {
         "message": "No se pudo borrar el historial: %@"
+    },
+    "couldn_t_confirm_a_recent_sign_in": {
+        "message": "No se pudo confirmar un inicio de sesión reciente. Inténtalo de nuevo en unos minutos."
+    },
+    "couldn_t_confirm_your_sign_in_try": {
+        "message": "No se pudo confirmar tu inicio de sesión. Inténtalo de nuevo."
     },
     "couldn_t_connect_to_sync_check_your": {
         "message": "No se pudo conectar con la sincronización. Revisa tu conexión y vuelve a intentarlo."
@@ -1811,11 +1937,17 @@
     "couldn_t_save_this_page": {
         "message": "No se pudo guardar esta página"
     },
+    "couldn_t_send_the_request_to_start": {
+        "message": "No se pudo enviar la solicitud para empezar de cero. Inténtalo de nuevo."
+    },
     "couldn_t_set_up_a_profile_for": {
         "message": "Aún no se pudo configurar un Perfil para la sincronización. Se volverá a intentar automáticamente."
     },
     "couldn_t_start_guest_mode": {
         "message": "No se pudo iniciar el modo Invitado"
+    },
+    "couldn_t_start_sync_over_try_again": {
+        "message": "No se pudo empezar la sincronización de cero. Inténtalo de nuevo."
     },
     "couldn_t_start_sync_try_again_later": {
         "message": "No se pudo iniciar la sincronización. Inténtalo de nuevo más tarde."
@@ -1922,6 +2054,9 @@
     "days_ago": {
         "message": "hace %d días"
     },
+    "decline": {
+        "message": "Rechazar"
+    },
     "decrease_the_zoom_level_of_the_current": {
         "message": "Reduce el nivel de zoom de la página actual."
     },
@@ -1985,11 +2120,17 @@
     "delete_bookmark": {
         "message": "¿Eliminar %d marcador?"
     },
+    "delete_bookmark_e9cb03": {
+        "message": "Eliminar marcador"
+    },
     "delete_bookmark_f13d41": {
         "message": "Eliminar %d marcador"
     },
     "delete_bookmarks": {
         "message": "¿Eliminar %d marcadores?"
+    },
+    "delete_bookmarks_1cadc3": {
+        "message": "Eliminar marcadores"
     },
     "delete_bookmarks_93bf2f": {
         "message": "Eliminar %d marcadores"
@@ -2053,6 +2194,9 @@
     },
     "delete_space_601a1a": {
         "message": "Eliminar Espacio…"
+    },
+    "delete_space_b2246f": {
+        "message": "Eliminar Espacio"
     },
     "delete_space_be8bb0": {
         "message": "Eliminar Espacio…"
@@ -2145,6 +2289,9 @@
         "message": "Quitar"
     },
     "dismiss_d97b3f": {
+        "message": "Quitar"
+    },
+    "dismiss_df320a": {
         "message": "Quitar"
     },
     "dismiss_fdb5c6": {
@@ -2316,6 +2463,9 @@
         "message": "Editar anotación"
     },
     "edit_bookmark": {
+        "message": "Editar marcador"
+    },
+    "edit_bookmark_1100e8": {
         "message": "Editar marcador"
     },
     "edit_bookmark_9619a3": {
@@ -2689,6 +2839,9 @@
     },
     "finish_signing_in_in_your_browser": {
         "message": "Termina de iniciar sesión en tu navegador"
+    },
+    "finish_signing_in_in_your_browser_this": {
+        "message": "Termina de iniciar sesión en tu navegador. Esta ventana continuará cuando acabes."
     },
     "finish_signing_out_in_your_browser": {
         "message": "Termina de cerrar sesión en tu navegador."
@@ -3080,6 +3233,9 @@
     "group_tab": {
         "message": "Agrupar pestaña"
     },
+    "group_tabs": {
+        "message": "Agrupar pestañas"
+    },
     "group_tabs_opened_from_links": {
         "message": "Agrupar las pestañas abiertas desde enlaces"
     },
@@ -3229,6 +3385,9 @@
     },
     "idle": {
         "message": "inactivo"
+    },
+    "if_a_mac_set_up_for_sync": {
+        "message": "Si un Mac configurado para la sincronización vuelve a estar en línea antes de ese momento, ese Mac preguntará si fuiste tú."
     },
     "if_you_allow_every_agent_that_connects": {
         "message": "Si lo permites, todos los agentes que se conecten obtendrán control total sin preguntarte. Puedes revertirlo en cualquier momento en Configuración ▸ Desarrollador."
@@ -3494,6 +3653,9 @@
     "layout_selection": {
         "message": "Selección de diseño"
     },
+    "learn_more": {
+        "message": "Más información"
+    },
     "leave_empty_to_use_the_auto_generated": {
         "message": "Déjalo vacío para usar el nombre generado automáticamente."
     },
@@ -3725,6 +3887,18 @@
     "move": {
         "message": "Mover"
     },
+    "move_bookmark": {
+        "message": "Mover marcador"
+    },
+    "move_bookmark_to_space": {
+        "message": "Mover marcador a otro Espacio"
+    },
+    "move_bookmarks": {
+        "message": "Mover marcadores"
+    },
+    "move_bookmarks_to_space": {
+        "message": "Mover marcadores a otro Espacio"
+    },
     "move_focus_to_an_open_popup": {
         "message": "Lleva el foco a una ventana emergente abierta."
     },
@@ -3739,6 +3913,9 @@
     },
     "move_focus_to_the_previous_tab_group": {
         "message": "Lleva el foco al grupo de pestañas anterior."
+    },
+    "move_group": {
+        "message": "Mover grupo"
     },
     "move_pane": {
         "message": "Mover panel"
@@ -3755,11 +3932,20 @@
     "move_pane_up": {
         "message": "Mover panel enfocado hacia arriba"
     },
+    "move_pinned_tab": {
+        "message": "Mover pestaña fijada"
+    },
     "move_sidebar_to_left": {
         "message": "Mover barra lateral a la izquierda"
     },
     "move_sidebar_to_right": {
         "message": "Mover barra lateral a la derecha"
+    },
+    "move_split": {
+        "message": "Mover vista dividida"
+    },
+    "move_tab": {
+        "message": "Mover pestaña"
     },
     "move_tab_left": {
         "message": "Mover pestaña a la izquierda"
@@ -3770,8 +3956,17 @@
     "move_tab_to_new_window": {
         "message": "Mover pestaña a una ventana nueva"
     },
+    "move_tab_to_space": {
+        "message": "Mover pestaña a otro Espacio"
+    },
+    "move_tabs": {
+        "message": "Mover pestañas"
+    },
     "move_tabs_to_group": {
         "message": "Mover pestañas a un grupo"
+    },
+    "move_tabs_to_space": {
+        "message": "Mover pestañas a otro Espacio"
     },
     "move_the_current_tab_one_position_to": {
         "message": "Mueve la pestaña actual una posición a la izquierda."
@@ -3782,11 +3977,17 @@
     "move_the_current_tab_to_a_new": {
         "message": "Mueve la pestaña actual a una ventana nueva."
     },
+    "move_to_bookmarks": {
+        "message": "Mover a marcadores"
+    },
     "move_to_group": {
         "message": "Mover a un grupo"
     },
     "move_to_new_group": {
         "message": "Mover a un grupo nuevo"
+    },
+    "move_to_pinned_tabs": {
+        "message": "Mover a pestañas fijadas"
     },
     "move_to_space": {
         "message": "Mover a un Espacio"
@@ -3794,11 +3995,17 @@
     "move_to_space_0e9fa0": {
         "message": "Mover a un Espacio"
     },
+    "move_to_space_7299ae": {
+        "message": "Mover a otro Espacio"
+    },
     "move_to_space_885ed6": {
         "message": "Mover a un Espacio"
     },
     "move_to_space_90b3a5": {
         "message": "Mover a otro Espacio"
+    },
+    "move_to_tabs": {
+        "message": "Mover a pestañas"
     },
     "move_to_the_next_matching_text_on": {
         "message": "Va a la siguiente coincidencia de texto en la página."
@@ -4175,6 +4382,9 @@
     "no_history": {
         "message": "Sin historial"
     },
+    "no_it_wasn_t_me": {
+        "message": "No, no fui yo"
+    },
     "no_longer_existed": {
         "message": "ya no existían: %lld"
     },
@@ -4283,6 +4493,9 @@
     "not_now_65c5ec": {
         "message": "Ahora no"
     },
+    "not_now_764338": {
+        "message": "Ahora no"
+    },
     "not_now_dbe7ce": {
         "message": "Ahora no"
     },
@@ -4309,6 +4522,9 @@
     },
     "nothing_is_blocked_until_a_rule_set": {
         "message": "No se bloquea nada hasta que se descargue un conjunto de reglas."
+    },
+    "nothing_is_deleted_for_48_hours_after": {
+        "message": "No se elimina nada durante las 48 horas siguientes a tu solicitud. Después, completarás en este Mac el proceso para empezar de cero."
     },
     "nothing_was_created": {
         "message": "No se creó nada."
@@ -4357,6 +4573,9 @@
     },
     "ok_31d947": {
         "message": "OK"
+    },
+    "ok_4593e0": {
+        "message": "Aceptar"
     },
     "ok_47e119": {
         "message": "OK"
@@ -4460,6 +4679,9 @@
     "open_a_tab_in_split_view": {
         "message": "Abre una pestaña en vista dividida."
     },
+    "open_account_page": {
+        "message": "Abrir la página de la cuenta"
+    },
     "open_as_split": {
         "message": "Abrir en vista dividida"
     },
@@ -4561,6 +4783,9 @@
     },
     "open_source_software_d59d8c": {
         "message": "software de código abierto"
+    },
+    "open_sync_setup_to_see_when_you": {
+        "message": "Abre la configuración de sincronización para ver cuándo podrás completar el proceso para empezar de cero."
     },
     "open_tabs": {
         "message": "Pestañas abiertas"
@@ -4826,8 +5051,17 @@
     "pin_split": {
         "message": "Fijar vista dividida"
     },
+    "pin_split_9483bf": {
+        "message": "Fijar vista dividida"
+    },
     "pin_tab": {
         "message": "Fijar pestaña"
+    },
+    "pin_tab_5af6b9": {
+        "message": "Fijar pestaña"
+    },
+    "pin_tabs": {
+        "message": "Fijar pestañas"
     },
     "pink": {
         "message": "Rosa"
@@ -5054,6 +5288,9 @@
     "reader_view_is_unavailable_on_this_page": {
         "message": "El Lector no está disponible en esta página"
     },
+    "ready_to_start_over": {
+        "message": "Todo listo para empezar de cero"
+    },
     "reauthenticate": {
         "message": "Volver a autenticarse"
     },
@@ -5089,6 +5326,9 @@
     },
     "redo_75047e": {
         "message": "Rehacer"
+    },
+    "redo_8fbe30": {
+        "message": "Rehacer %@"
     },
     "redo_the_last_undone_edit": {
         "message": "Rehace la última edición deshecha."
@@ -5129,6 +5369,9 @@
     "removal": {
         "message": "Eliminación"
     },
+    "removal_options_appear_once_the_device_list": {
+        "message": "Las opciones de eliminación aparecerán cuando se cargue la lista de dispositivos."
+    },
     "remove": {
         "message": "Quitar"
     },
@@ -5151,6 +5394,9 @@
         "message": "Quitar"
     },
     "remove_from_group": {
+        "message": "Quitar del grupo"
+    },
+    "remove_from_group_ac50e6": {
         "message": "Quitar del grupo"
     },
     "remove_from_list": {
@@ -5210,6 +5456,9 @@
     "rename_79564a": {
         "message": "Renombrar"
     },
+    "rename_c3246b": {
+        "message": "Renombrar"
+    },
     "rename_e2b92b": {
         "message": "Renombrar…"
     },
@@ -5217,6 +5466,9 @@
         "message": "Renombrar grupo"
     },
     "rename_group_407ce6": {
+        "message": "Renombrar grupo"
+    },
+    "rename_group_6bf50e": {
         "message": "Renombrar grupo"
     },
     "rename_selected_profile": {
@@ -5288,10 +5540,19 @@
     "request_approval_from_another_device": {
         "message": "Solicitar aprobación desde otro dispositivo"
     },
+    "request_approved": {
+        "message": "Solicitud aprobada"
+    },
+    "request_declined": {
+        "message": "Solicitud rechazada"
+    },
     "request_denied": {
         "message": "Solicitud denegada"
     },
     "request_expired": {
+        "message": "Solicitud expirada"
+    },
+    "request_ran_out": {
         "message": "Solicitud expirada"
     },
     "requires_a_phi_account_and_sign_in": {
@@ -5458,6 +5719,9 @@
     },
     "same_as_general": {
         "message": "Igual que General"
+    },
+    "same_code_let_it_join": {
+        "message": "Mismo código, permitir que se una"
     },
     "save": {
         "message": "Guardar"
@@ -5972,6 +6236,9 @@
     "show_visits_around_this": {
         "message": "Mostrar visitas cercanas a esta"
     },
+    "shows_this_code_on_its_start_over": {
+        "message": "“%@” muestra este código en su página para empezar de cero o en Configuración → Sincronización. Permite que se una solo si muestra el mismo código. Si los códigos son distintos, cancela y, luego, rechaza la solicitud en Configuración → Sincronización."
+    },
     "sidebar_media": {
         "message": "Minirreproductor"
     },
@@ -6023,6 +6290,9 @@
     "sign_in_instead": {
         "message": "Mejor iniciar sesión"
     },
+    "sign_in_to_continue": {
+        "message": "Inicia sesión para continuar"
+    },
     "sign_in_to_phi_or_continue_as": {
         "message": "Inicia sesión en Phi (o continúa como invitado) antes de migrar."
     },
@@ -6037,6 +6307,9 @@
     },
     "sign_in_to_use_phi_ai": {
         "message": "Inicia sesión para usar la IA de Phi"
+    },
+    "sign_in_with_the_account_you_re": {
+        "message": "Inicia sesión con la cuenta para la que estás configurando la sincronización."
     },
     "sign_out": {
         "message": "Cerrar sesión"
@@ -6124,6 +6397,9 @@
     },
     "some_synced_data_couldn_t_be_read": {
         "message": "No se pudieron leer algunos datos sincronizados"
+    },
+    "someone_may_have_access_to_your_account": {
+        "message": "Es posible que alguien tenga acceso a tu cuenta."
     },
     "something_went_wrong": {
         "message": "¿Algo salió mal? "
@@ -6223,6 +6499,21 @@
     },
     "start_migration": {
         "message": "Iniciar migración"
+    },
+    "start_over_again": {
+        "message": "Empezar de cero otra vez"
+    },
+    "start_over_pending": {
+        "message": "Solicitud para empezar de cero pendiente"
+    },
+    "start_over_requested": {
+        "message": "Se solicitó empezar de cero"
+    },
+    "start_over_without_the_old_data": {
+        "message": "¿Empezar de cero sin los datos antiguos?"
+    },
+    "start_over_without_the_old_data_cae731": {
+        "message": "Empezar de cero sin los datos antiguos"
     },
     "starting_restore": {
         "message": "Iniciando la restauración…"
@@ -6419,6 +6710,9 @@
     "that_export_is_no_longer_available_try": {
         "message": "Esa exportación ya no está disponible. Vuelve a intentarlo para solicitar una nueva."
     },
+    "that_mac_can_now_set_up_sync": {
+        "message": "Ese Mac ya puede configurar la sincronización. No se eliminó nada."
+    },
     "that_request_already_expired": {
         "message": "Esa solicitud ya ha expirado."
     },
@@ -6461,6 +6755,9 @@
     "the_data_export_service_is_temporarily_unavailable": {
         "message": "El servicio de exportación de datos no está disponible por el momento. Vuelve a intentarlo más tarde."
     },
+    "the_data_stored_for_this_account_on": {
+        "message": "Se eliminarán los datos almacenados para esta cuenta en el servidor de sincronización. No se podrán recuperar."
+    },
     "the_deletion_service_is_temporarily_unavailable_please": {
         "message": "El servicio de eliminación no está disponible temporalmente. Inténtalo de nuevo más tarde."
     },
@@ -6471,7 +6768,7 @@
         "message": "La fecha de fin debe ser igual o posterior a la fecha de inicio."
     },
     "the_folder_and_its_contents_will_be": {
-        "message": "Se eliminarán la carpeta y su contenido. Esta acción no se puede deshacer."
+        "message": "Se eliminarán la carpeta y su contenido."
     },
     "the_folio_folder_could_not_be_read": {
         "message": "No se pudo leer la carpeta de Folio."
@@ -6535,6 +6832,9 @@
     },
     "the_time_machine_backup_deletion_was_interrupted": {
         "message": "Se interrumpió la eliminación de la copia de seguridad de Time Machine."
+    },
+    "the_waiting_period_is_over_continue_to": {
+        "message": "El periodo de espera ha terminado. Continúa para eliminar los datos de sincronización antiguos y configurar la sincronización en este Mac."
     },
     "the_website_filter_matches_the_exact_domain": {
         "message": "El filtro de sitio web coincide con el dominio exacto. No incluye subdominios."
@@ -6623,6 +6923,9 @@
     "this_finishes_the_reset_you_confirmed_earlier": {
         "message": "Esto finaliza el restablecimiento que confirmaste antes: este Mac se elimina de la sincronización, junto con todos los datos de sincronización almacenados para esta cuenta. Tus datos de navegación locales permanecen en este Mac."
     },
+    "this_is_only_possible_when_every_mac": {
+        "message": "Esto solo es posible cuando todos los Mac configurados para la sincronización llevan 30 días sin usarse."
+    },
     "this_is_the_last_device_set_up": {
         "message": "Este es el último dispositivo configurado para la sincronización. Puedes eliminarlo junto con todos los datos de sincronización almacenados para esta cuenta, o configurar primero la sincronización en otro dispositivo."
     },
@@ -6667,6 +6970,9 @@
     },
     "this_replaces_the_phi_user_data_folder": {
         "message": "Esto reemplaza la carpeta de datos de usuario de Phi por el archivo y reinicia Phi. Guarda tu trabajo antes."
+    },
+    "this_request_ran_out_you_can_start": {
+        "message": "Esta solicitud expiró. Puedes empezar de cero otra vez."
     },
     "this_request_timed_out_you_can_try": {
         "message": "Se agotó el tiempo de espera de esta solicitud. Puedes volver a intentarlo."
@@ -6851,6 +7157,9 @@
     "try_again_ba7845": {
         "message": "Reintentar"
     },
+    "try_again_e38f62": {
+        "message": "Intentar de nuevo"
+    },
     "try_again_fe49b5": {
         "message": "Reintentar"
     },
@@ -6911,11 +7220,17 @@
     "undo_55da45": {
         "message": "Deshacer"
     },
+    "undo_cb1961": {
+        "message": "Deshacer %@"
+    },
     "undo_the_last_edit": {
         "message": "Deshace la última edición."
     },
     "ungroup": {
         "message": "Desagrupar"
+    },
+    "ungroup_tabs": {
+        "message": "Desagrupar pestañas"
     },
     "uninstall": {
         "message": "Desinstalar"
@@ -6979,6 +7294,12 @@
     },
     "unpin_split_417f2c": {
         "message": "No fijar la vista dividida"
+    },
+    "unpin_split_7d0974": {
+        "message": "No fijar la vista dividida"
+    },
+    "unpin_tab": {
+        "message": "No fijar la pestaña"
     },
     "unsigned": {
         "message": "sin firmar"
@@ -7196,6 +7517,9 @@
     "wants_to_control_phi_browser": {
         "message": "“%@” quiere controlar Phi Browser"
     },
+    "was_that_you": {
+        "message": "¿Fuiste tú?"
+    },
     "we_found_profiles_on_this_mac_and": {
         "message": "Encontramos Perfiles en este Mac y en tu cuenta que no pudimos emparejar automáticamente. Elige a qué Perfil de la cuenta pertenece cada Perfil local."
     },
@@ -7268,6 +7592,9 @@
     "yellow": {
         "message": "Amarillo"
     },
+    "yes_let_that_mac_join": {
+        "message": "Sí, permitir que ese Mac se una"
+    },
     "yesterday": {
         "message": "Ayer"
     },
@@ -7289,6 +7616,12 @@
     "you_already_migrated_from_for_this_account": {
         "message": "Ya migraste desde %@ con esta cuenta. Migrar de nuevo crea un segundo conjunto de Perfiles y Espacios; no actualiza el primero."
     },
+    "you_can_finish_starting_over_from": {
+        "message": "Podrás completar el proceso para empezar de cero a partir del %@."
+    },
+    "you_can_finish_starting_over_on_this": {
+        "message": "Podrás completar en este Mac el proceso para empezar de cero a partir del %@. No se eliminará nada hasta que lo hagas. Cualquier Mac configurado para la sincronización que vuelva a estar en línea antes de ese momento preguntará si fuiste tú."
+    },
     "you_have_more_than_one_profile_so": {
         "message": "Tienes más de un perfil, así que cada perfil gestiona su propia configuración."
     },
@@ -7297,6 +7630,9 @@
     },
     "you_ll_return_to_the_sign_in": {
         "message": "Volverás a la pantalla de inicio de sesión."
+    },
+    "you_ll_sign_in_again_to_confirm": {
+        "message": "Volverás a iniciar sesión para confirmar que eres tú."
     },
     "you_re_using_phi_without_signing_in": {
         "message": "Estás usando Phi sin iniciar sesión"
