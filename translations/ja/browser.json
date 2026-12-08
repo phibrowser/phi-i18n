@@ -620,6 +620,9 @@
     "assign_to": {
         "message": "%@に割り当て"
     },
+    "assigned_to_me": {
+        "message": "自分に割り当て済み"
+    },
     "at_the_bottom": {
         "message": "一番下"
     },
@@ -1889,6 +1892,9 @@
     "couldn_t_install_the_skill_b9fa4d": {
         "message": "スキルをインストールできませんでした"
     },
+    "couldn_t_load": {
+        "message": "読み込めませんでした"
+    },
     "couldn_t_load_all_of_your_account": {
         "message": "アカウントのスペースの一部を読み込めませんでした。接続を確認して、再試行してください。"
     },
@@ -1984,6 +1990,9 @@
     },
     "created_and": {
         "message": "%1$@と%2$@を作成しました。"
+    },
+    "created_by_me": {
+        "message": "自分が作成"
     },
     "creating": {
         "message": "%@を作成中"
@@ -2551,6 +2560,9 @@
     },
     "empty_adc401": {
         "message": "（空）"
+    },
+    "empty_cache_and_hard_reload": {
+        "message": "キャッシュの消去とハード再読み込み"
     },
     "enable_ai_features_in_phi_browser": {
         "message": "Phi BrowserのAI機能を有効にする"
@@ -3244,6 +3256,9 @@
     },
     "guest_data_cleanup_is_incomplete": {
         "message": "ゲストデータの削除が完了していません"
+    },
+    "hard_reload": {
+        "message": "ハード再読み込み"
     },
     "have_your_ai_assistant_help_you_understand": {
         "message": "細かい注意書きはAIアシスタントに読み解いてもらいましょう👇"
@@ -4136,6 +4151,12 @@
     "new_conversation_d37cd5": {
         "message": "新しい会話"
     },
+    "new_email": {
+        "message": "新しいメール"
+    },
+    "new_event": {
+        "message": "新しい予定"
+    },
     "new_folder": {
         "message": "新しいフォルダ"
     },
@@ -4192,6 +4213,9 @@
     },
     "new_nested_folder": {
         "message": "新しいサブフォルダ…"
+    },
+    "new_page": {
+        "message": "新しいページ"
     },
     "new_pinned_tab": {
         "message": "新しい固定タブ"
@@ -4397,6 +4421,9 @@
     "no_matching_pages": {
         "message": "一致するページがありません"
     },
+    "no_open_issues": {
+        "message": "オープンなイシューはありません"
+    },
     "no_phi_or_sentinel_log_folders_were": {
         "message": "PhiまたはSentinelのログフォルダが見つかりませんでした。"
     },
@@ -4408,6 +4435,9 @@
     },
     "no_recent_changes": {
         "message": "最近の変更なし"
+    },
+    "no_recent_pages": {
+        "message": "最近のページはありません"
     },
     "no_release_notes_available": {
         "message": "リリースノートはありません。"
@@ -4445,6 +4475,15 @@
     "no_standing_approvals": {
         "message": "継続中の承認はありません"
     },
+    "no_subject": {
+        "message": "(件名なし)"
+    },
+    "no_title": {
+        "message": "(タイトルなし)"
+    },
+    "no_unread_mail": {
+        "message": "未読メールはありません"
+    },
     "noise": {
         "message": "ノイズ"
     },
@@ -4456,6 +4495,9 @@
     },
     "normal": {
         "message": "標準"
+    },
+    "normal_reload": {
+        "message": "通常の再読み込み"
     },
     "not_assigned_to_a_profile": {
         "message": "プロファイル未割り当て"
@@ -5514,10 +5556,10 @@
         "message": "右側を置き換え"
     },
     "replace_saved_url_with_current": {
-        "message": "保存したURLを現在のURLに置き換え"
+        "message": "URLを現在のページに置き換え"
     },
     "replace_saved_url_with_current_6c46d3": {
-        "message": "保存したURLを現在のURLに置き換え"
+        "message": "URLを現在のページに置き換え"
     },
     "replace_the_existing_skill": {
         "message": "既存のスキルを置き換えますか？"
@@ -5530,6 +5572,18 @@
     },
     "replace_top": {
         "message": "上側を置き換え"
+    },
+    "replace_url": {
+        "message": "URLを置き換え"
+    },
+    "replace_url_and_title": {
+        "message": "URLとタイトルを置き換え"
+    },
+    "replace_url_and_title_with_current_page": {
+        "message": "URLとタイトルを現在のページに置き換え"
+    },
+    "replace_url_and_title_with_current_page_76d98e": {
+        "message": "URLとタイトルを現在のページに置き換え"
     },
     "replace_what_s_on_this_mac": {
         "message": "このMacのデータを置き換えますか？"
@@ -6134,6 +6188,9 @@
     "show_earlier_visits": {
         "message": "以前の訪問を表示"
     },
+    "show_full_history": {
+        "message": "全履歴を表示"
+    },
     "show_history": {
         "message": "履歴を表示"
     },
@@ -6295,6 +6352,9 @@
     },
     "sign_in_to_phi_or_continue_as": {
         "message": "移行する前に、Phiにログインするか、ゲストとして続けてください。"
+    },
+    "sign_in_to_see_recent_items": {
+        "message": "最近の項目を表示するにはサインインしてください"
     },
     "sign_in_to_sync_across_devices": {
         "message": "サインインしてデバイス間で同期"
@@ -7301,6 +7361,12 @@
     "unpin_tab": {
         "message": "タブの固定を解除"
     },
+    "unread_emails": {
+        "message": "未読メール"
+    },
+    "unread_in_the_last_hour": {
+        "message": "過去1時間の未読%d件"
+    },
     "unsigned": {
         "message": "未署名"
     },
@@ -7317,6 +7383,9 @@
         "message": "%@まで"
     },
     "untitled": {
+        "message": "無題"
+    },
+    "untitled_0def35": {
         "message": "無題"
     },
     "untitled_67a416": {

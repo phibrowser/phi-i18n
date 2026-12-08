@@ -620,6 +620,9 @@
     "assign_to": {
         "message": "指派給 %@"
     },
+    "assigned_to_me": {
+        "message": "指派給我"
+    },
     "at_the_bottom": {
         "message": "底端"
     },
@@ -1889,6 +1892,9 @@
     "couldn_t_install_the_skill_b9fa4d": {
         "message": "無法安裝 Skill"
     },
+    "couldn_t_load": {
+        "message": "無法載入"
+    },
     "couldn_t_load_all_of_your_account": {
         "message": "無法完整載入你帳號的空間。請檢查網路連線後再試一次。"
     },
@@ -1984,6 +1990,9 @@
     },
     "created_and": {
         "message": "已建立 %1$@ 和 %2$@。"
+    },
+    "created_by_me": {
+        "message": "由我建立"
     },
     "creating": {
         "message": "正在建立 %@"
@@ -2551,6 +2560,9 @@
     },
     "empty_adc401": {
         "message": "空"
+    },
+    "empty_cache_and_hard_reload": {
+        "message": "清除快取並強制重新載入"
     },
     "enable_ai_features_in_phi_browser": {
         "message": "在 Phi Browser 中啟用 AI 功能"
@@ -3244,6 +3256,9 @@
     },
     "guest_data_cleanup_is_incomplete": {
         "message": "訪客資料尚未清除完成"
+    },
+    "hard_reload": {
+        "message": "強制重新載入"
     },
     "have_your_ai_assistant_help_you_understand": {
         "message": "讓 AI 助理協助你看懂條款細節 👇"
@@ -4136,6 +4151,12 @@
     "new_conversation_d37cd5": {
         "message": "新增對話"
     },
+    "new_email": {
+        "message": "新增郵件"
+    },
+    "new_event": {
+        "message": "新增活動"
+    },
     "new_folder": {
         "message": "新增資料夾"
     },
@@ -4192,6 +4213,9 @@
     },
     "new_nested_folder": {
         "message": "新增巢狀資料夾…"
+    },
+    "new_page": {
+        "message": "新增頁面"
     },
     "new_pinned_tab": {
         "message": "新增釘選分頁"
@@ -4397,6 +4421,9 @@
     "no_matching_pages": {
         "message": "沒有符合的頁面"
     },
+    "no_open_issues": {
+        "message": "沒有未結案的議題"
+    },
     "no_phi_or_sentinel_log_folders_were": {
         "message": "找不到 Phi 或 Sentinel 的記錄檔資料夾。"
     },
@@ -4408,6 +4435,9 @@
     },
     "no_recent_changes": {
         "message": "最近沒有變更"
+    },
+    "no_recent_pages": {
+        "message": "沒有最近的頁面"
     },
     "no_release_notes_available": {
         "message": "沒有可用的更新說明。"
@@ -4445,6 +4475,15 @@
     "no_standing_approvals": {
         "message": "沒有長期核准"
     },
+    "no_subject": {
+        "message": "(無主旨)"
+    },
+    "no_title": {
+        "message": "(無標題)"
+    },
+    "no_unread_mail": {
+        "message": "沒有未讀郵件"
+    },
     "noise": {
         "message": "雜訊"
     },
@@ -4456,6 +4495,9 @@
     },
     "normal": {
         "message": "一般"
+    },
+    "normal_reload": {
+        "message": "正常重新載入"
     },
     "not_assigned_to_a_profile": {
         "message": "尚未指派給任何設定檔"
@@ -5514,10 +5556,10 @@
         "message": "取代右側"
     },
     "replace_saved_url_with_current": {
-        "message": "以目前網址取代已儲存的網址"
+        "message": "以目前頁面取代網址"
     },
     "replace_saved_url_with_current_6c46d3": {
-        "message": "以目前網址取代已儲存的網址"
+        "message": "以目前頁面取代網址"
     },
     "replace_the_existing_skill": {
         "message": "要取代現有的 Skill 嗎？"
@@ -5530,6 +5572,18 @@
     },
     "replace_top": {
         "message": "取代上方"
+    },
+    "replace_url": {
+        "message": "取代網址"
+    },
+    "replace_url_and_title": {
+        "message": "取代網址與標題"
+    },
+    "replace_url_and_title_with_current_page": {
+        "message": "以目前頁面取代網址與標題"
+    },
+    "replace_url_and_title_with_current_page_76d98e": {
+        "message": "以目前頁面取代網址與標題"
     },
     "replace_what_s_on_this_mac": {
         "message": "要取代這部 Mac 上的資料嗎？"
@@ -6134,6 +6188,9 @@
     "show_earlier_visits": {
         "message": "顯示較早的造訪記錄"
     },
+    "show_full_history": {
+        "message": "顯示完整歷史記錄"
+    },
     "show_history": {
         "message": "顯示歷史記錄"
     },
@@ -6295,6 +6352,9 @@
     },
     "sign_in_to_phi_or_continue_as": {
         "message": "開始移轉前，請先登入 Phi，或以訪客身分繼續。"
+    },
+    "sign_in_to_see_recent_items": {
+        "message": "登入即可查看最近的項目"
     },
     "sign_in_to_sync_across_devices": {
         "message": "登入即可在裝置間同步"
@@ -7301,6 +7361,12 @@
     "unpin_tab": {
         "message": "取消釘選分頁"
     },
+    "unread_emails": {
+        "message": "未讀郵件"
+    },
+    "unread_in_the_last_hour": {
+        "message": "過去 1 小時內有 %d 封未讀"
+    },
     "unsigned": {
         "message": "未簽署"
     },
@@ -7317,6 +7383,9 @@
         "message": "到 %@ 為止"
     },
     "untitled": {
+        "message": "未命名"
+    },
+    "untitled_0def35": {
         "message": "未命名"
     },
     "untitled_67a416": {

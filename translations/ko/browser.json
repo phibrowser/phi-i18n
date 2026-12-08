@@ -620,6 +620,9 @@
     "assign_to": {
         "message": "%@에 할당"
     },
+    "assigned_to_me": {
+        "message": "나에게 할당됨"
+    },
     "at_the_bottom": {
         "message": "맨 아래"
     },
@@ -1889,6 +1892,9 @@
     "couldn_t_install_the_skill_b9fa4d": {
         "message": "스킬을 설치할 수 없음"
     },
+    "couldn_t_load": {
+        "message": "불러오지 못했어요"
+    },
     "couldn_t_load_all_of_your_account": {
         "message": "계정의 스페이스를 모두 불러오지 못했어요. 연결 상태를 확인하고 다시 시도해 주세요."
     },
@@ -1984,6 +1990,9 @@
     },
     "created_and": {
         "message": "%1$@와 %2$@를 만들었어요."
+    },
+    "created_by_me": {
+        "message": "내가 생성함"
     },
     "creating": {
         "message": "%@ 만드는 중"
@@ -2551,6 +2560,9 @@
     },
     "empty_adc401": {
         "message": "비어 있음"
+    },
+    "empty_cache_and_hard_reload": {
+        "message": "캐시 비우기 및 강력 새로고침"
     },
     "enable_ai_features_in_phi_browser": {
         "message": "Phi Browser에서 AI 기능 사용"
@@ -3244,6 +3256,9 @@
     },
     "guest_data_cleanup_is_incomplete": {
         "message": "게스트 데이터 정리가 끝나지 않았어요"
+    },
+    "hard_reload": {
+        "message": "강력 새로고침"
     },
     "have_your_ai_assistant_help_you_understand": {
         "message": "작은 글씨로 된 세부 내용도 AI 어시스턴트의 도움을 받아 이해해 보세요 👇"
@@ -4136,6 +4151,12 @@
     "new_conversation_d37cd5": {
         "message": "새 대화"
     },
+    "new_email": {
+        "message": "새 이메일"
+    },
+    "new_event": {
+        "message": "새 일정"
+    },
     "new_folder": {
         "message": "새 폴더"
     },
@@ -4192,6 +4213,9 @@
     },
     "new_nested_folder": {
         "message": "새 하위 폴더…"
+    },
+    "new_page": {
+        "message": "새 페이지"
     },
     "new_pinned_tab": {
         "message": "새 고정 탭"
@@ -4397,6 +4421,9 @@
     "no_matching_pages": {
         "message": "일치하는 페이지 없음"
     },
+    "no_open_issues": {
+        "message": "열린 이슈 없음"
+    },
     "no_phi_or_sentinel_log_folders_were": {
         "message": "Phi 또는 Sentinel 로그 폴더를 찾을 수 없어요."
     },
@@ -4408,6 +4435,9 @@
     },
     "no_recent_changes": {
         "message": "최근 변경 사항 없음"
+    },
+    "no_recent_pages": {
+        "message": "최근 페이지 없음"
     },
     "no_release_notes_available": {
         "message": "사용할 수 있는 릴리스 노트가 없어요."
@@ -4445,6 +4475,15 @@
     "no_standing_approvals": {
         "message": "상시 승인 없음"
     },
+    "no_subject": {
+        "message": "(제목 없음)"
+    },
+    "no_title": {
+        "message": "(제목 없음)"
+    },
+    "no_unread_mail": {
+        "message": "읽지 않은 이메일 없음"
+    },
     "noise": {
         "message": "노이즈"
     },
@@ -4456,6 +4495,9 @@
     },
     "normal": {
         "message": "일반"
+    },
+    "normal_reload": {
+        "message": "일반 새로고침"
     },
     "not_assigned_to_a_profile": {
         "message": "프로필에 할당되지 않음"
@@ -5514,10 +5556,10 @@
         "message": "오른쪽 바꾸기"
     },
     "replace_saved_url_with_current": {
-        "message": "저장된 URL을 현재 URL로 바꾸기"
+        "message": "URL을 현재 페이지로 바꾸기"
     },
     "replace_saved_url_with_current_6c46d3": {
-        "message": "저장된 URL을 현재 URL로 바꾸기"
+        "message": "URL을 현재 페이지로 바꾸기"
     },
     "replace_the_existing_skill": {
         "message": "기존 스킬을 바꿀까요?"
@@ -5530,6 +5572,18 @@
     },
     "replace_top": {
         "message": "위쪽 바꾸기"
+    },
+    "replace_url": {
+        "message": "URL 바꾸기"
+    },
+    "replace_url_and_title": {
+        "message": "URL 및 제목 바꾸기"
+    },
+    "replace_url_and_title_with_current_page": {
+        "message": "URL 및 제목을 현재 페이지로 바꾸기"
+    },
+    "replace_url_and_title_with_current_page_76d98e": {
+        "message": "URL 및 제목을 현재 페이지로 바꾸기"
     },
     "replace_what_s_on_this_mac": {
         "message": "이 Mac의 데이터를 교체할까요?"
@@ -6134,6 +6188,9 @@
     "show_earlier_visits": {
         "message": "이전 방문 보기"
     },
+    "show_full_history": {
+        "message": "방문 기록 전체 보기"
+    },
     "show_history": {
         "message": "방문 기록 보기"
     },
@@ -6295,6 +6352,9 @@
     },
     "sign_in_to_phi_or_continue_as": {
         "message": "마이그레이션하기 전에 Phi에 로그인하거나 게스트로 계속해 주세요."
+    },
+    "sign_in_to_see_recent_items": {
+        "message": "최근 항목을 보려면 로그인하세요"
     },
     "sign_in_to_sync_across_devices": {
         "message": "기기 간에 동기화하려면 로그인하세요"
@@ -7301,6 +7361,12 @@
     "unpin_tab": {
         "message": "탭 고정 해제"
     },
+    "unread_emails": {
+        "message": "읽지 않은 이메일"
+    },
+    "unread_in_the_last_hour": {
+        "message": "지난 1시간 동안 읽지 않은 이메일 %d개"
+    },
     "unsigned": {
         "message": "서명 없음"
     },
@@ -7317,6 +7383,9 @@
         "message": "%@까지"
     },
     "untitled": {
+        "message": "제목 없음"
+    },
+    "untitled_0def35": {
         "message": "제목 없음"
     },
     "untitled_67a416": {

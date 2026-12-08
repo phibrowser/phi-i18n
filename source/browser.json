@@ -827,6 +827,10 @@
         "message": "Assign to %@",
         "description": "Location: Browser. Sync setup profile matching - option that matches an account profile to a profile on this Mac; %@ is that profile's name"
     },
+    "assigned_to_me": {
+        "message": "Assigned to me",
+        "description": "Location: Browser. Site preview hover card - Linear list of open issues assigned to the user"
+    },
     "at_the_bottom": {
         "message": "At the bottom",
         "description": "Location: Browser. General settings - Option to place new tabs at the bottom of the sidebar tab list"
@@ -2519,6 +2523,10 @@
         "message": "Couldn’t install the skill",
         "description": "Location: Browser. Developer settings - Skill install error title"
     },
+    "couldn_t_load": {
+        "message": "Couldn't load",
+        "description": "Location: Browser. Site preview hover card - shown when a site's data failed to load"
+    },
     "couldn_t_load_all_of_your_account": {
         "message": "Couldn’t load all of your account’s Spaces. Check your connection and retry.",
         "description": "Location: Browser. Sync setup - error shown when only part of the account's Spaces could be loaded"
@@ -2646,6 +2654,10 @@
     "created_and": {
         "message": "Created %1$@ and %2$@.",
         "description": "Location: Browser. Browser migration wizard - summary of what a run created; %1$@ is a Profile count such as \"2 Profiles\", %2$@ a Space count such as \"5 Spaces\""
+    },
+    "created_by_me": {
+        "message": "Created by me",
+        "description": "Location: Browser. Site preview hover card - Linear list of open issues the user created"
     },
     "creating": {
         "message": "Creating %@",
@@ -3402,6 +3414,10 @@
     "empty_adc401": {
         "message": "Empty",
         "description": "Location: Browser. Search Tabs - Empty bookmark menu placeholder"
+    },
+    "empty_cache_and_hard_reload": {
+        "message": "Empty Cache and Hard Reload",
+        "description": "Location: Browser. Reload button menu (DevTools open) - Empties the browser cache, then reloads bypassing it"
     },
     "enable_ai_features_in_phi_browser": {
         "message": "Enable AI features in Phi Browser",
@@ -4326,6 +4342,10 @@
     "guest_data_cleanup_is_incomplete": {
         "message": "Guest data cleanup is incomplete",
         "description": "Location: Browser. Guest migration - Alert title when account setup succeeded but the old Guest directory could not be removed"
+    },
+    "hard_reload": {
+        "message": "Hard Reload",
+        "description": "Location: Browser. Reload button menu (DevTools open) - Reloads the page bypassing the cache"
     },
     "have_your_ai_assistant_help_you_understand": {
         "message": "Have your AI assistant help you understand the fine print 👇",
@@ -5515,6 +5535,14 @@
         "message": "New Conversation",
         "description": "Location: Browser. Shortcuts settings - Command title for starting a new conversation"
     },
+    "new_email": {
+        "message": "New Email",
+        "description": "Location: Browser. Site preview hover card - + button that starts a new Gmail email"
+    },
+    "new_event": {
+        "message": "New Event",
+        "description": "Location: Browser. Site preview hover card - + button that creates a Google Calendar event"
+    },
     "new_folder": {
         "message": "New Folder",
         "description": "Location: Browser. New folder dialog title"
@@ -5590,6 +5618,10 @@
     "new_nested_folder": {
         "message": "New Nested Folder...",
         "description": "Location: Browser. Bookmark New Folder menu item"
+    },
+    "new_page": {
+        "message": "New Page",
+        "description": "Location: Browser. Site preview hover card - + button that creates a Notion page"
     },
     "new_pinned_tab": {
         "message": "New Pinned Tab",
@@ -5863,6 +5895,10 @@
         "message": "No Matching Pages",
         "description": "Location: Browser. Sidebar folder preview - Shown in place of the page list when no page title or URL in the folder or Space matches the search"
     },
+    "no_open_issues": {
+        "message": "No open issues",
+        "description": "Location: Browser. Site preview hover card - Linear list with no open issues"
+    },
     "no_phi_or_sentinel_log_folders_were": {
         "message": "No Phi or Sentinel log folders were found.",
         "description": "Location: Browser. Help menu - Log export alert when both PhiLogs and Sentinel log directory are missing"
@@ -5878,6 +5914,10 @@
     "no_recent_changes": {
         "message": "No recent changes",
         "description": "Location: Browser. Sync settings - shown for one kind of content, such as Bookmarks, when no sync since the app started has sent or received changes of that kind"
+    },
+    "no_recent_pages": {
+        "message": "No recent pages",
+        "description": "Location: Browser. Site preview hover card - Notion workspace with no recently visited pages"
     },
     "no_release_notes_available": {
         "message": "No release notes available.",
@@ -5927,6 +5967,18 @@
         "message": "No standing approvals",
         "description": "Location: Browser. Phi & AI settings - approvals subtitle with no grants"
     },
+    "no_subject": {
+        "message": "(no subject)",
+        "description": "Location: Browser. Site preview hover card - Gmail email without a subject"
+    },
+    "no_title": {
+        "message": "(No title)",
+        "description": "Location: Browser. Site preview hover card - Google Calendar event without a title"
+    },
+    "no_unread_mail": {
+        "message": "No unread mail",
+        "description": "Location: Browser. Site preview hover card - Gmail account with no unread emails"
+    },
     "noise": {
         "message": "Noise",
         "description": "Location: Browser. Theme editor - amount of grain in the Space background"
@@ -5942,6 +5994,10 @@
     "normal": {
         "message": "Normal",
         "description": "Location: Browser. Auto picture-in-picture option - pop out and stay in place"
+    },
+    "normal_reload": {
+        "message": "Normal Reload",
+        "description": "Location: Browser. Reload button menu (DevTools open) - Reloads the page"
     },
     "not_assigned_to_a_profile": {
         "message": "Not assigned to a Profile",
@@ -7352,11 +7408,11 @@
         "description": "Location: Browser. Drop-zone hint shown when dragging a tab over the right pane of a vertical split to replace it"
     },
     "replace_saved_url_with_current": {
-        "message": "Replace Saved URL with Current",
+        "message": "Replace URL with Current Page",
         "description": "Location: Browser. Bookmark context menu - Save the open page URL as the bookmark URL"
     },
     "replace_saved_url_with_current_6c46d3": {
-        "message": "Replace Saved URL with Current",
+        "message": "Replace URL with Current Page",
         "description": "Location: Browser. Pinned tab context menu - Save the open page URL as the pinned tab URL"
     },
     "replace_the_existing_skill": {
@@ -7374,6 +7430,22 @@
     "replace_top": {
         "message": "Replace Top",
         "description": "Location: Browser. Drop-zone hint shown when dragging a tab over the top pane of a horizontal split to replace it"
+    },
+    "replace_url": {
+        "message": "Replace URL",
+        "description": "Location: Browser. Undo/Redo menu after replacing a bookmark or pinned tab address"
+    },
+    "replace_url_and_title": {
+        "message": "Replace URL and Title",
+        "description": "Location: Browser. Undo/Redo menu after replacing a bookmark or pinned tab address and title together"
+    },
+    "replace_url_and_title_with_current_page": {
+        "message": "Replace URL and Title with Current Page",
+        "description": "Location: Browser. Bookmark context menu - Save both the address and title of the open page"
+    },
+    "replace_url_and_title_with_current_page_76d98e": {
+        "message": "Replace URL and Title with Current Page",
+        "description": "Location: Browser. Pinned tab context menu - Save both the address and title of the open page"
     },
     "replace_what_s_on_this_mac": {
         "message": "Replace what’s on this Mac?",
@@ -8179,6 +8251,10 @@
         "message": "Show Earlier Visits",
         "description": "Location: Browser. History - Load more visits of an expanded page"
     },
+    "show_full_history": {
+        "message": "Show Full History",
+        "description": "Location: Browser. Back/Forward history menu - Item that opens the History page"
+    },
     "show_history": {
         "message": "Show History",
         "description": "Location: Browser. Shortcuts settings - Command title for showing browsing history"
@@ -8394,6 +8470,10 @@
     "sign_in_to_phi_or_continue_as": {
         "message": "Sign in to Phi — or continue as a guest — before migrating.",
         "description": "Location: Browser. Browser migration wizard - shown instead of starting when no account is bound"
+    },
+    "sign_in_to_see_recent_items": {
+        "message": "Sign in to see recent items",
+        "description": "Location: Browser. Site preview hover card - row shown when the profile is signed out of the site"
     },
     "sign_in_to_sync_across_devices": {
         "message": "Sign in to sync across devices",
@@ -9735,6 +9815,14 @@
         "message": "Unpin Tab",
         "description": "Location: Browser. Edit menu - Undo/Redo action name after unpinning a tab"
     },
+    "unread_emails": {
+        "message": "Unread Emails",
+        "description": "Location: Browser. Sidebar bookmark subtitle - Gmail bookmark that is not selected and has unread emails, none of them received in the last hour"
+    },
+    "unread_in_the_last_hour": {
+        "message": "%d unread in the last hour",
+        "description": "Location: Browser. Sidebar bookmark subtitle - Gmail bookmark that is not selected; %d is the number of unread emails received in the last hour"
+    },
     "unsigned": {
         "message": "unsigned",
         "description": "Location: Browser. CDP consent - no valid signature"
@@ -9758,6 +9846,10 @@
     "untitled": {
         "message": "Untitled",
         "description": "Location: Browser. Default name for new bookmark folder in root"
+    },
+    "untitled_0def35": {
+        "message": "Untitled",
+        "description": "Location: Browser. Site preview hover card - Notion page without a title"
     },
     "untitled_67a416": {
         "message": "Untitled",
