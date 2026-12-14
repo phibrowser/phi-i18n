@@ -3179,6 +3179,42 @@
         "message": "Hold <key/> to switch to this tab",
         "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Hint row; <key/> renders the platform modifier key; keep the tag."
     },
+    "newtab_keyword_search_ended": {
+        "message": "The {{name}} shortcut ended. Choose the engine again to search it.",
+        "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Site-search shortcuts in the NTP search box. {{name}} is the search engine's name from the browser's search engine settings, e.g. GitHub. Status: the engine selection expired, e.g. after the page changed; the typed terms are kept and the user must select the engine again."
+    },
+    "newtab_keyword_search_entered": {
+        "message": "Searching {{name}}",
+        "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Site-search shortcuts in the NTP search box. {{name}} is the search engine's name from the browser's search engine settings, e.g. GitHub. Screen-reader announcement after the engine was selected."
+    },
+    "newtab_keyword_search_exited": {
+        "message": "Stopped searching {{name}}",
+        "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Site-search shortcuts in the NTP search box. {{name}} is the search engine's name from the browser's search engine settings, e.g. GitHub. Screen-reader announcement after the engine was removed."
+    },
+    "newtab_keyword_search_failed": {
+        "message": "Couldn't search {{name}}",
+        "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Site-search shortcuts in the NTP search box. {{name}} is the search engine's name from the browser's search engine settings, e.g. GitHub. Status: the browser did not open the engine's search results."
+    },
+    "newtab_keyword_search_search_engine": {
+        "message": "Search {{name}}",
+        "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Site-search shortcuts in the NTP search box. {{name}} is the search engine's name from the browser's search engine settings, e.g. GitHub. Site search suggestion title, activation button label and accessible description of the selected engine."
+    },
+    "newtab_keyword_search_tab_or_space_to_search": {
+        "message": "Tab or Space to search {{name}}",
+        "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Site-search shortcuts in the NTP search box. {{name}} is the search engine's name from the browser's search engine settings, e.g. GitHub. Visible hint next to the search box; Tab and Space are keyboard keys. Pressing either selects the engine."
+    },
+    "newtab_keyword_search_tab_to_search": {
+        "message": "Tab to search {{name}}",
+        "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Site-search shortcuts in the NTP search box. {{name}} is the search engine's name from the browser's search engine settings, e.g. GitHub. Visible hint next to the search box; Tab is the keyboard key. Pressing it selects the engine."
+    },
+    "newtab_keyword_search_too_long": {
+        "message": "This search is too long for {{name}}. Shorten it to {{max}} characters or fewer.",
+        "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Site-search shortcuts in the NTP search box. {{name}} is the search engine's name from the browser's search engine settings, e.g. GitHub. Status: the typed search terms are longer than the browser accepts, so nothing was searched. The terms and the selected engine are kept. {{max}} is the limit as a plain number, e.g. 1024."
+    },
+    "newtab_keyword_search_unavailable": {
+        "message": "{{name}} isn't available for search",
+        "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. Site-search shortcuts in the NTP search box. {{name}} is the search engine's name from the browser's search engine settings, e.g. GitHub. Status: the browser could not find this engine anymore (removed, renamed or disabled). The typed search terms are kept."
+    },
     "newtab_like_greeting": {
         "message": "Like this greeting",
         "description": "Location: Chat. The new-tab page: unified search box, portrait/insight panels, greeting. aria/tooltip: heart button reporting the user liked the shown greeting."
