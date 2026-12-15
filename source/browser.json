@@ -1505,7 +1505,7 @@
     },
     "change_icon_4c27c2": {
         "message": "Change Icon…",
-        "description": "Location: Browser. Pinned tab context menu - Open the emoji and icon picker"
+        "description": "Location: Browser. Tab context menu - Open the emoji and icon picker for a tab, pinned tab or split"
     },
     "change_icon_6b2a15": {
         "message": "Change Space Icon…",
@@ -1518,6 +1518,14 @@
     "change_icon_7c7e9b": {
         "message": "Change Icon",
         "description": "Location: Browser. Edit menu - Undo/Redo action name after changing a bookmark folder's icon"
+    },
+    "change_icon_9fb8fe": {
+        "message": "Change Icon",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after changing the icon of a tab or pinned tab"
+    },
+    "change_name": {
+        "message": "Change Name…",
+        "description": "Location: Browser. Tab context menu - Name a tab, or the split it is a pane of, in place"
     },
     "change_pinned_tab_scope": {
         "message": "Change Pinned Tab Scope?",
@@ -1558,6 +1566,10 @@
     "change_space_icon": {
         "message": "Change Space icon",
         "description": "Location: Browser. Library Space card - icon picker button"
+    },
+    "change_split_icon": {
+        "message": "Change Split Icon",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after changing the icon of a split"
     },
     "change_style": {
         "message": "Change Style",
@@ -1941,7 +1953,7 @@
     },
     "close_split": {
         "message": "Close Split",
-        "description": "Location: Browser. Tab context menu - Close every pane of the split that contains this tab"
+        "description": "Location: Browser. Sidebar split tab - Accessibility label for the button that closes every pane of a named split"
     },
     "close_tab": {
         "message": "Close Tab",
@@ -2035,6 +2047,10 @@
         "message": "Close the other tabs in the current window.",
         "description": "Location: Browser. Shortcuts settings - Description of the closeOtherTabs command"
     },
+    "close_this_incognito_space": {
+        "message": "Close this Incognito Space?",
+        "description": "Location: Browser. Title of the confirmation shown when a close would tear down an Incognito Space"
+    },
     "close_window": {
         "message": "Close Window",
         "description": "Location: Browser. Shortcuts settings - Command title for closing the current window"
@@ -2046,6 +2062,10 @@
     "close_without_saving_your_edits": {
         "message": "Close without saving your edits?",
         "description": "Location: Browser. Screenshot editor - Confirmation before discarding unsaved annotations"
+    },
+    "closing_it_also_closes_all_of_its": {
+        "message": "Closing it also closes all of its tabs.",
+        "description": "Location: Browser. Body of the confirmation shown when a close would tear down an Incognito Space"
     },
     "collapse_group": {
         "message": "Collapse Group",
@@ -3119,9 +3139,17 @@
         "message": "Double-click a tab to close it. In split view, only the clicked pane closes. Pinned tabs and bookmarks keep their existing double-click actions.",
         "description": "Location: Browser. Advanced settings - Explains individual pane closing and the preserved double-click actions on pinned tabs and bookmarks"
     },
+    "double_click_a_tab_to_edit_its": {
+        "message": "Double-click a tab to edit its name. In split view, this renames the entire split.",
+        "description": "Location: Browser. Advanced settings - Explains what gets renamed when double-clicking a tab or a split pane"
+    },
     "double_click_to_close_tabs": {
         "message": "Double-click to close tabs",
         "description": "Location: Browser. Advanced settings - Toggle for closing ordinary tabs by double-clicking; pinned tabs and bookmarks keep their existing double-click actions"
+    },
+    "double_click_to_rename_tabs": {
+        "message": "Double-click to rename tabs",
+        "description": "Location: Browser. Advanced settings - Toggle for renaming ordinary tabs by double-clicking"
     },
     "download_any_data_export_you_want_to": {
         "message": "Download any data export you want to keep before deleting your account. Deletion cancels exports in progress and permanently removes existing download files and links.",
@@ -3194,6 +3222,10 @@
     "downloads_d41551": {
         "message": "Downloads",
         "description": "Location: Browser. Shortcuts settings - Command title for showing downloads"
+    },
+    "drag_buttons_to_rearrange_them_or_drag": {
+        "message": "Drag buttons to rearrange them, or drag them out of the window to remove them.",
+        "description": "Location: Browser. Sidebar bottom bar - One-time popover explaining that its buttons can be dragged to change their order or dragged out of the window to remove them"
     },
     "drag_tabs_here_or_pin_them_from": {
         "message": "Drag tabs here or pin them from the tab list",
@@ -4203,6 +4235,10 @@
         "message": "Force Reload Page",
         "description": "Location: Browser. Shortcuts settings - Reload the page without using cached content"
     },
+    "forever": {
+        "message": "Forever",
+        "description": "Location: Browser. Advanced settings - Keep browsing history option: history is never deleted automatically"
+    },
     "forgot_your_recovery_code": {
         "message": "Forgot your recovery code?",
         "description": "Location: Browser. Sync setup - link on the recovery code entry page when joining from another device; opens the Help article about a lost recovery code"
@@ -4815,6 +4851,10 @@
         "message": "Keep",
         "description": "Location: Browser. Tooltip for keep button on safety warning in living downloads toast"
     },
+    "keep_browsing_history": {
+        "message": "Keep browsing history",
+        "description": "Location: Browser. Advanced settings - Menu for how long Phi keeps browsing history before deleting it automatically"
+    },
     "keep_editing": {
         "message": "Keep Editing",
         "description": "Location: Browser. Screenshot editor - Cancel closing to continue editing or export"
@@ -5267,6 +5307,10 @@
         "message": "Move Group",
         "description": "Location: Browser. Edit menu - Undo/Redo action name after dragging a tab group to another place in the tab list"
     },
+    "move_group_to_space": {
+        "message": "Move Group to Space",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after moving a tab group to another Space"
+    },
     "move_pane": {
         "message": "Move Pane",
         "description": "Location: Browser. Accessibility label of the grip at the top of a split pane that drags the pane to a new position"
@@ -5371,6 +5415,10 @@
         "message": "Move to Space",
         "description": "Location: Browser. Tab context menu - Submenu to move this tab to another Space"
     },
+    "move_to_space_574123": {
+        "message": "Move to Space",
+        "description": "Location: Browser. Tab group context menu - Submenu to move the whole group to another Space"
+    },
     "move_to_space_7299ae": {
         "message": "Move to Space",
         "description": "Location: Browser. Edit menu - Undo/Redo action name after moving selected tabs and bookmarks to another Space"
@@ -5455,6 +5503,14 @@
         "message": "30 days",
         "description": "Location: Browser. Profile settings - Auto archive after thirty idle days"
     },
+    "n30_days_cb78": {
+        "message": "30 days",
+        "description": "Location: Browser. Advanced settings - Keep browsing history option: history older than 30 days is deleted"
+    },
+    "n360_days": {
+        "message": "360 days",
+        "description": "Location: Browser. Advanced settings - Keep browsing history option: history older than 360 days is deleted"
+    },
     "n3_days": {
         "message": "3 days",
         "description": "Location: Browser. Profile settings - Auto archive after three idle days"
@@ -5470,6 +5526,10 @@
     "n7_days": {
         "message": "7 days",
         "description": "Location: Browser. Profile settings - Auto archive after seven idle days"
+    },
+    "n90_days": {
+        "message": "90 days",
+        "description": "Location: Browser. Advanced settings - Keep browsing history option: history older than 90 days is deleted"
     },
     "name": {
         "message": "Name",
@@ -6207,6 +6267,10 @@
         "message": "OK",
         "description": "Location: Browser. Log export - No-log-folders alert dismiss button"
     },
+    "ok_983b36": {
+        "message": "OK",
+        "description": "Location: Browser. Profiles settings - Button dismissing the error shown when a profile couldn't be renamed"
+    },
     "ok_a395c6": {
         "message": "OK",
         "description": "Location: Browser. Feedback form - Attachment failure alert dismiss button"
@@ -6218,6 +6282,10 @@
     "ok_ae16df": {
         "message": "OK",
         "description": "Location: Browser. Guest mode - Button that dismisses the credential cleanup failure alert"
+    },
+    "ok_b07d97": {
+        "message": "OK",
+        "description": "Location: Browser. Profiles settings - Button dismissing the error shown when a profile couldn't be deleted"
     },
     "ok_b3bec4": {
         "message": "OK",
@@ -6695,6 +6763,10 @@
         "message": "Phi data",
         "description": "Location: Browser. Native sync context display name"
     },
+    "phi_deletes_browsing_history_older_than_this": {
+        "message": "Phi deletes browsing history older than this from every profile.",
+        "description": "Location: Browser. Advanced settings - Hint under Keep browsing history when a number of days is chosen; older history is deleted automatically in every profile"
+    },
     "phi_deletes_this_mac_s_spaces_bookmarks": {
         "message": "Phi deletes this Mac’s Spaces, bookmarks, pinned tabs, URL rules, synced settings and the Profiles your account doesn’t have, then downloads your account’s. This can’t be undone. Your other devices aren’t affected.",
         "description": "Location: Browser. Sync setup - explanation on the page confirming that this Mac's data is replaced with the account's"
@@ -6734,6 +6806,10 @@
     "phi_is_your_default_browser": {
         "message": "Phi is your default browser",
         "description": "Location: Browser. Account settings - Status text when Phi is the default browser"
+    },
+    "phi_keeps_your_browsing_history_until_you": {
+        "message": "Phi keeps your browsing history until you delete it.",
+        "description": "Location: Browser. Advanced settings - Hint under Keep browsing history when Forever is chosen"
     },
     "phi_link": {
         "message": "Phi Link",
@@ -7403,6 +7479,14 @@
         "message": "Rename Space",
         "description": "Location: Browser. Title of the rename-Space dialog"
     },
+    "rename_split": {
+        "message": "Rename Split",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after renaming a split"
+    },
+    "rename_tab": {
+        "message": "Rename Tab",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after renaming a tab"
+    },
     "reopen_closed_tab": {
         "message": "Reopen Closed Tab",
         "description": "Location: Browser. Tab area context menu - Reopen the last closed tab"
@@ -7538,6 +7622,14 @@
     "reset_icon": {
         "message": "Reset Icon",
         "description": "Location: Browser. Icon picker - Restore the original icon"
+    },
+    "reset_name_and_icon": {
+        "message": "Reset Name and Icon",
+        "description": "Location: Browser. Tab context menu - Drop the name and icon given to a tab, or the split it is a pane of, so it shows the page's own again"
+    },
+    "reset_name_and_icon_97af2d": {
+        "message": "Reset Name and Icon",
+        "description": "Location: Browser. Edit menu - Undo/Redo action name after dropping the name and icon given to a tab or split"
     },
     "reset_sync": {
         "message": "Reset sync",
@@ -9011,6 +9103,10 @@
         "message": "%1$@ · %2$d tabs",
         "description": "Location: Browser. Tab Groups - auto-generated group title, e.g. 'Blue · 3 tabs'"
     },
+    "tabs_971f": {
+        "message": "%lld Tabs",
+        "description": "Location: Browser. Sidebar split tab - Name of a split shown as one tab that has no name, and its name field's starting text; %lld is the number of panes"
+    },
     "tabs_closed_by_auto_archive_will_appear": {
         "message": "Tabs closed by Auto Archive will appear here.",
         "description": "Location: Browser. History - Empty Archived tab message"
@@ -9498,10 +9594,6 @@
     "this_visit_no_longer_exists": {
         "message": "This visit no longer exists.",
         "description": "Location: Browser. History - Visit used for nearby visits was deleted"
-    },
-    "this_will_also_close_this_incognito_space": {
-        "message": "This will also close this Incognito Space, are you sure?",
-        "description": "Location: Browser. Title of the confirmation shown when a close would tear down an Incognito Space"
     },
     "this_will_clear_this_mac_s_sync": {
         "message": "This will clear this Mac’s sync setup and matching information, then let you set up sync again. Your local browsing data and account’s synced data will be kept.",
