@@ -99,6 +99,22 @@
         "message": "Active",
         "description": "Location: Browser. Search Tabs - Trailing label for the active tab result"
     },
+    "adapting_tint": {
+        "message": "Adapting Tint",
+        "description": "Location: Browser. Address bar - Text shown in place of the URL for a few seconds after Phi first darkens a tab's page with Adaptive Tint"
+    },
+    "adaptive_tint": {
+        "message": "Adaptive Tint",
+        "description": "Location: Browser. Address bar menu - Item whose submenu sets Adaptive Tint, the feature that darkens websites without a dark appearance while Phi is dark"
+    },
+    "adaptive_tint_0ec781": {
+        "message": "Adaptive Tint",
+        "description": "Location: Browser. Adaptive Tint sheet - Title"
+    },
+    "adaptive_tint_7aa854": {
+        "message": "Adaptive Tint",
+        "description": "Location: Browser. General settings - Row title for the feature that darkens websites without a dark appearance of their own while Phi is dark"
+    },
     "add": {
         "message": "Add",
         "description": "Location: Browser. Custom filter sheet - Button that adds the filter"
@@ -1103,9 +1119,9 @@
         "message": "Bookmarks",
         "description": "Location: Browser. Sync setup - names bookmarks when their number in the account is not known"
     },
-    "bookmarks_and_pinned_tabs_belonging_to_this_df5f55": {
-        "message": "Bookmarks and pinned tabs belonging to this Space will also be removed. This action cannot be undone.",
-        "description": "Location: Browser. Body of the delete-Space confirmation with Space-scoped pinned tabs"
+    "bookmarks_and_pinned_tabs_belonging_to_this": {
+        "message": "Bookmarks and pinned tabs belonging to this Space will also be removed. Undoing this action won’t restore open tabs.",
+        "description": "Location: Browser. Delete-Space confirmation when pinned tabs belong to the Space. Undo does not reopen pages."
     },
     "bookmarks_ba7dd5": {
         "message": "Bookmarks",
@@ -1115,9 +1131,9 @@
         "message": "Bookmarks Bar",
         "description": "Location: Browser. Bookmark editor - Root bookmark folder display name in folder picker"
     },
-    "bookmarks_belonging_to_this_space_will_also_83cfcd": {
-        "message": "Bookmarks belonging to this Space will also be removed. This action cannot be undone.",
-        "description": "Location: Browser. Body of the delete-Space confirmation"
+    "bookmarks_belonging_to_this_space_will_also": {
+        "message": "Bookmarks belonging to this Space will also be removed. Undoing this action won’t restore open tabs.",
+        "description": "Location: Browser. Delete-Space confirmation when pinned tabs are shared. Undo does not reopen pages."
     },
     "bookmarks_c9fbb8": {
         "message": "Bookmarks",
@@ -1350,6 +1366,10 @@
     "cancel_aafe8f": {
         "message": "Cancel",
         "description": "Location: Browser. Download item row - Tooltip for cancel download button"
+    },
+    "cancel_b9eb76": {
+        "message": "Cancel",
+        "description": "Location: Browser. Adaptive Tint first-visit toast - Button that declines Adaptive Tint; the toast does not show again"
     },
     "cancel_bf11d3": {
         "message": "Cancel",
@@ -1739,6 +1759,10 @@
         "message": "Choose how to set up sync on this device.",
         "description": "Location: Browser. Sync setup - explanation under the join method title"
     },
+    "choose_media_sources_to_show_phi_captures": {
+        "message": "Choose Media Sources to show Phi captures, system screenshots, images and videos.",
+        "description": "Location: Browser. Library Media - Explains how to choose sources for an empty grid"
+    },
     "choose_mk_1e86": {
         "message": "Choose…",
         "description": "Location: Browser. Sync setup profile matching - picker placeholder before a choice is made"
@@ -1762,6 +1786,10 @@
     "choose_which_browsing_data_to_clear": {
         "message": "Choose which browsing data to clear.",
         "description": "Location: Browser. Shortcuts settings - Description of the clearBrowsingData command"
+    },
+    "choose_which_profiles_add_what_you_browse": {
+        "message": "Choose which profiles add what you browse to memory. Turning a profile off keeps the memory already saved.",
+        "description": "Location: Browser. Profile memory collection sheet - Introductory sentence"
     },
     "choose_which_profiles_agents_may_create_their": {
         "message": "Choose which profiles agents may create their own Spaces in. Turning a profile off stops agents from opening any new Space bound to it; existing Spaces are unaffected.",
@@ -1859,6 +1887,10 @@
         "message": "Click the title for overview. Click the arrow to expand or collapse.",
         "description": "Location: Browser. Tab Groups - tooltip for horizontal-strip group chip interactions"
     },
+    "click_to_capture_the_highlighted_element_drag": {
+        "message": "Click to capture the highlighted element · Drag to select · Escape to cancel",
+        "description": "Location: Browser. Screenshot - Instructions above the page while an element under the pointer is highlighted during area selection"
+    },
     "click_to_install_update": {
         "message": "Click to install update",
         "description": "Location: Browser. Phi menu - Menu item text when update is ready to install"
@@ -1910,6 +1942,10 @@
     "close_c7ef04": {
         "message": "Close",
         "description": "Location: Browser. Sidebar update reminder - Accessibility description for close button"
+    },
+    "close_dd8611": {
+        "message": "Close",
+        "description": "Location: Browser. Library Media - Closes the media preview and returns to the Media grid"
     },
     "close_group": {
         "message": "Close Group",
@@ -2151,6 +2187,10 @@
         "message": "Configured",
         "description": "Location: Browser. Phi Link - Custom bot configured status"
     },
+    "configured_websites": {
+        "message": "Configured Websites",
+        "description": "Location: Browser. Adaptive Tint sheet - Section header above websites with their own dark mode setting that are not open now"
+    },
     "confirm": {
         "message": "Confirm",
         "description": "Location: Browser. Sync setup profile matching - button that confirms the chosen matches"
@@ -2301,7 +2341,7 @@
     },
     "copy": {
         "message": "Copy",
-        "description": "Location: Browser. Sync setup - button that copies the recovery code"
+        "description": "Location: Browser. Library Media - Copies a local file to the clipboard"
     },
     "copy_1d70bf": {
         "message": "Copy",
@@ -2314,6 +2354,10 @@
     "copy_bottom_url_20a2c6": {
         "message": "Copy Bottom URL",
         "description": "Location: Browser. Tab context menu - Copy the bottom pane's URL for a stacked split"
+    },
+    "copy_image": {
+        "message": "Copy Image",
+        "description": "Location: Browser. Library Media - Context menu item to copy a screenshot with its annotations"
     },
     "copy_left_url": {
         "message": "Copy Left URL",
@@ -2431,6 +2475,10 @@
         "message": "Could not copy the screenshot",
         "description": "Location: Browser. Screenshot - Error toast when the system clipboard write fails"
     },
+    "could_not_copy_the_screenshot_695177": {
+        "message": "Could not copy the screenshot",
+        "description": "Location: Browser. Library Media - Toast when a saved screenshot could not be copied to the clipboard"
+    },
     "could_not_export_bookmarks": {
         "message": "Could Not Export Bookmarks",
         "description": "Location: Browser. Export bookmarks failure alert - title shown when writing the exported HTML file fails"
@@ -2470,6 +2518,10 @@
     "could_not_take_a_screenshot_of_this": {
         "message": "Could not take a screenshot of this page",
         "description": "Location: Browser. Screenshot - Error toast when page capture fails or returns an invalid image"
+    },
+    "couldn_t_access_check_files_and_folders": {
+        "message": "Couldn’t access %@. Check Files and Folders in System Settings.",
+        "description": "Location: Browser. Library Media - %@ lists inaccessible folders"
     },
     "couldn_t_apply_one_of_your_profile": {
         "message": "Couldn’t apply one of your profile choices. Check your connection and retry.",
@@ -2707,6 +2759,10 @@
         "message": "Current Space",
         "description": "Location: Browser. Fallback label for the import-target Space when it can't be resolved by id"
     },
+    "currently_open_websites": {
+        "message": "Currently Open Websites",
+        "description": "Location: Browser. Adaptive Tint sheet - Section header above the websites open in tabs now"
+    },
     "custom": {
         "message": "Custom",
         "description": "Location: Browser. Custom filter sheet - Segment for pasted filter rules"
@@ -2806,6 +2862,10 @@
     "delete_4a29a4": {
         "message": "Delete “%@”?",
         "description": "Location: Browser. Title of the delete-Space confirmation"
+    },
+    "delete_4dcbeb": {
+        "message": "Delete",
+        "description": "Location: Browser. Library Media - Deletes a saved screenshot and its annotations"
     },
     "delete_578694": {
         "message": "Delete",
@@ -2975,6 +3035,10 @@
         "message": "Delete Space…",
         "description": "Location: Browser. Library Space menu - delete this Space after confirmation"
     },
+    "delete_this_screenshot": {
+        "message": "Delete this screenshot?",
+        "description": "Location: Browser. Library Media - Confirmation title before deleting a saved screenshot"
+    },
     "delete_time_machine_backup": {
         "message": "Delete Time Machine Backup?",
         "description": "Location: Browser. Help menu - Title of the Time Machine backup deletion confirmation"
@@ -3019,6 +3083,10 @@
         "message": "Describe the issue in detail",
         "description": "Location: Browser. Feedback form - Section header prompting user to describe the issue"
     },
+    "desktop": {
+        "message": "Desktop",
+        "description": "Location: Browser. Library Media - Source for images and videos on the Desktop"
+    },
     "details": {
         "message": "Details",
         "description": "Location: Browser. CDP consent - label of the row that expands the agent's command and process tree"
@@ -3054,6 +3122,10 @@
     "dim_tab_icons_when_their_pages_are": {
         "message": "Show a dashed outline around tab icons when their pages are unloaded from memory.",
         "description": "Location: Browser. Advanced settings - Explains the dashed outline on icons of tabs whose pages are unloaded from memory"
+    },
+    "disable_memories_for_current_profile": {
+        "message": "Disable Memories for Current Profile",
+        "description": "Location: Browser. Website menus - Toggle that turns memory collection off for every website in this browser profile"
     },
     "discard": {
         "message": "Discard",
@@ -3123,6 +3195,10 @@
         "message": "Dock to Right",
         "description": "Location: Browser. Agent console placement - right sidebar"
     },
+    "documents": {
+        "message": "Documents",
+        "description": "Location: Browser. Library Media - Source for images and videos in the Documents folder"
+    },
     "domain": {
         "message": "Domain",
         "description": "Location: Browser. URL rule match type: exact host only"
@@ -3135,6 +3211,10 @@
         "message": "Domain suffix",
         "description": "Location: Browser. URL rule match type: host plus all subdomains"
     },
+    "don_t_show_again": {
+        "message": "Don't show again",
+        "description": "Location: Browser. Button that permanently hides the browser window's full screen exit tip on this Mac"
+    },
     "done": {
         "message": "Done",
         "description": "Location: Browser. Browser migration wizard - button dismissing the report and closing the window"
@@ -3142,6 +3222,14 @@
     "done_73789c": {
         "message": "Done",
         "description": "Location: Browser. Choose rule sets sheet - Button that downloads the chosen lists still missing and closes the sheet"
+    },
+    "done_b37645": {
+        "message": "Done",
+        "description": "Location: Browser. Adaptive Tint sheet - Button that closes the sheet"
+    },
+    "done_cabc8a": {
+        "message": "Done",
+        "description": "Location: Browser. Profile memory collection sheet - Button that closes the sheet"
     },
     "double_click_a_tab_to_close_it": {
         "message": "Double-click a tab to close it. In split view, only the clicked pane closes. Pinned tabs and bookmarks keep their existing double-click actions.",
@@ -3222,6 +3310,10 @@
     "downloads_0740b4": {
         "message": "Downloads",
         "description": "Location: Browser. Tab area context menu - Bottom Buttons submenu item that shows or hides the downloads button"
+    },
+    "downloads_20706e": {
+        "message": "Downloads",
+        "description": "Location: Browser. Library Media - Source for images and videos in the Downloads folder"
     },
     "downloads_318498": {
         "message": "Downloads",
@@ -3350,6 +3442,10 @@
     "edit_bookmark_9619a3": {
         "message": "Edit Bookmark",
         "description": "Location: Browser. Bookmark context menu - Submenu for editing the saved bookmark"
+    },
+    "edit_e089cc": {
+        "message": "Edit",
+        "description": "Location: Browser. Library Media - Context menu item to reopen a screenshot in the editor"
     },
     "edit_folder": {
         "message": "Edit Folder",
@@ -4495,6 +4591,10 @@
         "message": "History",
         "description": "Location: Browser. History - Title shown for the native history tab"
     },
+    "history_998892": {
+        "message": "History",
+        "description": "Location: Browser. Library - Browsing history category"
+    },
     "history_changed_refresh_to_see_the_current": {
         "message": "History changed. Refresh to see the current records.",
         "description": "Location: Browser. History - Visits were deleted elsewhere"
@@ -4859,6 +4959,14 @@
         "message": "Keep",
         "description": "Location: Browser. Tooltip for keep button on safety warning in living downloads toast"
     },
+    "keep_8533": {
+        "message": "Keep",
+        "description": "Location: Browser. Adaptive Tint toast - Button that keeps Adaptive Tint on"
+    },
+    "keep_adaptive_tint_on": {
+        "message": "Keep Adaptive Tint on?",
+        "description": "Location: Browser. Adaptive Tint toast - Title shown after the user turns the feature on from the first-visit toast and the page turns dark"
+    },
     "keep_browsing_history": {
         "message": "Keep browsing history",
         "description": "Location: Browser. Advanced settings - Menu for how long Phi keeps browsing history before deleting it automatically"
@@ -5075,6 +5183,10 @@
         "message": "Loading image…",
         "description": "Location: Browser. Image preview loading"
     },
+    "loading_media": {
+        "message": "Loading Media…",
+        "description": "Location: Browser. Library Media - Shown while loading images and videos"
+    },
     "loading_release_notes": {
         "message": "Loading release notes...",
         "description": "Location: Browser. Update window - Release notes loading placeholder"
@@ -5135,6 +5247,10 @@
         "message": "Manage installed browser extensions.",
         "description": "Location: Browser. Shortcuts settings - Description of the extensions command"
     },
+    "manage_profile_memory_collection": {
+        "message": "Manage profile memory collection",
+        "description": "Location: Browser. AI settings - Row title that opens the sheet for turning memory collection on or off per browser profile"
+    },
     "manage_site_memories": {
         "message": "Manage Site Memories",
         "description": "Location: Browser. Address bar - Button tooltip for opening memory controls for the current website"
@@ -5182,6 +5298,14 @@
     "media": {
         "message": "Media",
         "description": "Location: Browser. Sidebar media player - Fallback title when the page and media session have no title"
+    },
+    "media_e597": {
+        "message": "Media",
+        "description": "Location: Browser. Library - Saved screenshots category"
+    },
+    "media_sources": {
+        "message": "Media Sources",
+        "description": "Location: Browser. Library Media - Menu for choosing which local media to show"
     },
     "medium": {
         "message": "Medium",
@@ -5859,6 +5983,10 @@
         "message": "Next image",
         "description": "Location: Browser. Image preview: accessibility label for next image control"
     },
+    "next_item": {
+        "message": "Next Item",
+        "description": "Location: Browser. Library Media - Shows the older item in the preview"
+    },
     "next_media_source": {
         "message": "Next media source",
         "description": "Location: Browser. Sidebar media accessibility action - Cycle to the next background media tab without changing playback or tab focus"
@@ -5991,9 +6119,17 @@
         "message": "No Matching Downloads",
         "description": "Location: Browser. All downloads window - No downloads in the selected profiles match the search"
     },
+    "no_matching_media": {
+        "message": "No Matching Media",
+        "description": "Location: Browser. Library Media - No items match the search"
+    },
     "no_matching_pages": {
         "message": "No Matching Pages",
         "description": "Location: Browser. Sidebar folder preview - Shown in place of the page list when no page title or URL in the folder or Space matches the search"
+    },
+    "no_media": {
+        "message": "No Media",
+        "description": "Location: Browser. Library Media - Empty state title when no media is available"
     },
     "no_open_issues": {
         "message": "No open issues",
@@ -6217,7 +6353,11 @@
     },
     "off": {
         "message": "Off",
-        "description": "Location: Browser. Auto picture-in-picture option - never pop out automatically; manual picture-in-picture is unaffected"
+        "description": "Location: Browser. Address bar menu - Adaptive Tint submenu item that turns the feature off for every website, also shown as the state below the item's title"
+    },
+    "off_920749": {
+        "message": "Off",
+        "description": "Location: Browser. Adaptive Tint sheet - Menu option: do not apply a dark appearance"
     },
     "off_a92d89": {
         "message": "Off",
@@ -6226,6 +6366,10 @@
     "off_d21164": {
         "message": "Off",
         "description": "Location: Browser. Profile settings - Disable automatic tab archiving"
+    },
+    "off_for_this_website": {
+        "message": "Off for This Website",
+        "description": "Location: Browser. Address bar menu - State below the Adaptive Tint item when the feature is on but turned off for the current website"
     },
     "official_phi_link_telegram_bot": {
         "message": "Official Phi Link Telegram bot",
@@ -6339,6 +6483,14 @@
         "message": "Omnibox",
         "description": "Location: Browser. General settings - Option to open Omnibox search when pressing ⌘+T"
     },
+    "on": {
+        "message": "On",
+        "description": "Location: Browser. Address bar menu - Adaptive Tint submenu item that turns the feature on for every website, also shown as the state below the item's title"
+    },
+    "on_afd169": {
+        "message": "On",
+        "description": "Location: Browser. Adaptive Tint sheet - Menu option: apply a dark appearance"
+    },
     "on_an_authorized_device_open_settings_sync": {
         "message": "On an authorized device, open Settings → Sync and approve this request. Make sure this code matches:",
         "description": "Location: Browser. Instructions for approving another device"
@@ -6346,6 +6498,10 @@
     "on_browser_restart": {
         "message": "On browser restart",
         "description": "Location: Browser. Bitwarden session timeout - on browser restart"
+    },
+    "on_for_this_website": {
+        "message": "On for This Website",
+        "description": "Location: Browser. Address bar menu - State below the Adaptive Tint item when the feature is off but turned on for the current website"
     },
     "on_system_lock": {
         "message": "On system lock",
@@ -6374,6 +6530,10 @@
     "open": {
         "message": "Open",
         "description": "Location: Browser. Library Space menu - open item"
+    },
+    "open_36eb7d": {
+        "message": "Open",
+        "description": "Location: Browser. Library Media - Opens a local file in its default app"
     },
     "open_a_browser_window_for_the_selected": {
         "message": "Open a browser window for the selected Profile to continue.",
@@ -6518,6 +6678,10 @@
     "open_or_close_reader_for_the_current": {
         "message": "Open or close Reader for the current page.",
         "description": "Location: Browser. Shortcuts settings - Description of the reader command"
+    },
+    "open_page": {
+        "message": "Open Page",
+        "description": "Location: Browser. Library Media - Context menu item to open the page a screenshot was taken from"
     },
     "open_phi_settings": {
         "message": "Open Phi settings.",
@@ -6735,6 +6899,14 @@
         "message": "Phi Blocklists",
         "description": "Location: Browser. Privacy settings - Name of Phi's own first-party filter list"
     },
+    "phi_can_tint_websites_that_have_no": {
+        "message": "Phi can tint websites that have no dark appearance of their own to match.",
+        "description": "Location: Browser. Adaptive Tint first-visit toast - Message below the title"
+    },
+    "phi_captures": {
+        "message": "Phi Captures",
+        "description": "Location: Browser. Library Media - Source for editable screenshots taken in Phi"
+    },
     "phi_could_not_be_uninstalled": {
         "message": "Phi Could Not Be Uninstalled",
         "description": "Location: Browser. Phi uninstall - Error alert title when the uninstall helper could not be prepared or launched"
@@ -6874,6 +7046,10 @@
     "phi_sentinel_service_is_unavailable_check_whether_95f407": {
         "message": "Phi Sentinel service is unavailable. Check whether it started normally.",
         "description": "Location: Browser. IM Channels - Official bot service unavailable message"
+    },
+    "phi_shows_images_and_videos_from_documents": {
+        "message": "Phi shows images and videos from Documents in Library when you enable this source.",
+        "description": "Location: Browser. Privacy - Documents Folder Usage Description"
     },
     "phi_starts_with_a_new_window_closing": {
         "message": "Phi starts with a new window. Closing a window may sign you out of some sites.",
@@ -7059,6 +7235,10 @@
         "message": "Previous image",
         "description": "Location: Browser. Image preview: accessibility label for previous image control"
     },
+    "previous_item": {
+        "message": "Previous Item",
+        "description": "Location: Browser. Library Media - Shows the newer item in the preview"
+    },
     "previous_month": {
         "message": "Previous month",
         "description": "Location: Browser. History - Calendar button showing the previous month"
@@ -7142,6 +7322,10 @@
     "profile_d696a3": {
         "message": "Profile",
         "description": "Location: Browser. Fallback name for an account profile registered with no name"
+    },
+    "profile_memory_collection": {
+        "message": "Profile Memory Collection",
+        "description": "Location: Browser. Profile memory collection sheet - Title"
     },
     "profile_menu": {
         "message": "Profile menu",
@@ -7346,6 +7530,10 @@
     "remove_22d752": {
         "message": "Remove",
         "description": "Location: Browser. Download item - Tooltip for removing a completed download"
+    },
+    "remove_4be1cc": {
+        "message": "Remove",
+        "description": "Location: Browser. Adaptive Tint sheet - Button that removes the selected website's own setting so the setting for other websites applies to it"
     },
     "remove_99acc8": {
         "message": "Remove…",
@@ -7943,6 +8131,10 @@
         "message": "Screenshot",
         "description": "Location: Browser. Screenshot - Fallback PNG file name when the page title is empty or unusable"
     },
+    "screenshot_copied": {
+        "message": "Screenshot copied",
+        "description": "Location: Browser. Library Media - Toast after copying a saved screenshot to the clipboard"
+    },
     "screenshot_not_copied_because_the_clipboard_changed": {
         "message": "Screenshot not copied because the clipboard changed",
         "description": "Location: Browser. Screenshot - Toast when preserving content the user copied during capture"
@@ -8002,6 +8194,10 @@
     "search_icons": {
         "message": "Search icons",
         "description": "Location: Browser. Icon picker - Search field placeholder for Phi icons"
+    },
+    "search_media": {
+        "message": "Search Media",
+        "description": "Location: Browser. Library Media - Search by file name, page title or URL"
     },
     "search_mk_3074": {
         "message": "Search %@",
@@ -8307,6 +8503,10 @@
         "message": "Share",
         "description": "Location: Browser. Account settings - Section title for sharing"
     },
+    "share_63c1db": {
+        "message": "Share",
+        "description": "Location: Browser. Library Media - Shares a saved screenshot with its annotations through the system share menu"
+    },
     "share_bc6adc": {
         "message": "Share",
         "description": "Location: Browser. Highlight link copy confirmation - Button that opens the system sharing menu for the copied link"
@@ -8414,6 +8614,10 @@
     "show_in_finder_8593df": {
         "message": "Show in Finder",
         "description": "Location: Browser. Download item row - Tooltip for show in finder button"
+    },
+    "show_in_finder_a046ff": {
+        "message": "Show in Finder",
+        "description": "Location: Browser. Library Media - Reveals a local file in Finder"
     },
     "show_in_folder": {
         "message": "Show in Folder",
@@ -9071,6 +9275,10 @@
         "message": "System Default",
         "description": "Location: Browser. General settings - Language option that follows macOS, including its per-app language preference"
     },
+    "system_screenshots": {
+        "message": "System Screenshots",
+        "description": "Location: Browser. Library Media - Source for macOS screenshots in all three folders"
+    },
     "tab": {
         "message": "Tab",
         "description": "Location: Browser. Shortcuts settings - Section title for tab commands"
@@ -9319,6 +9527,10 @@
         "message": "The saved item — a password, note, card, identity, or key — is shared with the agent, which may record it in its context. Only approve for agents and items you trust.",
         "description": "Location: Browser. Credential approval - reveal body"
     },
+    "the_screenshot_and_its_annotations_will_be": {
+        "message": "The screenshot and its annotations will be removed from Media.",
+        "description": "Location: Browser. Library Media - Explanation in the delete confirmation"
+    },
     "the_selected_language_will_take_effect_after": {
         "message": "The selected language will take effect after Phi restarts. Restart now?",
         "description": "Location: Browser. General settings - Confirmation message explaining that the newly selected display language requires a restart"
@@ -9538,6 +9750,10 @@
     "this_request_timed_out_you_can_try": {
         "message": "This request timed out. You can try again.",
         "description": "Location: Browser. Sync setup - message shown when this device's join request timed out"
+    },
+    "this_screenshot_could_not_be_opened": {
+        "message": "This screenshot could not be opened.",
+        "description": "Location: Browser. Library Media - Toast when a saved screenshot's image cannot be read"
     },
     "this_screenshot_is_too_large_to_edit": {
         "message": "This screenshot is too large to edit. You can still save the original PNG.",
@@ -9795,6 +10011,10 @@
         "message": "Turn Off",
         "description": "Location: Browser. AI settings - Destructive button to confirm turning off AI features"
     },
+    "turn_off_adaptive_tint_for_this_website": {
+        "message": "Turn Off Adaptive Tint for This Website",
+        "description": "Location: Browser. Address bar - Tooltip of the button shown while Phi darkens the current page; clicking it stops darkening this website"
+    },
     "turn_off_ai_features": {
         "message": "Turn Off AI Features?",
         "description": "Location: Browser. AI settings - Confirmation alert title when disabling all AI features"
@@ -9803,9 +10023,25 @@
         "message": "Turn Off Connectors?",
         "description": "Location: Browser. AI settings - Confirmation alert title when disabling external data connectors"
     },
+    "turn_off_for_this_website": {
+        "message": "Turn Off for This Website",
+        "description": "Location: Browser. Address bar menu - Adaptive Tint submenu checkmark item that keeps the current website out of dark mode while the feature is on"
+    },
     "turn_off_manifest_v2_extensions": {
         "message": "Turn off Manifest V2 extensions?",
         "description": "Location: Browser. Advanced settings - Title of the prompt shown after the user stops allowing Manifest V2 extensions; the change takes effect only after Phi restarts, and Cancel undoes it"
+    },
+    "turn_on": {
+        "message": "Turn On",
+        "description": "Location: Browser. Adaptive Tint first-visit toast - Button that turns on Adaptive Tint and darkens the current page"
+    },
+    "turn_on_adaptive_tint": {
+        "message": "Turn on Adaptive Tint?",
+        "description": "Location: Browser. Adaptive Tint first-visit toast - Title shown the first time a website without a dark appearance loads while Phi is dark"
+    },
+    "turn_on_adaptive_tint_for_this_website": {
+        "message": "Turn On Adaptive Tint for This Website",
+        "description": "Location: Browser. Address bar - Tooltip of the same button after dark mode was turned off for this website; clicking it darkens the website again"
     },
     "turned_away_without_asking_you_from_a": {
         "message": "Turned away without asking you, from a “Never ask again” or “For 30 min” denial. Unblocking one makes it ask again next time it connects.",
@@ -10002,6 +10238,10 @@
     "untitled_0def35": {
         "message": "Untitled",
         "description": "Location: Browser. Site preview hover card - Notion page without a title"
+    },
+    "untitled_23b8d6": {
+        "message": "Untitled",
+        "description": "Location: Browser. Library Media - Title of a screenshot whose page had no title"
     },
     "untitled_67a416": {
         "message": "Untitled",
@@ -10299,6 +10539,10 @@
         "message": "Website",
         "description": "Location: Browser. Bookmark manager - Accessibility description for a placeholder website favicon"
     },
+    "websites": {
+        "message": "Websites…",
+        "description": "Location: Browser. General settings - Button that opens the list of websites Adaptive Tint applies to"
+    },
     "websites_may_use_your_bluetooth_for_features": {
         "message": "Websites may use your bluetooth for features on their site.",
         "description": "Location: Browser. Privacy - Bluetooth Always Usage Description"
@@ -10330,6 +10574,18 @@
     "what_should_i_call_you": {
         "message": "What should I call you?",
         "description": "Location: Browser. Set name page - Title asking user for their preferred name"
+    },
+    "when_phi_is_dark_tint_the_websites": {
+        "message": "When Phi is dark, tint the websites below to match. Websites that have their own dark appearance keep it.",
+        "description": "Location: Browser. Adaptive Tint sheet - Introductory sentence above the list of websites"
+    },
+    "when_phi_is_dark_tint_websites_that": {
+        "message": "When Phi is dark, tint websites that don't have a dark appearance of their own to match. Choose which websites, or change it for a site from the address bar menu.",
+        "description": "Location: Browser. General settings - Description below the Adaptive Tint row"
+    },
+    "when_visiting_other_websites": {
+        "message": "When visiting other websites:",
+        "description": "Location: Browser. Adaptive Tint sheet - Label before the On/Off menu that applies to every website without its own setting"
     },
     "when_you_command_click_a_link_the": {
         "message": "When you Command-click a link, the new tab goes into a tab group for the page it came from.",
@@ -10398,6 +10654,10 @@
     "you_already_migrated_from_for_this_account": {
         "message": "You already migrated from %@ for this account. Migrating again creates a second set of Profiles and Spaces — it doesn't update the first.",
         "description": "Location: Browser. Browser migration wizard - stated before Start that a run would be a second migration; %@ is the source browser's name"
+    },
+    "you_can_change_this_later_in_settings": {
+        "message": "You can change this later in Settings > General.",
+        "description": "Location: Browser. Adaptive Tint toast - Message below the keep question"
     },
     "you_can_finish_starting_over_from": {
         "message": "You can finish starting over from %@.",
