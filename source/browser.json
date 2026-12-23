@@ -2543,6 +2543,10 @@
         "message": "Couldn’t Change Memory Collection",
         "description": "Location: Browser. Website menus - Error title when saving the website memory collection setting fails"
     },
+    "couldn_t_change_profile_type": {
+        "message": "Couldn't change profile type",
+        "description": "Location: Browser. Profiles settings - profile conversion failure title"
+    },
     "couldn_t_check_which_devices_are_set": {
         "message": "Couldn’t check which devices are set up for sync",
         "description": "Location: Browser. Sync settings - Removal section while the device list failed to load; no removal is offered until it loads"
@@ -4575,6 +4579,10 @@
         "message": "Hide the agent's command and process tree",
         "description": "Location: Browser. CDP consent - accessibility label of the details disclosure button while the details are open"
     },
+    "hide_this_profile_from_your_profile_lists": {
+        "message": "Hide this profile from your profile lists and use it for agent browsing.",
+        "description": "Location: Browser. Profiles settings - explanation of converting a profile to agent-only"
+    },
     "hide_visits": {
         "message": "Hide Visits",
         "description": "Location: Browser. History - Collapse a page's repeated visits"
@@ -5274,6 +5282,14 @@
     "manage_user_data": {
         "message": "Manage User Data",
         "description": "Location: Browser. Help menu - Parent menu item for exporting and importing Phi user data backup"
+    },
+    "mark_as_agent_profile": {
+        "message": "Mark as Agent Profile",
+        "description": "Location: Browser. Profiles settings - converts the selected profile to agent-only"
+    },
+    "mark_as_user_profile": {
+        "message": "Mark as User Profile",
+        "description": "Location: Browser. Profiles settings - converts the selected agent profile to a user profile"
     },
     "master_password": {
         "message": "Master password",
@@ -6483,6 +6499,10 @@
         "message": "OK",
         "description": "Location: Browser. Dismiss button"
     },
+    "ok_f3a21c": {
+        "message": "OK",
+        "description": "Location: Browser. Profiles settings - dismisses the profile conversion error"
+    },
     "ok_fa118e": {
         "message": "OK",
         "description": "Location: Browser. Log export - Failure alert dismiss button"
@@ -6522,6 +6542,10 @@
     "only_once": {
         "message": "Only once",
         "description": "Location: Browser. Credential approval - duration segment"
+    },
+    "only_unused_local_profiles_that_are_not": {
+        "message": "Only unused, local profiles that are not synced or currently being synced can be marked as agent profiles.",
+        "description": "Location: Browser. Profiles settings - requirements for converting a profile to agent-only"
     },
     "only_web_pages_can_be_saved": {
         "message": "Only web pages can be saved.",
@@ -7699,6 +7723,10 @@
         "message": "Rename Tab",
         "description": "Location: Browser. Edit menu - Undo/Redo action name after renaming a tab"
     },
+    "rename_this_profile_to_a_unique_non": {
+        "message": "Rename this profile to a unique, non-reserved name first.",
+        "description": "Location: Browser. Profiles settings - a converted user profile needs an available, non-reserved name"
+    },
     "reopen_closed_tab": {
         "message": "Reopen Closed Tab",
         "description": "Location: Browser. Tab area context menu - Reopen the last closed tab"
@@ -8731,6 +8759,10 @@
         "message": "Show the tab switcher and move forward through recent tabs.",
         "description": "Location: Browser. Shortcuts settings - Description of the tabSwitcher command"
     },
+    "show_this_profile_in_your_profile_lists": {
+        "message": "Show this profile in your profile lists and make it available for your Spaces.",
+        "description": "Location: Browser. Profiles settings - explanation of converting an agent profile to a user profile"
+    },
     "show_today": {
         "message": "Show today",
         "description": "Location: Browser. History - Tooltip of the calendar Today button"
@@ -9527,6 +9559,10 @@
         "message": "The pinned tab scope can’t be changed while a migration from another browser is running. Try again when it has finished.",
         "description": "Location: Browser. Pinned-tab scope migration error when a browser migration is in flight"
     },
+    "the_profile_is_unavailable_please_try_again": {
+        "message": "The profile is unavailable. Please try again.",
+        "description": "Location: Browser. Profiles settings - profile conversion could not find an eligible profile"
+    },
     "the_restored_phi_user_data_is_not": {
         "message": "The restored Phi user data is not a directory.",
         "description": "Location: Browser. User data import - Error message when extracted Phi item is not a directory"
@@ -9734,6 +9770,10 @@
     "this_process_carries_no_valid_code_signature": {
         "message": "This process carries no valid code signature, so its name comes from the command it was launched with and anything could claim it. Open Details to see that command before you allow it.",
         "description": "Location: Browser. CDP consent - body of the unsigned-agent warning banner"
+    },
+    "this_profile_is_in_use_close_agent": {
+        "message": "This profile is in use. Close agent windows and remove any Spaces using it before changing its type.",
+        "description": "Location: Browser. Profiles settings - conversion refused while a Space or agent window uses the profile"
     },
     "this_profile_is_unavailable_no_other_profile": {
         "message": "This Profile is unavailable. No other Profile was used.",
