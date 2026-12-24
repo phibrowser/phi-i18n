@@ -296,6 +296,9 @@
     "agent_profiles": {
         "message": "智能体个人资料"
     },
+    "agent_profiles_don_t_sync_this_profile": {
+        "message": "智能体个人资料不会同步。此个人资料将从你的账户中移除，并从你其他已同步的设备上删除，包括它在那些设备上的浏览器数据。在这台 Mac 上，它会作为智能体个人资料保留，数据也会保留。"
+    },
     "agent_transcript": {
         "message": "智能体会话记录"
     },
@@ -578,11 +581,17 @@
     "aqua": {
         "message": "水蓝色"
     },
+    "archive": {
+        "message": "归档"
+    },
     "archive_date": {
         "message": "归档日期"
     },
     "archive_dates": {
         "message": "归档日期"
+    },
+    "archive_ec2bd7": {
+        "message": "归档"
     },
     "archive_inactive_kiosk_windows_after": {
         "message": "闲置多久后归档 Kiosk 窗口"
@@ -704,11 +713,11 @@
     "back_8f1cd3": {
         "message": "返回"
     },
-    "back_to_browsing": {
-        "message": "返回浏览"
-    },
     "back_to_saved_url": {
         "message": "返回已保存的网址"
+    },
+    "back_to_tabs": {
+        "message": "返回标签页"
     },
     "back_up_phi_user_data": {
         "message": "备份 Phi 用户数据"
@@ -1014,6 +1023,9 @@
         "message": "取消"
     },
     "cancel_8f6d61": {
+        "message": "取消"
+    },
+    "cancel_96b31e": {
         "message": "取消"
     },
     "cancel_9b3e6c": {
@@ -1472,6 +1484,9 @@
     "close_incognito_space": {
         "message": "关闭无痕空间"
     },
+    "close_library": {
+        "message": "关闭资料库"
+    },
     "close_ordinary_tabs_that_are_not_currently": {
         "message": "关闭当前未显示的普通标签页。支持撤销和重做。"
     },
@@ -1594,6 +1609,9 @@
     },
     "collect_site_memories": {
         "message": "收集网站记忆"
+    },
+    "collecting_site_memories": {
+        "message": "正在收集网站记忆"
     },
     "color": {
         "message": "颜色"
@@ -2291,6 +2309,12 @@
     "delete_space_be8bb0": {
         "message": "删除空间…"
     },
+    "delete_this_archived_tab": {
+        "message": "要删除此已归档的标签页吗？"
+    },
+    "delete_this_page_from_history": {
+        "message": "要从历史记录中删除此页面吗？"
+    },
     "delete_this_screenshot": {
         "message": "要删除此截屏吗？"
     },
@@ -2714,6 +2738,9 @@
     "enter_a_full_http_s_url": {
         "message": "请输入完整的 http(s) URL。"
     },
+    "enter_a_name_for_the_new_agent": {
+        "message": "输入新智能体个人资料的名称。智能体会在自行浏览时使用它。它不会显示在你的个人资料列表中，也不会同步。"
+    },
     "enter_a_name_for_the_new_folder": {
         "message": "输入新文件夹的名称。"
     },
@@ -3036,9 +3063,6 @@
         "message": "%d 个文件夹及其内容"
     },
     "folio": {
-        "message": "Folio"
-    },
-    "folio_62c10d": {
         "message": "Folio"
     },
     "folio_document_highlight_verb": {
@@ -3445,6 +3469,9 @@
     },
     "hide_this_profile_from_your_profile_lists": {
         "message": "从你的个人资料列表中隐藏此个人资料，并将它用于智能体浏览。"
+    },
+    "hide_this_profile_from_your_profile_lists_76c1a3": {
+        "message": "从你的个人资料列表中隐藏此个人资料，并将它用于智能体浏览。它将从同步中移除，并从你其他已同步的设备上删除。"
     },
     "hide_visits": {
         "message": "隐藏访问记录"
@@ -4010,6 +4037,9 @@
     "medium": {
         "message": "中"
     },
+    "memories_disabled_for_current_profile": {
+        "message": "已停用当前个人资料的记忆收集"
+    },
     "memory": {
         "message": "记忆"
     },
@@ -4334,6 +4364,12 @@
     "new_activity_refresh": {
         "message": "有新活动 · 刷新"
     },
+    "new_agent_profile": {
+        "message": "新建智能体个人资料"
+    },
+    "new_agent_profile_9e9995": {
+        "message": "新建智能体个人资料…"
+    },
     "new_bookmark": {
         "message": "新建书签"
     },
@@ -4429,6 +4465,9 @@
     },
     "new_profile_928e9e": {
         "message": "新建个人资料"
+    },
+    "new_profile_fe6d1b": {
+        "message": "新建个人资料…"
     },
     "new_space": {
         "message": "新建空间…"
@@ -4709,6 +4748,9 @@
     "not_assigned_yet": {
         "message": "尚未分配"
     },
+    "not_collecting_site_memories": {
+        "message": "未收集网站记忆"
+    },
     "not_configured": {
         "message": "未配置"
     },
@@ -4915,9 +4957,6 @@
     },
     "only_once": {
         "message": "仅此一次"
-    },
-    "only_unused_local_profiles_that_are_not": {
-        "message": "只有未使用、未同步且当前不在同步中的本地个人资料，才能标记为智能体个人资料。"
     },
     "only_web_pages_can_be_saved": {
         "message": "只能存储网页。"
@@ -5687,6 +5726,9 @@
     "remove_99acc8": {
         "message": "移除…"
     },
+    "remove_and_mark_as_agent_profile": {
+        "message": "移除并标记为智能体个人资料"
+    },
     "remove_attachment": {
         "message": "移除附件"
     },
@@ -5713,6 +5755,9 @@
     },
     "remove_from_split_d80f": {
         "message": "从分屏中移除"
+    },
+    "remove_from_sync": {
+        "message": "要将「%@」从同步中移除吗？"
     },
     "remove_margins_around_web_content": {
         "message": "移除网页内容四周的边距。"
@@ -6955,6 +7000,9 @@
     },
     "sync_in_progress": {
         "message": "正在同步"
+    },
+    "sync_is_still_updating_this_profile_please": {
+        "message": "同步仍在更新此个人资料。请稍后再试。"
     },
     "sync_isn_t_available_right_now_so": {
         "message": "同步目前不可用，因此无法加载你账户中的空间。"

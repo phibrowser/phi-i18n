@@ -296,6 +296,9 @@
     "agent_profiles": {
         "message": "エージェントのプロファイル"
     },
+    "agent_profiles_don_t_sync_this_profile": {
+        "message": "エージェントのプロファイルは同期されません。このプロファイルはアカウントから削除され、同期しているほかのデバイスからも、そのデバイス上のブラウザデータを含めて削除されます。このMacには、データを保持したままエージェントのプロファイルとして残ります。"
+    },
     "agent_transcript": {
         "message": "エージェントトランスクリプト"
     },
@@ -578,11 +581,17 @@
     "aqua": {
         "message": "アクア"
     },
+    "archive": {
+        "message": "アーカイブ"
+    },
     "archive_date": {
         "message": "アーカイブ日"
     },
     "archive_dates": {
         "message": "アーカイブ日"
+    },
+    "archive_ec2bd7": {
+        "message": "アーカイブ"
     },
     "archive_inactive_kiosk_windows_after": {
         "message": "非アクティブなKioskウインドウをアーカイブするまでの時間"
@@ -704,11 +713,11 @@
     "back_8f1cd3": {
         "message": "戻る"
     },
-    "back_to_browsing": {
-        "message": "ブラウジングに戻る"
-    },
     "back_to_saved_url": {
         "message": "保存したURLに戻る"
+    },
+    "back_to_tabs": {
+        "message": "タブに戻る"
     },
     "back_up_phi_user_data": {
         "message": "Phiユーザーデータをバックアップ"
@@ -1014,6 +1023,9 @@
         "message": "キャンセル"
     },
     "cancel_8f6d61": {
+        "message": "キャンセル"
+    },
+    "cancel_96b31e": {
         "message": "キャンセル"
     },
     "cancel_9b3e6c": {
@@ -1472,6 +1484,9 @@
     "close_incognito_space": {
         "message": "シークレットスペースを閉じる"
     },
+    "close_library": {
+        "message": "ライブラリを閉じる"
+    },
     "close_ordinary_tabs_that_are_not_currently": {
         "message": "現在表示されていない通常のタブを閉じます。「取り消す」と「やり直す」に対応しています。"
     },
@@ -1594,6 +1609,9 @@
     },
     "collect_site_memories": {
         "message": "サイトのメモリを収集"
+    },
+    "collecting_site_memories": {
+        "message": "サイトのメモリを収集中"
     },
     "color": {
         "message": "カラー"
@@ -2291,6 +2309,12 @@
     "delete_space_be8bb0": {
         "message": "スペースを削除…"
     },
+    "delete_this_archived_tab": {
+        "message": "このアーカイブ済みのタブを削除しますか？"
+    },
+    "delete_this_page_from_history": {
+        "message": "このページを履歴から削除しますか？"
+    },
     "delete_this_screenshot": {
         "message": "このスクリーンショットを削除しますか？"
     },
@@ -2714,6 +2738,9 @@
     "enter_a_full_http_s_url": {
         "message": "http(s)で始まる完全なURLを入力してください。"
     },
+    "enter_a_name_for_the_new_agent": {
+        "message": "新しいエージェントのプロファイルの名前を入力してください。エージェントが自身のブラウジングに使用します。あなたのプロファイルのリストには表示されず、同期もされません。"
+    },
     "enter_a_name_for_the_new_folder": {
         "message": "新しいフォルダの名前を入力してください。"
     },
@@ -3036,9 +3063,6 @@
         "message": "%d個のフォルダとその内容"
     },
     "folio": {
-        "message": "Folio"
-    },
-    "folio_62c10d": {
         "message": "Folio"
     },
     "folio_document_highlight_verb": {
@@ -3445,6 +3469,9 @@
     },
     "hide_this_profile_from_your_profile_lists": {
         "message": "このプロファイルをあなたのプロファイルのリストに表示せず、エージェントのブラウジングに使用します。"
+    },
+    "hide_this_profile_from_your_profile_lists_76c1a3": {
+        "message": "このプロファイルをあなたのプロファイルのリストに表示せず、エージェントのブラウジングに使用します。このプロファイルは同期から削除され、同期しているほかのデバイスからも削除されます。"
     },
     "hide_visits": {
         "message": "訪問を非表示"
@@ -4010,6 +4037,9 @@
     "medium": {
         "message": "中"
     },
+    "memories_disabled_for_current_profile": {
+        "message": "現在のプロファイルでメモリが無効になっています"
+    },
     "memory": {
         "message": "ブラウザメモリ"
     },
@@ -4334,6 +4364,12 @@
     "new_activity_refresh": {
         "message": "新しいアクティビティ · 更新"
     },
+    "new_agent_profile": {
+        "message": "新しいエージェントのプロファイル"
+    },
+    "new_agent_profile_9e9995": {
+        "message": "新しいエージェントのプロファイル…"
+    },
     "new_bookmark": {
         "message": "新しいブックマーク"
     },
@@ -4429,6 +4465,9 @@
     },
     "new_profile_928e9e": {
         "message": "新しいプロファイル"
+    },
+    "new_profile_fe6d1b": {
+        "message": "新しいプロファイル…"
     },
     "new_space": {
         "message": "新しいスペース…"
@@ -4709,6 +4748,9 @@
     "not_assigned_yet": {
         "message": "未割り当て"
     },
+    "not_collecting_site_memories": {
+        "message": "サイトのメモリを収集していません"
+    },
     "not_configured": {
         "message": "未設定"
     },
@@ -4915,9 +4957,6 @@
     },
     "only_once": {
         "message": "今回のみ"
-    },
-    "only_unused_local_profiles_that_are_not": {
-        "message": "エージェントのプロファイルにできるのは、未使用かつローカルのプロファイルのうち、同期されておらず、現在同期中でもないものだけです。"
     },
     "only_web_pages_can_be_saved": {
         "message": "保存できるのはWebページのみです。"
@@ -5687,6 +5726,9 @@
     "remove_99acc8": {
         "message": "削除…"
     },
+    "remove_and_mark_as_agent_profile": {
+        "message": "削除してエージェントのプロファイルにする"
+    },
     "remove_attachment": {
         "message": "添付ファイルを削除"
     },
@@ -5713,6 +5755,9 @@
     },
     "remove_from_split_d80f": {
         "message": "分割表示から外す"
+    },
+    "remove_from_sync": {
+        "message": "「%@」を同期から削除しますか？"
     },
     "remove_margins_around_web_content": {
         "message": "Webコンテンツの周囲の余白を取り除きます。"
@@ -6955,6 +7000,9 @@
     },
     "sync_in_progress": {
         "message": "同期中"
+    },
+    "sync_is_still_updating_this_profile_please": {
+        "message": "同期がこのプロファイルをまだ更新しています。少し待ってから、もう一度お試しください。"
     },
     "sync_isn_t_available_right_now_so": {
         "message": "同期が現在利用できないため、アカウントのスペースを読み込めませんでした。"

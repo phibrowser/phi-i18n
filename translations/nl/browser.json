@@ -296,6 +296,9 @@
     "agent_profiles": {
         "message": "Agentprofielen"
     },
+    "agent_profiles_don_t_sync_this_profile": {
+        "message": "Agentprofielen worden niet gesynchroniseerd. Dit profiel wordt verwijderd uit je account en van je andere gesynchroniseerde apparaten, inclusief de browsegegevens ervan op die apparaten. Op deze Mac blijft het bestaan als agentprofiel, met de gegevens ervan."
+    },
     "agent_transcript": {
         "message": "Agenttranscript"
     },
@@ -578,11 +581,17 @@
     "aqua": {
         "message": "Aqua"
     },
+    "archive": {
+        "message": "Archief"
+    },
     "archive_date": {
         "message": "Archiveringsdatum"
     },
     "archive_dates": {
         "message": "Archiveringsdatums"
+    },
+    "archive_ec2bd7": {
+        "message": "Archief"
     },
     "archive_inactive_kiosk_windows_after": {
         "message": "Archiveer inactieve Kiosk-vensters na"
@@ -704,11 +713,11 @@
     "back_8f1cd3": {
         "message": "Terug"
     },
-    "back_to_browsing": {
-        "message": "Terug naar surfen"
-    },
     "back_to_saved_url": {
         "message": "Terug naar bewaarde URL"
+    },
+    "back_to_tabs": {
+        "message": "Terug naar tabbladen"
     },
     "back_up_phi_user_data": {
         "message": "Maak back-up van Phi-gebruikersgegevens"
@@ -1014,6 +1023,9 @@
         "message": "Annuleer"
     },
     "cancel_8f6d61": {
+        "message": "Annuleer"
+    },
+    "cancel_96b31e": {
         "message": "Annuleer"
     },
     "cancel_9b3e6c": {
@@ -1472,6 +1484,9 @@
     "close_incognito_space": {
         "message": "Sluit Incognito-Space"
     },
+    "close_library": {
+        "message": "Sluit bibliotheek"
+    },
     "close_ordinary_tabs_that_are_not_currently": {
         "message": "Sluit gewone tabbladen die momenteel niet worden weergegeven. Ondersteunt Herstel en Opnieuw."
     },
@@ -1594,6 +1609,9 @@
     },
     "collect_site_memories": {
         "message": "Verzamel siteherinneringen"
+    },
+    "collecting_site_memories": {
+        "message": "Siteherinneringen worden verzameld"
     },
     "color": {
         "message": "Kleur"
@@ -2291,6 +2309,12 @@
     "delete_space_be8bb0": {
         "message": "Verwijder Space…"
     },
+    "delete_this_archived_tab": {
+        "message": "Dit gearchiveerde tabblad verwijderen?"
+    },
+    "delete_this_page_from_history": {
+        "message": "Deze pagina uit de geschiedenis verwijderen?"
+    },
     "delete_this_screenshot": {
         "message": "Deze schermafbeelding verwijderen?"
     },
@@ -2714,6 +2738,9 @@
     "enter_a_full_http_s_url": {
         "message": "Voer een volledige http(s)-URL in."
     },
+    "enter_a_name_for_the_new_agent": {
+        "message": "Voer een naam in voor het nieuwe agentprofiel. Agents gebruiken het om zelf te browsen. Het is niet zichtbaar in je profiellijsten en wordt niet gesynchroniseerd."
+    },
     "enter_a_name_for_the_new_folder": {
         "message": "Voer een naam in voor de nieuwe map."
     },
@@ -3036,9 +3063,6 @@
         "message": "%d mappen en hun inhoud"
     },
     "folio": {
-        "message": "Folio"
-    },
-    "folio_62c10d": {
         "message": "Folio"
     },
     "folio_document_highlight_verb": {
@@ -3445,6 +3469,9 @@
     },
     "hide_this_profile_from_your_profile_lists": {
         "message": "Verberg dit profiel in je profiellijsten en gebruik het voor het browsen door agents."
+    },
+    "hide_this_profile_from_your_profile_lists_76c1a3": {
+        "message": "Verberg dit profiel in je profiellijsten en gebruik het voor het browsen door agents. Het wordt verwijderd uit synchronisatie en van je andere gesynchroniseerde apparaten."
     },
     "hide_visits": {
         "message": "Verberg bezoeken"
@@ -4010,6 +4037,9 @@
     "medium": {
         "message": "Gemiddeld"
     },
+    "memories_disabled_for_current_profile": {
+        "message": "Herinneringen uitgeschakeld voor huidig profiel"
+    },
     "memory": {
         "message": "Browsergeheugen"
     },
@@ -4334,6 +4364,12 @@
     "new_activity_refresh": {
         "message": "Nieuwe activiteit · Vernieuw"
     },
+    "new_agent_profile": {
+        "message": "Nieuw agentprofiel"
+    },
+    "new_agent_profile_9e9995": {
+        "message": "Nieuw agentprofiel…"
+    },
     "new_bookmark": {
         "message": "Nieuwe bladwijzer"
     },
@@ -4429,6 +4465,9 @@
     },
     "new_profile_928e9e": {
         "message": "Nieuw profiel"
+    },
+    "new_profile_fe6d1b": {
+        "message": "Nieuw profiel…"
     },
     "new_space": {
         "message": "Nieuwe Space…"
@@ -4709,6 +4748,9 @@
     "not_assigned_yet": {
         "message": "Nog niet toegewezen"
     },
+    "not_collecting_site_memories": {
+        "message": "Siteherinneringen worden niet verzameld"
+    },
     "not_configured": {
         "message": "Niet geconfigureerd"
     },
@@ -4915,9 +4957,6 @@
     },
     "only_once": {
         "message": "Eenmalig"
-    },
-    "only_unused_local_profiles_that_are_not": {
-        "message": "Alleen niet-gebruikte, lokale profielen die niet zijn gesynchroniseerd en ook niet op dit moment worden gesynchroniseerd, kunnen als agentprofiel worden gemarkeerd."
     },
     "only_web_pages_can_be_saved": {
         "message": "Alleen webpagina's kunnen worden bewaard."
@@ -5687,6 +5726,9 @@
     "remove_99acc8": {
         "message": "Verwijder…"
     },
+    "remove_and_mark_as_agent_profile": {
+        "message": "Verwijder en markeer als agentprofiel"
+    },
     "remove_attachment": {
         "message": "Bijlage verwijderen"
     },
@@ -5713,6 +5755,9 @@
     },
     "remove_from_split_d80f": {
         "message": "Verwijder uit split"
+    },
+    "remove_from_sync": {
+        "message": "“%@” uit synchronisatie verwijderen?"
     },
     "remove_margins_around_web_content": {
         "message": "Verwijder de marges rond de webinhoud."
@@ -6955,6 +7000,9 @@
     },
     "sync_in_progress": {
         "message": "Synchronisatie bezig"
+    },
+    "sync_is_still_updating_this_profile_please": {
+        "message": "Synchronisatie werkt dit profiel nog bij. Probeer het over enkele ogenblikken opnieuw."
     },
     "sync_isn_t_available_right_now_so": {
         "message": "Synchronisatie is op dit moment niet beschikbaar, dus de Spaces van je account konden niet worden geladen."

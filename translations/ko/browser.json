@@ -296,6 +296,9 @@
     "agent_profiles": {
         "message": "에이전트 프로필"
     },
+    "agent_profiles_don_t_sync_this_profile": {
+        "message": "에이전트 프로필은 동기화되지 않아요. 이 프로필은 내 계정에서 제거되고, 동기화된 다른 기기에서 해당 기기에 있는 브라우저 데이터와 함께 삭제돼요. 이 Mac에서는 데이터를 그대로 유지한 채 에이전트 프로필로 남아요."
+    },
     "agent_transcript": {
         "message": "에이전트 트랜스크립트"
     },
@@ -578,11 +581,17 @@
     "aqua": {
         "message": "아쿠아"
     },
+    "archive": {
+        "message": "보관된 탭"
+    },
     "archive_date": {
         "message": "보관 날짜"
     },
     "archive_dates": {
         "message": "보관 날짜"
+    },
+    "archive_ec2bd7": {
+        "message": "보관된 탭"
     },
     "archive_inactive_kiosk_windows_after": {
         "message": "다음 시간 동안 사용하지 않은 Kiosk 윈도우 보관"
@@ -704,11 +713,11 @@
     "back_8f1cd3": {
         "message": "뒤로"
     },
-    "back_to_browsing": {
-        "message": "브라우징으로 돌아가기"
-    },
     "back_to_saved_url": {
         "message": "저장된 URL로 돌아가기"
+    },
+    "back_to_tabs": {
+        "message": "탭으로 돌아가기"
     },
     "back_up_phi_user_data": {
         "message": "Phi 사용자 데이터 백업"
@@ -1014,6 +1023,9 @@
         "message": "취소"
     },
     "cancel_8f6d61": {
+        "message": "취소"
+    },
+    "cancel_96b31e": {
         "message": "취소"
     },
     "cancel_9b3e6c": {
@@ -1472,6 +1484,9 @@
     "close_incognito_space": {
         "message": "시크릿 스페이스 닫기"
     },
+    "close_library": {
+        "message": "라이브러리 닫기"
+    },
     "close_ordinary_tabs_that_are_not_currently": {
         "message": "현재 표시되지 않은 일반 탭을 닫아요. 실행 취소와 실행 복귀를 지원해요."
     },
@@ -1594,6 +1609,9 @@
     },
     "collect_site_memories": {
         "message": "사이트 메모리 수집"
+    },
+    "collecting_site_memories": {
+        "message": "사이트 메모리 수집 중"
     },
     "color": {
         "message": "색상"
@@ -2291,6 +2309,12 @@
     "delete_space_be8bb0": {
         "message": "스페이스 삭제…"
     },
+    "delete_this_archived_tab": {
+        "message": "이 보관된 탭을 삭제할까요?"
+    },
+    "delete_this_page_from_history": {
+        "message": "방문 기록에서 이 페이지를 삭제할까요?"
+    },
     "delete_this_screenshot": {
         "message": "이 스크린샷을 삭제할까요?"
     },
@@ -2714,6 +2738,9 @@
     "enter_a_full_http_s_url": {
         "message": "완전한 http(s) URL을 입력해 주세요."
     },
+    "enter_a_name_for_the_new_agent": {
+        "message": "새 에이전트 프로필의 이름을 입력하세요. 에이전트가 자체 브라우징에 이 프로필을 사용해요. 내 프로필 목록에는 표시되지 않으며 동기화되지 않아요."
+    },
     "enter_a_name_for_the_new_folder": {
         "message": "새 폴더의 이름을 입력하세요."
     },
@@ -3036,9 +3063,6 @@
         "message": "폴더 %d개와 포함된 항목"
     },
     "folio": {
-        "message": "Folio"
-    },
-    "folio_62c10d": {
         "message": "Folio"
     },
     "folio_document_highlight_verb": {
@@ -3445,6 +3469,9 @@
     },
     "hide_this_profile_from_your_profile_lists": {
         "message": "이 프로필을 내 프로필 목록에서 숨기고 에이전트 브라우징에 사용해요."
+    },
+    "hide_this_profile_from_your_profile_lists_76c1a3": {
+        "message": "이 프로필을 내 프로필 목록에서 숨기고 에이전트 브라우징에 사용해요. 동기화에서 제거되고 동기화된 다른 기기에서 삭제돼요."
     },
     "hide_visits": {
         "message": "방문 가리기"
@@ -4010,6 +4037,9 @@
     "medium": {
         "message": "중간"
     },
+    "memories_disabled_for_current_profile": {
+        "message": "현재 프로필에서 메모리 수집 꺼짐"
+    },
     "memory": {
         "message": "브라우저 메모리"
     },
@@ -4334,6 +4364,12 @@
     "new_activity_refresh": {
         "message": "새 활동 · 새로고침"
     },
+    "new_agent_profile": {
+        "message": "새 에이전트 프로필"
+    },
+    "new_agent_profile_9e9995": {
+        "message": "새 에이전트 프로필…"
+    },
     "new_bookmark": {
         "message": "새 북마크"
     },
@@ -4429,6 +4465,9 @@
     },
     "new_profile_928e9e": {
         "message": "새 프로필"
+    },
+    "new_profile_fe6d1b": {
+        "message": "새 프로필…"
     },
     "new_space": {
         "message": "새 스페이스…"
@@ -4709,6 +4748,9 @@
     "not_assigned_yet": {
         "message": "아직 할당되지 않음"
     },
+    "not_collecting_site_memories": {
+        "message": "사이트 메모리 수집 안 함"
+    },
     "not_configured": {
         "message": "설정되지 않음"
     },
@@ -4915,9 +4957,6 @@
     },
     "only_once": {
         "message": "한 번만"
-    },
-    "only_unused_local_profiles_that_are_not": {
-        "message": "동기화되지 않았고 현재 동기화 중이 아닌 미사용 로컬 프로필만 에이전트 프로필로 지정할 수 있어요."
     },
     "only_web_pages_can_be_saved": {
         "message": "웹페이지만 저장할 수 있어요."
@@ -5687,6 +5726,9 @@
     "remove_99acc8": {
         "message": "제거…"
     },
+    "remove_and_mark_as_agent_profile": {
+        "message": "제거하고 에이전트 프로필로 지정"
+    },
     "remove_attachment": {
         "message": "첨부 파일 제거"
     },
@@ -5713,6 +5755,9 @@
     },
     "remove_from_split_d80f": {
         "message": "분할에서 제거"
+    },
+    "remove_from_sync": {
+        "message": "“%@”을(를) 동기화에서 제거할까요?"
     },
     "remove_margins_around_web_content": {
         "message": "웹 콘텐츠 주변의 여백을 제거해요."
@@ -6955,6 +7000,9 @@
     },
     "sync_in_progress": {
         "message": "동기화 진행 중"
+    },
+    "sync_is_still_updating_this_profile_please": {
+        "message": "동기화가 아직 이 프로필을 업데이트하고 있어요. 잠시 후 다시 시도해 주세요."
     },
     "sync_isn_t_available_right_now_so": {
         "message": "지금은 동기화를 사용할 수 없어서 계정의 스페이스를 불러오지 못했어요."

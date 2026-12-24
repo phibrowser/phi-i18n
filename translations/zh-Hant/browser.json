@@ -296,6 +296,9 @@
     "agent_profiles": {
         "message": "AI 代理設定檔"
     },
+    "agent_profiles_don_t_sync_this_profile": {
+        "message": "AI 代理設定檔不會同步。此設定檔將從你的帳號中移除，並從你的其他同步裝置上刪除，包括它在那些裝置上的瀏覽器資料。在這部 Mac 上，它會保留為 AI 代理設定檔，資料也會一併保留。"
+    },
     "agent_transcript": {
         "message": "AI 代理逐字稿"
     },
@@ -578,11 +581,17 @@
     "aqua": {
         "message": "水藍色"
     },
+    "archive": {
+        "message": "封存"
+    },
     "archive_date": {
         "message": "封存日期"
     },
     "archive_dates": {
         "message": "封存日期"
+    },
+    "archive_ec2bd7": {
+        "message": "封存"
     },
     "archive_inactive_kiosk_windows_after": {
         "message": "於以下時間後封存閒置的 Kiosk 視窗"
@@ -704,11 +713,11 @@
     "back_8f1cd3": {
         "message": "上一頁"
     },
-    "back_to_browsing": {
-        "message": "繼續瀏覽"
-    },
     "back_to_saved_url": {
         "message": "返回已儲存的網址"
+    },
+    "back_to_tabs": {
+        "message": "返回分頁"
     },
     "back_up_phi_user_data": {
         "message": "備份 Phi 使用者資料"
@@ -1014,6 +1023,9 @@
         "message": "取消"
     },
     "cancel_8f6d61": {
+        "message": "取消"
+    },
+    "cancel_96b31e": {
         "message": "取消"
     },
     "cancel_9b3e6c": {
@@ -1472,6 +1484,9 @@
     "close_incognito_space": {
         "message": "關閉無痕空間"
     },
+    "close_library": {
+        "message": "關閉收藏庫"
+    },
     "close_ordinary_tabs_that_are_not_currently": {
         "message": "關閉目前未顯示的一般分頁。支援復原與重做。"
     },
@@ -1594,6 +1609,9 @@
     },
     "collect_site_memories": {
         "message": "蒐集網站記憶"
+    },
+    "collecting_site_memories": {
+        "message": "正在蒐集網站記憶"
     },
     "color": {
         "message": "顏色"
@@ -2291,6 +2309,12 @@
     "delete_space_be8bb0": {
         "message": "刪除空間…"
     },
+    "delete_this_archived_tab": {
+        "message": "要刪除這個已封存的分頁嗎？"
+    },
+    "delete_this_page_from_history": {
+        "message": "要從歷史記錄中刪除這個頁面嗎？"
+    },
     "delete_this_screenshot": {
         "message": "要刪除這張截圖嗎？"
     },
@@ -2714,6 +2738,9 @@
     "enter_a_full_http_s_url": {
         "message": "請輸入完整的 http(s) URL。"
     },
+    "enter_a_name_for_the_new_agent": {
+        "message": "請輸入新 AI 代理設定檔的名稱。AI 代理會用它來自行瀏覽。它不會顯示在你的設定檔列表中，也不會同步。"
+    },
     "enter_a_name_for_the_new_folder": {
         "message": "請輸入新資料夾的名稱。"
     },
@@ -3036,9 +3063,6 @@
         "message": "%d 個資料夾及其內容"
     },
     "folio": {
-        "message": "Folio"
-    },
-    "folio_62c10d": {
         "message": "Folio"
     },
     "folio_document_highlight_verb": {
@@ -3445,6 +3469,9 @@
     },
     "hide_this_profile_from_your_profile_lists": {
         "message": "從你的設定檔列表中隱藏此設定檔，並將它用於 AI 代理瀏覽。"
+    },
+    "hide_this_profile_from_your_profile_lists_76c1a3": {
+        "message": "從你的設定檔列表中隱藏此設定檔，並將它用於 AI 代理瀏覽。它將從同步中移除，並從你的其他同步裝置上刪除。"
     },
     "hide_visits": {
         "message": "隱藏造訪記錄"
@@ -4010,6 +4037,9 @@
     "medium": {
         "message": "中"
     },
+    "memories_disabled_for_current_profile": {
+        "message": "已停用目前設定檔的記憶蒐集"
+    },
     "memory": {
         "message": "記憶"
     },
@@ -4334,6 +4364,12 @@
     "new_activity_refresh": {
         "message": "有新活動 · 重新整理"
     },
+    "new_agent_profile": {
+        "message": "新增 AI 代理設定檔"
+    },
+    "new_agent_profile_9e9995": {
+        "message": "新增 AI 代理設定檔…"
+    },
     "new_bookmark": {
         "message": "新增書籤"
     },
@@ -4429,6 +4465,9 @@
     },
     "new_profile_928e9e": {
         "message": "新增設定檔"
+    },
+    "new_profile_fe6d1b": {
+        "message": "新增設定檔…"
     },
     "new_space": {
         "message": "新增空間…"
@@ -4709,6 +4748,9 @@
     "not_assigned_yet": {
         "message": "尚未指派"
     },
+    "not_collecting_site_memories": {
+        "message": "未蒐集網站記憶"
+    },
     "not_configured": {
         "message": "尚未設定"
     },
@@ -4915,9 +4957,6 @@
     },
     "only_once": {
         "message": "只限一次"
-    },
-    "only_unused_local_profiles_that_are_not": {
-        "message": "只有未使用、未同步且目前不在同步中的本機設定檔，才能標示為 AI 代理設定檔。"
     },
     "only_web_pages_can_be_saved": {
         "message": "只能儲存網頁。"
@@ -5687,6 +5726,9 @@
     "remove_99acc8": {
         "message": "移除…"
     },
+    "remove_and_mark_as_agent_profile": {
+        "message": "移除並標示為 AI 代理設定檔"
+    },
     "remove_attachment": {
         "message": "移除附件"
     },
@@ -5713,6 +5755,9 @@
     },
     "remove_from_split_d80f": {
         "message": "從分割畫面移除"
+    },
+    "remove_from_sync": {
+        "message": "要將「%@」從同步中移除嗎？"
     },
     "remove_margins_around_web_content": {
         "message": "移除網頁內容周圍的邊界。"
@@ -6955,6 +7000,9 @@
     },
     "sync_in_progress": {
         "message": "同步進行中"
+    },
+    "sync_is_still_updating_this_profile_please": {
+        "message": "同步仍在更新此設定檔。請稍後再試一次。"
     },
     "sync_isn_t_available_right_now_so": {
         "message": "同步目前無法使用，因此無法載入你帳號的空間。"

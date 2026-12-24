@@ -296,6 +296,9 @@
     "agent_profiles": {
         "message": "Agentenprofile"
     },
+    "agent_profiles_don_t_sync_this_profile": {
+        "message": "Agentenprofile werden nicht synchronisiert. Dieses Profil wird aus deinem Account entfernt und auf deinen anderen synchronisierten Geräten gelöscht, einschließlich seiner Browserdaten dort. Auf diesem Mac bleibt es als Agentenprofil mit seinen Daten erhalten."
+    },
     "agent_transcript": {
         "message": "Agenten-Transkript"
     },
@@ -578,11 +581,17 @@
     "aqua": {
         "message": "Aqua"
     },
+    "archive": {
+        "message": "Archiv"
+    },
     "archive_date": {
         "message": "Archivierungsdatum"
     },
     "archive_dates": {
         "message": "Archivierungsdatum"
+    },
+    "archive_ec2bd7": {
+        "message": "Archiv"
     },
     "archive_inactive_kiosk_windows_after": {
         "message": "Inaktive Kiosk-Fenster archivieren nach"
@@ -704,11 +713,11 @@
     "back_8f1cd3": {
         "message": "Zurück"
     },
-    "back_to_browsing": {
-        "message": "Zurück zum Surfen"
-    },
     "back_to_saved_url": {
         "message": "Zurück zur gespeicherten URL"
+    },
+    "back_to_tabs": {
+        "message": "Zurück zu den Tabs"
     },
     "back_up_phi_user_data": {
         "message": "Phi-Benutzerdaten sichern"
@@ -1014,6 +1023,9 @@
         "message": "Abbrechen"
     },
     "cancel_8f6d61": {
+        "message": "Abbrechen"
+    },
+    "cancel_96b31e": {
         "message": "Abbrechen"
     },
     "cancel_9b3e6c": {
@@ -1472,6 +1484,9 @@
     "close_incognito_space": {
         "message": "Inkognito-Space schließen"
     },
+    "close_library": {
+        "message": "Bibliothek schließen"
+    },
     "close_ordinary_tabs_that_are_not_currently": {
         "message": "Schließt normale Tabs, die gerade nicht angezeigt werden. Unterstützt Widerrufen und Wiederholen."
     },
@@ -1594,6 +1609,9 @@
     },
     "collect_site_memories": {
         "message": "Website-Erinnerungen sammeln"
+    },
+    "collecting_site_memories": {
+        "message": "Website-Erinnerungen werden gesammelt"
     },
     "color": {
         "message": "Farbe"
@@ -2291,6 +2309,12 @@
     "delete_space_be8bb0": {
         "message": "Space löschen…"
     },
+    "delete_this_archived_tab": {
+        "message": "Diesen archivierten Tab löschen?"
+    },
+    "delete_this_page_from_history": {
+        "message": "Diese Seite aus dem Verlauf löschen?"
+    },
     "delete_this_screenshot": {
         "message": "Dieses Bildschirmfoto löschen?"
     },
@@ -2714,6 +2738,9 @@
     "enter_a_full_http_s_url": {
         "message": "Gib eine vollständige http(s)-URL ein."
     },
+    "enter_a_name_for_the_new_agent": {
+        "message": "Gib einen Namen für das neue Agentenprofil ein. Agenten verwenden es zum eigenen Surfen. Es erscheint nicht in deinen Profillisten und wird nicht synchronisiert."
+    },
     "enter_a_name_for_the_new_folder": {
         "message": "Gib einen Namen für den neuen Ordner ein."
     },
@@ -3036,9 +3063,6 @@
         "message": "%d Ordner und ihre Inhalte"
     },
     "folio": {
-        "message": "Folio"
-    },
-    "folio_62c10d": {
         "message": "Folio"
     },
     "folio_document_highlight_verb": {
@@ -3445,6 +3469,9 @@
     },
     "hide_this_profile_from_your_profile_lists": {
         "message": "Dieses Profil in deinen Profillisten ausblenden und für das Surfen von Agenten verwenden."
+    },
+    "hide_this_profile_from_your_profile_lists_76c1a3": {
+        "message": "Dieses Profil in deinen Profillisten ausblenden und für das Surfen von Agenten verwenden. Es wird aus der Synchronisierung entfernt und auf deinen anderen synchronisierten Geräten gelöscht."
     },
     "hide_visits": {
         "message": "Besuche ausblenden"
@@ -4010,6 +4037,9 @@
     "medium": {
         "message": "Mittel"
     },
+    "memories_disabled_for_current_profile": {
+        "message": "Erinnerungen für aktuelles Profil deaktiviert"
+    },
     "memory": {
         "message": "Browser-Erinnerungen"
     },
@@ -4334,6 +4364,12 @@
     "new_activity_refresh": {
         "message": "Neue Aktivität · Aktualisieren"
     },
+    "new_agent_profile": {
+        "message": "Neues Agentenprofil"
+    },
+    "new_agent_profile_9e9995": {
+        "message": "Neues Agentenprofil…"
+    },
     "new_bookmark": {
         "message": "Neues Lesezeichen"
     },
@@ -4429,6 +4465,9 @@
     },
     "new_profile_928e9e": {
         "message": "Neues Profil"
+    },
+    "new_profile_fe6d1b": {
+        "message": "Neues Profil…"
     },
     "new_space": {
         "message": "Neuer Space…"
@@ -4709,6 +4748,9 @@
     "not_assigned_yet": {
         "message": "Noch nicht zugeordnet"
     },
+    "not_collecting_site_memories": {
+        "message": "Website-Erinnerungen werden nicht gesammelt"
+    },
     "not_configured": {
         "message": "Nicht konfiguriert"
     },
@@ -4915,9 +4957,6 @@
     },
     "only_once": {
         "message": "Nur einmal"
-    },
-    "only_unused_local_profiles_that_are_not": {
-        "message": "Nur nicht verwendete, lokale Profile, die weder synchronisiert sind noch gerade synchronisiert werden, können als Agentenprofile markiert werden."
     },
     "only_web_pages_can_be_saved": {
         "message": "Nur Webseiten können gesichert werden."
@@ -5687,6 +5726,9 @@
     "remove_99acc8": {
         "message": "Entfernen…"
     },
+    "remove_and_mark_as_agent_profile": {
+        "message": "Entfernen und als Agentenprofil markieren"
+    },
     "remove_attachment": {
         "message": "Anhang entfernen"
     },
@@ -5713,6 +5755,9 @@
     },
     "remove_from_split_d80f": {
         "message": "Aus Split entfernen"
+    },
+    "remove_from_sync": {
+        "message": "„%@“ aus der Synchronisierung entfernen?"
     },
     "remove_margins_around_web_content": {
         "message": "Entfernt die Ränder um den Webinhalt."
@@ -6955,6 +7000,9 @@
     },
     "sync_in_progress": {
         "message": "Synchronisierung läuft"
+    },
+    "sync_is_still_updating_this_profile_please": {
+        "message": "Die Synchronisierung aktualisiert dieses Profil noch. Bitte versuche es gleich erneut."
     },
     "sync_isn_t_available_right_now_so": {
         "message": "Die Synchronisierung ist derzeit nicht verfügbar, daher konnten die Spaces deines Accounts nicht geladen werden."

@@ -395,6 +395,10 @@
         "message": "Agent Profiles",
         "description": "Location: Browser. Profiles settings - header of the list section with the profiles agents use, shown after the user's own profiles"
     },
+    "agent_profiles_don_t_sync_this_profile": {
+        "message": "Agent profiles don’t sync. This profile will be removed from your account and deleted from your other synced devices, including its browser data there. On this Mac, it stays as an agent profile with its data.",
+        "description": "Location: Browser. Body of the confirmation shown before a synced profile is converted to an agent profile"
+    },
     "agent_transcript": {
         "message": "Agent Transcript",
         "description": "Location: Browser. Agent console panel - window title"
@@ -771,6 +775,10 @@
         "message": "Aqua",
         "description": "Location: Browser. Aqua theme color name"
     },
+    "archive": {
+        "message": "Archive",
+        "description": "Location: Browser. Tab area context menu - Bottom Buttons submenu item that shows or hides the button opening archived tabs"
+    },
     "archive_date": {
         "message": "Archive date",
         "description": "Location: Browser. History - Accessibility label of the calendar chip on the Archived tab"
@@ -778,6 +786,10 @@
     "archive_dates": {
         "message": "Archive dates",
         "description": "Location: Browser. History - Calendar title on the Archived tab"
+    },
+    "archive_ec2bd7": {
+        "message": "Archive",
+        "description": "Location: Browser. Sidebar bottom bar - Tooltip of the button opening the Archived section of History"
     },
     "archive_inactive_kiosk_windows_after": {
         "message": "Archive inactive Kiosk windows after",
@@ -939,13 +951,13 @@
         "message": "Back",
         "description": "Location: Browser. Sync setup - button on the recovery code confirmation page that returns to the recovery code display"
     },
-    "back_to_browsing": {
-        "message": "Back to browsing",
-        "description": "Location: Browser. Library - Close button label"
-    },
     "back_to_saved_url": {
         "message": "Back to Saved URL",
         "description": "Location: Browser. Bookmark favicon hover hint - Navigate the open bookmark tab back to its saved URL"
+    },
+    "back_to_tabs": {
+        "message": "Back to Tabs",
+        "description": "Location: Browser. Library sidebar - Closes Library and shows the tabs it covers"
     },
     "back_up_phi_user_data": {
         "message": "Back Up Phi User Data",
@@ -1354,6 +1366,10 @@
     "cancel_8f6d61": {
         "message": "Cancel",
         "description": "Location: Browser. Shortcuts settings - Cancel button preserving all shortcut settings"
+    },
+    "cancel_96b31e": {
+        "message": "Cancel",
+        "description": "Location: Browser. Cancel button of the confirmation shown before a synced profile is converted to an agent profile"
     },
     "cancel_9b3e6c": {
         "message": "Cancel",
@@ -1963,6 +1979,10 @@
         "message": "Close Incognito Space",
         "description": "Location: Browser. Spaces menu - close the active Incognito Space's windows and end it"
     },
+    "close_library": {
+        "message": "Close Library",
+        "description": "Location: Browser. Library sidebar - Closes Library beside the page"
+    },
     "close_ordinary_tabs_that_are_not_currently": {
         "message": "Close ordinary tabs that are not currently displayed. Supports Undo and Redo.",
         "description": "Location: Browser. Shortcuts settings - Description of clearing background tabs"
@@ -2126,6 +2146,10 @@
     "collect_site_memories": {
         "message": "Collect Site Memories",
         "description": "Location: Browser. Website menus - Toggle memory collection for the current website in this browser profile"
+    },
+    "collecting_site_memories": {
+        "message": "Collecting Site Memories",
+        "description": "Location: Browser. Address bar - Memory button tooltip when memories are collected for the current website"
     },
     "color": {
         "message": "Color",
@@ -3055,6 +3079,14 @@
         "message": "Delete Space…",
         "description": "Location: Browser. Library Space menu - delete this Space after confirmation"
     },
+    "delete_this_archived_tab": {
+        "message": "Delete this archived tab?",
+        "description": "Location: Browser. Library History - Confirmation title before deleting one archived tab"
+    },
+    "delete_this_page_from_history": {
+        "message": "Delete this page from History?",
+        "description": "Location: Browser. Library History - Confirmation title before deleting a page's visits on one day"
+    },
     "delete_this_screenshot": {
         "message": "Delete this screenshot?",
         "description": "Location: Browser. Library Media - Confirmation title before deleting a saved screenshot"
@@ -3233,7 +3265,7 @@
     },
     "don_t_show_again": {
         "message": "Don't show again",
-        "description": "Location: Browser. Button that permanently hides the browser window's full screen exit tip on this Mac"
+        "description": "Location: Browser. Button that hides future exit tips on this Mac for the current full screen mode (browser window or web page)."
     },
     "done": {
         "message": "Done",
@@ -3618,6 +3650,10 @@
     "enter_a_full_http_s_url": {
         "message": "Enter a full http(s) URL.",
         "description": "Location: Browser. Custom filter sheet - Validation message when the URL is missing or not http(s)"
+    },
+    "enter_a_name_for_the_new_agent": {
+        "message": "Enter a name for the new agent profile. Agents use it for their own browsing. It is hidden from your profile lists and does not sync.",
+        "description": "Location: Browser. Body of the create-agent-profile dialog"
     },
     "enter_a_name_for_the_new_folder": {
         "message": "Enter a name for the new folder.",
@@ -4050,10 +4086,6 @@
     "folio": {
         "message": "Folio",
         "description": "Location: Browser. General settings - Folio section title"
-    },
-    "folio_62c10d": {
-        "message": "Folio",
-        "description": "Location: Browser. Library - Saved content category"
     },
     "folio_document_highlight_verb": {
         "message": "Highlighted",
@@ -4594,6 +4626,10 @@
     "hide_this_profile_from_your_profile_lists": {
         "message": "Hide this profile from your profile lists and use it for agent browsing.",
         "description": "Location: Browser. Profiles settings - explanation of converting a profile to agent-only"
+    },
+    "hide_this_profile_from_your_profile_lists_76c1a3": {
+        "message": "Hide this profile from your profile lists and use it for agent browsing. It will be removed from sync and deleted from your other synced devices.",
+        "description": "Location: Browser. Profiles settings - explanation of converting a synced profile to agent-only, which removes it from the user's other synced devices"
     },
     "hide_visits": {
         "message": "Hide Visits",
@@ -5347,6 +5383,10 @@
         "message": "Medium",
         "description": "Location: Browser. Peek panel size option - The panel leaves wider margins on both sides of the page"
     },
+    "memories_disabled_for_current_profile": {
+        "message": "Memories Disabled for Current Profile",
+        "description": "Location: Browser. Address bar - Memory button tooltip when memory collection is off for every website in this browser profile"
+    },
     "memory": {
         "message": "Memory",
         "description": "Location: Browser. Tab area context menu - Bottom Buttons submenu item that shows or hides the AI memory button"
@@ -5779,6 +5819,14 @@
         "message": "New activity · Refresh",
         "description": "Location: Browser. History - Link reloading results after new activity"
     },
+    "new_agent_profile": {
+        "message": "New Agent Profile",
+        "description": "Location: Browser. Title of the create-agent-profile dialog"
+    },
+    "new_agent_profile_9e9995": {
+        "message": "New Agent Profile…",
+        "description": "Location: Browser. Profiles settings - new profile menu item that creates a profile for agent browsing"
+    },
     "new_bookmark": {
         "message": "New Bookmark",
         "description": "Location: Browser. Bookmark creator - title of the sheet to create a bookmark"
@@ -5906,6 +5954,10 @@
     "new_profile_928e9e": {
         "message": "New Profile",
         "description": "Location: Browser. Title of the create-profile dialog"
+    },
+    "new_profile_fe6d1b": {
+        "message": "New Profile…",
+        "description": "Location: Browser. Profiles settings - new profile menu item that creates a profile for the user's Spaces"
     },
     "new_space": {
         "message": "New Space…",
@@ -6279,6 +6331,10 @@
         "message": "Not assigned yet",
         "description": "Location: Browser. Sync setup Space matching - account column text for a Space with no choice yet"
     },
+    "not_collecting_site_memories": {
+        "message": "Not Collecting Site Memories",
+        "description": "Location: Browser. Address bar - Memory button tooltip when memory collection is off for the current website"
+    },
     "not_configured": {
         "message": "Not configured",
         "description": "Location: Browser. Phi Link - Custom bot not configured status"
@@ -6554,10 +6610,6 @@
     "only_once": {
         "message": "Only once",
         "description": "Location: Browser. Credential approval - duration segment"
-    },
-    "only_unused_local_profiles_that_are_not": {
-        "message": "Only unused, local profiles that are not synced or currently being synced can be marked as agent profiles.",
-        "description": "Location: Browser. Profiles settings - requirements for converting a profile to agent-only"
     },
     "only_web_pages_can_be_saved": {
         "message": "Only web pages can be saved.",
@@ -7583,6 +7635,10 @@
         "message": "Remove…",
         "description": "Location: Browser. Sync settings - button on the row that removes this Mac from sync; opens a confirmation"
     },
+    "remove_and_mark_as_agent_profile": {
+        "message": "Remove and Mark as Agent Profile",
+        "description": "Location: Browser. Confirm button that removes a synced profile from sync and converts it to an agent profile"
+    },
     "remove_attachment": {
         "message": "Remove attachment",
         "description": "Location: Browser. Feedback form - Tooltip for removing an attachment"
@@ -7618,6 +7674,10 @@
     "remove_from_split_d80f": {
         "message": "Remove from Split",
         "description": "Location: Browser. Sidebar split tab - Accessibility label for the button shown while Option is held, which takes one pane out of the split and keeps it open as a normal tab"
+    },
+    "remove_from_sync": {
+        "message": "Remove “%@” from sync?",
+        "description": "Location: Browser. Title of the confirmation shown before a synced profile is converted to an agent profile; the argument is the profile name"
     },
     "remove_margins_around_web_content": {
         "message": "Remove margins around web content.",
@@ -9274,6 +9334,10 @@
     "sync_in_progress": {
         "message": "Sync in progress",
         "description": "Location: Browser. Sync settings - VoiceOver label of the progress indicator beside Sync Now while a sync runs or a requested sync waits"
+    },
+    "sync_is_still_updating_this_profile_please": {
+        "message": "Sync is still updating this profile. Please try again in a moment.",
+        "description": "Location: Browser. Profiles settings - conversion refused while sync is still registering the profile, catching up with the account, or removing the profile from it"
     },
     "sync_isn_t_available_right_now_so": {
         "message": "Sync isn’t available right now, so your account’s Spaces couldn’t be loaded.",
